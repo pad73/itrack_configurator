@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Okno programu · I-Track</title><link rel="stylesheet" href="../manual.css"></head><body>
+<header class="top"><button id="mbtn">☰ Menu</button><a class="logo" href="index.html">I-Track<small>INTELLIGENT TRACK</small></a><div class="ttl">I-Track Konfigurátor – návod</div><div class="langs"><a href="../en/m02-window.html">EN</a><a href="../de/m02-window.html">DE</a><span>CS</span></div></header>
+<div class="wrap"><nav class="side"><a href="index.html" class="">Obsah</a><h4>Část 1 – Úvod</h4><a href="p1-dear-user.html" class="">Milý uživateli</a><h4>Část 2 – Návod</h4><a href="m01-demo.html" class="">Ukázkové kolejiště</a><a href="m02-window.html" class="cur">Okno programu</a><a href="m03-quick-start.html" class="">Rychlý start</a><a href="m04-baseboards.html" class="">Základní desky a rámy</a><a href="m05-layers.html" class="">Vrstvy</a><a href="m06-tracks.html" class="">Segmenty drah a sestavy</a><a href="m07-selected.html" class="">Vybraný díl</a><a href="m08-struts.html" class="">Sloupky</a><a href="m09-slopes.html" class="">Stoupání, rampy a zlomy</a><a href="m10-rondela.html" class="">Rondela</a><a href="m11-connect.html" class="">Spojování drah</a><a href="m12-bed.html" class="">Podloží</a><a href="m13-moving.html" class="">Posun, přichytávání a skupiny</a><a href="m14-3d.html" class="">3D pohled a měření</a><a href="m15-checks.html" class="">Kontroly a režim Expert</a><a href="m16-bill.html" class="">Výkaz dílů, poznámky a tisk</a><a href="m17-files.html" class="">Soubory projektu, zpět a zkratky</a><h4>Část 3 – Technické informace</h4><a href="t01-scales.html" class="">Měřítka a sady sloupků</a><a href="t02-gradients.html" class="">Stoupání</a><a href="t03-vertical.html" class="">Změny sklonu a zakružovací oblouky</a><a href="t04-clearance.html" class="">Průjezdná výška a výšky</a><a href="t05-geometry.html" class="">Geometrie trati: S-oblouky, osové vzdálenosti, poloměry</a><a href="t06-struts.html" class="">Sloupky, tolerance a spoje</a><a href="t07-checks.html" class="">Pravidla v programu (přehled)</a><a href="t08-sources.html" class="">Zdroje</a><h4>&nbsp;</h4><a href="print.html" class="">🖨 Vytisknout celý návod</a></nav><main><div class="part">Část 2 – Návod</div><h1>Okno programu</h1>
+<figure><a href="../img/cs/window.png" target="_blank"><img src="../img/cs/window.png" alt="Okno programu s ukázkovým kolejištěm"></a><figcaption>Okno programu s ukázkovým kolejištěm</figcaption></figure>
+<div class="tw"><table class="t num"><tr><th>#</th><th>Oblast</th><th>Obsah</th></tr>
+<tr><td>1</td><td>Záhlaví</td><td><b>Výkaz dílů</b>, <b>Tisk</b>, <b>Návod</b>, tmavý / světlý vzhled, jazyk (CZ, EN, DE, FR). ⏱ Výkon ukazuje, jak dlouho trvá kreslení.</td></tr>
+<tr><td>2</td><td>Levý panel – Základní konstrukce</td><td>Vrstvy, Základní desky, Rondela, Rámy, Souhrn, Poznámky, Kontroly.</td></tr>
+<tr><td>3</td><td>Horní lišta, řádek 1</td><td>Projekt a zobrazení: zpět, název projektu, měřítko, soubory, zvětšení, měření, 3D.</td></tr>
+<tr><td>4</td><td>Horní lišta, řádek 2</td><td>Nástroje pro výběr: přichytávání, rastr, skupiny, vrstva, výška Z, Položit na…</td></tr>
+<tr><td>5</td><td>Výkres (půdorys)</td><td>Kolejiště při pohledu shora. Vyšší objekty zakrývají nižší.</td></tr>
+<tr><td>6</td><td>Pravý panel – Vyvýšené dráhy</td><td>Dráhy (přidávání dílů), Podloží, Vybraný díl, Režim Expert.</td></tr>
+<tr><td>7</td><td>Kontroly</td><td>Chyby, upozornění a informace; číslo ukazuje jejich počet.</td></tr>
+<tr><td>8</td><td>Legenda</td><td>Barvy dílů drah ve výkresu.</td></tr></table></div>
+<h2>Panely</h2>
+<p>Sekce se otevírají a zavírají kliknutím na nadpis. Tlačítko špendlíku drží panel otevřený; nepřipnutý panel se schová k okraji a vysune se, když k němu přijede myš.</p>
+<h2>Horní lišta</h2>
+<div class="tw"><table class="t icons">
+<tr><td><img class="ic" src="../img/cs/ic/undo.png" alt=""><img class="ic" src="../img/cs/ic/redo.png" alt=""></td><td>Zpět / Dopředu (Ctrl+Z / Ctrl+Y) – pro základní desky i dráhy společně.</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/new.png" alt=""></td><td>Nový projekt. Vedle něj: název projektu a <b>Měřítko</b> (společné pro základní desky i dráhy; Vše = díly všech měřítek).</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/load.png" alt=""><img class="ic" src="../img/cs/ic/save.png" alt=""></td><td>Načíst / Uložit projekt (soubor .itrack).</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/impasm.png" alt=""><img class="ic" src="../img/cs/ic/expasm.png" alt=""></td><td>Import / Export sestavy (jedna sestava dráhy jako soubor, např. pro použití v jiném projektu).</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/fit.png" alt=""><img class="ic" src="../img/cs/ic/area.png" alt=""></td><td>Celá sestava / Pracovní plocha – přizpůsobit zvětšení.</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/mz.png" alt=""></td><td>Měření Z – horní plochy a průjezdná výška mezi dvěma díly (viz <a href="m14-3d.html">3D pohled a měření</a>).</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/zq.png" alt=""></td><td>Z? – výška horní plochy všech objektů v bodě na hraně.</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/mxy.png" alt=""></td><td>2D orientační měření vzdáleností v půdorysu.</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/selwin.png" alt=""></td><td>Plovoucí panel „Vybraný díl“ – otevřít nebo zavřít.</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/3d.png" alt=""></td><td>Přepnutí mezi půdorysem (2D) a 3D pohledem.</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/snap.png" alt=""><img class="ic" src="../img/cs/ic/grid.png" alt=""></td><td>Přichytávat k rohům a hranám; použít krok rastru (krok v cm vedle).</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/group.png" alt=""><img class="ic" src="../img/cs/ic/ungroup.png" alt=""></td><td>Seskupit / Rozdělit skupinu vybraných objektů.</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/manip.png" alt=""><img class="ic" src="../img/cs/ic/selall.png" alt=""><img class="ic" src="../img/cs/ic/selnone.png" alt=""></td><td>Manipulovat s celým výběrem; Vybrat vše; Zrušit výběr.</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/color.png" alt=""></td><td>Barva vybraných dílů (ne pro dráhy – ty mají barvu své vrstvy).</td></tr>
+<tr><td><img class="ic" src="../img/cs/ic/placeon.png" alt=""></td><td>Vrstva a výška Z výběru a <b>Položit na…</b> (Alt+Z).</td></tr>
+</table></div>
+<div class="note tip">U vybraného dílu dráhy ukazuje pole Z horní plochu dráhy a je jen pro čtení. Výšky drah měňte v pravém panelu (Vybraný díl → Sklon).</div>
+<div class="pn"><a class="pv" href="m01-demo.html"><small>← Předchozí</small>Ukázkové kolejiště</a><a class="nx" href="m03-quick-start.html"><small>Další →</small>Rychlý start</a></div></main></div>
+<script src="../manual.js"></script></body></html>

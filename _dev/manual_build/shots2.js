@@ -1,0 +1,30 @@
+// manual v2 screenshots on small scenes; usage: PORT=8773 node shots2.js LANG [names…]
+const {chromium}=require('playwright');const fs=require('fs');
+const LANG=process.argv[2]||'en',ONLY=process.argv.slice(3);const OUT='raw2/'+LANG+'/';fs.mkdirSync(OUT,{recursive:true});
+const NAMES={cs:{'Assembly 1':'Sestava 1','Assembly 2':'Sestava 2','Assembly 3':'Sestava 3','Lower track':'Spodní trať','Upper track':'Horní trať','Main line':'Hlavní trať','Upper line':'Horní trať','Ramp':'Rampa'},de:{'Assembly 1':'Baugruppe 1','Assembly 2':'Baugruppe 2','Assembly 3':'Baugruppe 3','Lower track':'Untere Strecke','Upper track':'Obere Strecke','Main line':'Hauptstrecke','Upper line':'Obere Strecke','Ramp':'Rampe'}};
+const WS={x:285,y:144,w:1008,h:817};
+(async()=>{const b=await chromium.launch({args:['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist']});
+const p=await b.newPage({viewport:{width:1600,height:1000}});p.on('pageerror',e=>console.log('PAGEERR',e.message));
+const W=t=>p.waitForTimeout(t);
+let V=null;
+const load=async(scene,view,mod)=>{await p.goto('http://localhost:'+(process.env.PORT||8773)+'/index.html');await p.evaluate(()=>{try{localStorage.clear()}catch(e){}});await p.reload();await W(2500);
+  await p.selectOption('#langSelect',LANG);await W(400);
+  if(!scene){V=null;return;}
+  const sc=JSON.parse(fs.readFileSync('sc/'+scene+'.itrack','utf8'));const NM=NAMES[LANG]||{};for(const g of sc.drahy.segs)if(NM[g.sname])g.sname=NM[g.sname];
+  if(view){const [cx,cy,w]=view;const h=w*WS.h/WS.w;sc.view={x:cx-w/2,y:cy-h/2,w,h};V=view;}else V=null;
+  if(mod)mod(sc);{const SN={de:{'Basic scene':'Grundszene'},cs:{'Basic scene':'Základní scéna'}};const nm=((SN[LANG]||{})[sc.name]||sc.name||'shot').replace(/[\\/:*?"<>|]/g,'_');const dir='/tmp/sh_'+LANG;fs.mkdirSync(dir,{recursive:true});const fp=dir+'/'+nm+'.itrack';fs.writeFileSync(fp,JSON.stringify(sc));await p.setInputFiles('#projectFileInput',fp);}await W(3000);};
+const scr=(wx,wy)=>{const [cx,cy,w]=V,h=w*WS.h/WS.w,k=WS.w/w;return [WS.x+(wx-(cx-w/2))*k,WS.y+(wy-(cy-h/2))*k];};
+const sel=async ids=>{await p.evaluate(ids=>{ITrackBridge.setSelIds(ids);ITrackBridge.refresh&&ITrackBridge.refresh();},ids);await W(500);};
+const shot=async(name,clip)=>{await p.screenshot({path:OUT+name+'.png',clip});console.log('shot',name);};
+let PB=null;const plan=async name=>{if(!PB||!V)return shot(name,{x:300,y:160,width:978,height:760});const [x0,y0]=scr(PB[0],PB[1]),[x1,y1]=scr(PB[2],PB[3]);
+  const X0=Math.max(288,x0),Y0=Math.max(147,y0),X1=Math.min(1290,x1),Y1=Math.min(958,y1);return shot(name,{x:X0,y:Y0,width:X1-X0,height:Y1-Y0});};
+const setPB=b=>{PB=b;};
+const box=css=>p.evaluate(s=>{const e=document.querySelector(s);if(!e)return null;const b=e.getBoundingClientRect();return {x:b.x,y:b.y,width:b.width,height:b.height}},css);
+const elShot=async(name,css,pad=2)=>{const r=await box(css);if(!r){console.log('MISSING',css);return}await shot(name,{x:Math.max(0,r.x-pad),y:Math.max(0,r.y-pad),width:Math.min(1600,r.width+2*pad),height:Math.min(1000-Math.max(0,r.y-pad),r.height+2*pad)});};
+const region=async(name,x,y,w,h)=>shot(name,{x,y,width:w,height:h});
+const S={};
+S.probe=async()=>{await load('basic');await p.click('#fitBtn');await W(500);await shot('probe_full');};
+const ctx={setPB,p,W,load,scr,sel,shot,plan,box,elShot,region,LANG,OUT,fs,getV:()=>V};
+for(const f of fs.readdirSync('.').filter(f=>/^sh_.*\.js$/.test(f)))Object.assign(S,require('./'+f)(ctx));
+for(const k of Object.keys(S))if(ONLY.includes(k)||(!ONLY.length&&k!=='probe'))await S[k]();
+await b.close();})();

@@ -1,0 +1,20 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1600,height:1100}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+let F=0;const ok=(n,c,x)=>{if(!c){F++;console.log('FAIL: '+n,x===undefined?'':JSON.stringify(x));}else console.log('ok  '+n);};
+await p.goto('http://localhost:'+(process.env.ITRACK_PORT||8772)+'/index.html');await p.waitForTimeout(3500);
+await p.setInputFiles('#projectFileInput',''+(process.env.ITRACK_T||__dirname+'/..')+'/scenes/sc02v.itrack');await p.waitForTimeout(4500);
+const st=()=>p.evaluate(()=>{const D=ITrackBridge._dbg(),e=document.querySelector('[data-bed="316"]:not(.kb-ovh)'),bb=e.getBoundingClientRect();return {tag:e.tagName,cls:e.getAttribute('class'),ovh:!!document.querySelector('.kb-ovh[data-bed="316"]'),cut:!!e.parentElement.querySelector('.bedp-cut'),w:bb.width,x:bb.x,y:bb.y+bb.height/2,bill:D.T.bedBill(D.scene,D.data.parts,D.data.byCode).rows.map(r=>r.code+':'+r.used).join(' '),n:D.scene.beds.length};});
+const sA=await st();ok('scene piece overhanging left edge is clipped on load',sA.tag==='path'&&sA.cut&&!sA.ovh,sA);
+await p.evaluate(()=>{const D=ITrackBridge._dbg(),b=D.scene.beds.find(x=>x.id===316);delete b.on;b.x+=600;b.y+=700;ITrackBridge.refresh();});await p.waitForTimeout(500);
+const s0=await st();ok('moved fully onto boards → whole piece, no cut',s0.tag==='polygon'&&!s0.cut,s0);
+const g=await p.evaluate(()=>{const e=document.querySelector('[data-bed="316"]'),bb=e.getBoundingClientRect();for(const [fx,fy] of [[.5,.5],[.4,.5],[.6,.5],[.3,.5],[.7,.5],[.5,.3],[.5,.7],[.2,.5],[.8,.5]]){const x=bb.x+bb.width*fx,y=bb.y+bb.height*fy;if(document.elementFromPoint(x,y)===e)return {x,y};}return document.elementsFromPoint(bb.x+bb.width/2,bb.y+bb.height/2).slice(0,3).map(q=>q.tagName+"."+q.getAttribute("class"));});ok('grab point found',g&&g.x!==undefined,g);
+await p.mouse.move(g.x,g.y);await p.mouse.down();for(let i=1;i<=24;i++){await p.mouse.move(g.x-i*10,g.y+i*0.5);await p.waitForTimeout(40);}
+const s1=await st();ok('while moving: full shape + faded overhang + cut line',s1.ovh&&s1.cut,s1);
+await p.mouse.up();await p.waitForTimeout(500);const s2=await st();
+ok('after drop: clipped, no faded copy, cut line',s2.tag==='path'&&!s2.ovh&&s2.cut,s2);ok('after drop: visible part narrower',s2.w<s0.w*0.8,[s0.w,s2.w]);
+ok('piece lies ON the board (not drawn as covered)',!/bedp-hid/.test(s2.cls)&&await p.evaluate(()=>!document.querySelector('.bedp-hid[data-bed="316"]')),s2.cls);
+ok('bill unchanged (whole pieces)',s2.bill===s0.bill&&s2.n===s0.n,[s0.bill,s2.bill]);
+await p.mouse.click(s2.x-25,s2.y);await p.waitForTimeout(400);ok('click on hidden overhang does not select the piece',await p.evaluate(()=>!document.querySelector('.bedp.sel[data-bed="316"]')));
+await p.mouse.click(s2.x+s2.w/2,s2.y);await p.waitForTimeout(400);ok('click on visible part selects it',await p.evaluate(()=>!!document.querySelector('.bedp.sel[data-bed="316"]')));
+await p.keyboard.press('Escape');await p.keyboard.press('Control+z');await p.waitForTimeout(600);const s3=await st();ok('undo → whole piece again',s3.tag==='polygon'&&!s3.cut&&Math.abs(s3.w-s0.w)<1,s3);await p.keyboard.press('Control+y');await p.waitForTimeout(600);const s4=await st();ok('redo → clipped again',s4.tag==='path'&&s4.cut,s4);
+await p.click('#toggle3D');await p.waitForTimeout(2500);await p.click('#toggle3D');await p.waitForTimeout(800);
+ok('no page errors',errs.length===0,errs);console.log('total failures',F);await b.close();})();

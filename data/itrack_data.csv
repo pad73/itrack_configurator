@@ -1,0 +1,443 @@
+﻿poradi;zobrazit;typ;sortiment;katalogove_cislo;nazev_CZ;nazev_DE;nazev_EN;nazev_FR;delka_cm;sirka_cm;vyska_cm;tocnaprumer;kusu_v_baleni;tvar;zakonceni;Rin;Rout;uhel
+1;1;deska;;hct9820x;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;40;40;6;;1;rect;;;;
+2;1;deska;;hct9820z;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;50;50;6;;1;rect;;;;
+3;1;deska;;hct9819d;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;60;40;6;;1;rect;;;;
+4;1;deska;;hct9819f;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;60;60;6;;1;rect;;;;
+5;1;deska;;hct9819a;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;80;40;6;;1;rect;;;;
+6;1;deska;;hct9819e;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;80;50;6;;1;rect;;;;
+7;1;deska;;hct9820n;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;80;60;6;;1;rect;;;;
+8;1;deska;;hct9820u;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;80;80;6;;1;rect;;;;
+9;1;deska;;hct9820l;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;90;30;6;;1;rect;;;;
+10;1;deska;;hct9820q;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;90;40;6;;1;rect;;;;
+11;1;deska;;hct9820i;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;90;50;6;;1;rect;;;;
+12;1;deska;;hct9820t;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;90;90;6;;1;rect;;;;
+13;1;deska;;hct9820j;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;100;20;6;;1;rect;;;;
+14;1;deska;;hct9820f;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;100;30;6;;1;rect;;;;
+15;1;deska;;hct9820e;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;100;40;6;;1;rect;;;;
+16;1;deska;;hct9820w;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;100;50;6;;1;rect;;;;
+17;1;deska;;hct9820d;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;100;60;6;;1;rect;;;;
+18;1;deska;;hct9820s;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;100;80;6;;1;rect;;;;
+19;1;deska;;hct9820r;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;100;90;6;;1;rect;;;;
+20;1;deska;;hct9820y;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;100;100;6;;1;rect;;;;
+21;1;deska;;hct9811h;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;110;20;6;;1;rect;;;;
+22;1;deska;;hct9811g;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;110;30;6;;1;rect;;;;
+23;1;deska;;hct9811a;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;110;40;6;;1;rect;;;;
+24;1;deska;;hct9811v;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;110;50;6;;1;rect;;;;
+25;1;deska;;hct9811b;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;110;60;6;;1;rect;;;;
+26;1;deska;;hct9811m;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;110;80;6;;1;rect;;;;
+27;1;deska;;hct9811p;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;110;90;6;;1;rect;;;;
+28;1;deska;;hct9811k;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;110;100;6;;1;rect;;;;
+29;1;deska;;hct9820h;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;120;20;6;;1;rect;;;;
+30;1;deska;;hct9820g;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;120;30;6;;1;rect;;;;
+31;1;deska;;hct9820a;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;120;40;6;;1;rect;;;;
+32;1;deska;;hct9820v;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;120;50;6;;1;rect;;;;
+33;1;deska;;hct9820b;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;120;60;6;;1;rect;;;;
+34;1;deska;;hct9820m;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;120;80;6;;1;rect;;;;
+35;1;deska;;hct9820p;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;120;90;6;;1;rect;;;;
+36;1;deska;;hct9820k;Základní deska 6;Basisplatte 6;Baseboard 6;Module de base 6;120;100;6;;1;rect;;;;
+37;1;deska;;hct9821tc;Základní deska 6 trojúhelníková;Basisplatte 6 dreieck;Baseboard 6 triangular;Module de base 6 triangulaire;20;20;6;;1;triangle;;;;
+38;1;deska;;hct9821tb;Základní deska 6 trojúhelníková;Basisplatte 6 dreieck;Baseboard 6 triangular;Module de base 6 triangulaire;30;30;6;;1;triangle;;;;
+39;1;deska;;hct9821ta;Základní deska 6 trojúhelníková;Basisplatte 6 dreieck;Baseboard 6 triangular;Module de base 6 triangulaire;40;40;6;;1;triangle;;;;
+40;1;deska;;hct9821td;Základní deska 6 trojúhelníková;Basisplatte 6 dreieck;Baseboard 6 triangular;Module de base 6 triangulaire;50;50;6;;1;triangle;;;;
+41;1;deska;;hct9801x;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;40;40;16;;1;rect;;;;
+42;1;deska;;hct9801z;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;50;50;16;;1;rect;;;;
+43;1;deska;;hct9801u;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;80;80;16;;1;rect;;;;
+44;1;deska;;hct9801j;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;90;30;16;;1;rect;;;;
+45;1;deska;;hct9801q;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;90;40;16;;1;rect;;;;
+46;1;deska;;hct9801d;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;90;60;16;;1;rect;;;;
+47;1;deska;;hct9801r;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;90;90;16;;1;rect;;;;
+48;1;deska;;hct9801f;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;100;30;16;;1;rect;;;;
+49;1;deska;;hct9801p;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;100;40;16;;1;rect;;;;
+50;1;deska;;hct9801w;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;100;50;16;;1;rect;;;;
+51;1;deska;;hct9801m;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;100;60;16;;1;rect;;;;
+52;1;deska;;hct9801e;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;100;80;16;;1;rect;;;;
+53;1;deska;;hct9801c;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;100;90;16;;1;rect;;;;
+54;1;deska;;hct9801y;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;100;100;16;;1;rect;;;;
+55;1;deska;;hct9802g;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;110;30;16;;1;rect;;;;
+56;1;deska;;hct9802b;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;110;40;16;;1;rect;;;;
+57;1;deska;;hct9802v;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;110;50;16;;1;rect;;;;
+58;1;deska;;hct9802k;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;110;60;16;;1;rect;;;;
+59;1;deska;;hct9802h;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;110;80;16;;1;rect;;;;
+60;1;deska;;hct9802a;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;110;90;16;;1;rect;;;;
+61;1;deska;;hct9802t;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;110;100;16;;1;rect;;;;
+62;1;deska;;hct9801g;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;120;30;16;;1;rect;;;;
+63;1;deska;;hct9801b;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;120;40;16;;1;rect;;;;
+64;1;deska;;hct9801v;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;120;50;16;;1;rect;;;;
+65;1;deska;;hct9801k;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;120;60;16;;1;rect;;;;
+66;1;deska;;hct9801h;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;120;80;16;;1;rect;;;;
+67;1;deska;;hct9801a;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;120;90;16;;1;rect;;;;
+68;1;deska;;hct9801t;Základní deska 16;Basisplatte 16;Baseboard 16;Module de base 16;120;100;16;;1;rect;;;;
+69;1;deska;;hct9840n;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;120;60;26;;1;rect;;;;
+70;1;deska;;hct9840s;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;120;50;26;;1;rect;;;;
+71;1;deska;;hct9840m;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;120;40;26;;1;rect;;;;
+72;1;deska;;hct9840g;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;120;30;26;;1;rect;;;;
+73;1;deska;;hct9840l;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;110;60;26;;1;rect;;;;
+74;1;deska;;hct9840k;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;110;50;26;;1;rect;;;;
+75;1;deska;;hct9840j;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;110;40;26;;1;rect;;;;
+76;1;deska;;hct9840h;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;110;30;26;;1;rect;;;;
+77;1;deska;;hct9840r;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;100;60;26;;1;rect;;;;
+78;1;deska;;hct9840t;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;100;50;26;;1;rect;;;;
+79;1;deska;;hct9840p;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;100;40;26;;1;rect;;;;
+80;1;deska;;hct9840f;Základní deska se skrytým nádražím;Basisplatte mit Schattenbahnhof;Baseboard with hidden station;Module de base avec gare cachée;100;30;26;;1;rect;;;;
+81;1;deska;H0;hct9820wd1;Základní deska 6 (ø340mm), pro točnu Fleischmann 6152;Basisplatte 6 (ø340mm), für Drehscheibe Fleischmann 6152;Baseboard 6 (ø340mm), for Turntable Fleischmann 6152;Module de base 6 (ø340mm), pour pont tournant Fleischmann 6152;100;50;6;34;1;rect;;;;
+82;1;deska;H0;hct9820wd6;Základní deska 6 (ø292mm), pro točnu Märklin 74862;Basisplatte 6 (ø292mm), für Drehscheibe Märklin 74862;Baseboard 6 (ø292mm), for Turntable Märklin 74862;Module de base 6 (ø292mm), pour pont tournant Märklin 74862;100;50;6;29,2;1;rect;;;;
+83;1;deska;H0;hct9820wd3;Základní deska 6 (ø280mm), pro točnu ROCO 42615;Basisplatte 6 (ø280mm), für Drehscheibe ROCO 42615;Baseboard 6 (ø280mm), for Turntable ROCO 42615;Module de base 6 (ø280mm), pour pont tournant ROCO 42615;100;50;6;28;1;rect;;;;
+84;1;deska;H0;hct9820wd2;Základní deska 6 (ø210mm), pro točnu ROCO 6154;Basisplatte 6 (ø210mm), für Drehscheibe ROCO 6154;Baseboard 6 (ø210mm), for Turntable ROCO 6154;Module de base 6 (ø210mm), pour pont tournant ROCO 6154;100;50;6;21;1;rect;;;;
+85;1;deska;H0;hct9820wd5;Základní deska 6 (ø288mm), pro točnu TRIX 66861;Basisplatte 6 (ø288mm), für Drehscheibe TRIX 66861;Baseboard 6 (ø288mm), for Turntable TRIX 66861;Module de base 6 (ø288mm), pour pont tournant TRIX 66861;100;50;6;28,8;1;rect;;;;
+86;1;deska;N;hct9820wd9;Základní deska 6 (ø205mm), pro točnu Fleischmann 9152;Basisplatte 6 (ø205mm), für Drehscheibe Fleischmann 9152;Baseboard 6 (ø205mm), for Turntable Fleischmann 9152;Module de base 6 (ø205mm), pour pont tournant Fleischmann 9152;100;50;6;20,5;1;rect;;;;
+87;1;deska;TT;hct9820wd8;Základní deska 6 (ø203mm), pro točnu ROCO 35900;Basisplatte 6 (ø203mm), für Drehscheibe ROCO 35900;Baseboard 6 (ø203mm), for Turntable ROCO 35900;Module de base 6 (ø203mm), pour pont tournant ROCO 35900;100;50;6;20,3;1;rect;;;;
+88;1;ram;;hct9851z;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;40;40;66;;1;rect;;;;
+89;1;ram;;hct9851x;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;50;50;66;;1;rect;;;;
+90;1;ram;;hct9858a;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;60;60;66;;1;rect;;;;
+91;1;ram;;hct9852z;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;80;50;66;;1;rect;;;;
+92;1;ram;;hct9851s;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;80;60;66;;1;rect;;;;
+93;1;ram;;hct9851u;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;80;80;66;;1;rect;;;;
+94;1;ram;;hct9851j;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;90;30;66;;1;rect;;;;
+95;1;ram;;hct9851q;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;90;40;66;;1;rect;;;;
+96;1;ram;;hct9851d;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;90;60;66;;1;rect;;;;
+97;1;ram;;hct9851r;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;90;90;66;;1;rect;;;;
+98;1;ram;;hct9851n;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;100;20;66;;1;rect;;;;
+99;1;ram;;hct9851f;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;100;30;66;;1;rect;;;;
+100;1;ram;;hct9851p;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;100;40;66;;1;rect;;;;
+101;1;ram;;hct9851w;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;100;50;66;;1;rect;;;;
+102;1;ram;;hct9851m;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;100;60;66;;1;rect;;;;
+103;1;ram;;hct9851e;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;100;80;66;;1;rect;;;;
+104;1;ram;;hct9851c;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;100;90;66;;1;rect;;;;
+105;1;ram;;hct9851y;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;100;100;66;;1;rect;;;;
+106;1;ram;;hct9852l;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;110;20;66;;1;rect;;;;
+107;1;ram;;hct9852g;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;110;30;66;;1;rect;;;;
+108;1;ram;;hct9852b;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;110;40;66;;1;rect;;;;
+109;1;ram;;hct9852v;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;110;50;66;;1;rect;;;;
+110;1;ram;;hct9852k;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;110;60;66;;1;rect;;;;
+111;1;ram;;hct9852h;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;110;80;66;;1;rect;;;;
+112;1;ram;;hct9852a;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;110;90;66;;1;rect;;;;
+113;1;ram;;hct9852y;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;110;100;66;;1;rect;;;;
+114;1;ram;;hct9852t;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;110;110;66;;1;rect;;;;
+115;1;ram;;hct9851l;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;120;20;66;;1;rect;;;;
+116;1;ram;;hct9851g;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;120;30;66;;1;rect;;;;
+117;1;ram;;hct9851b;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;120;40;66;;1;rect;;;;
+118;1;ram;;hct9851v;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;120;50;66;;1;rect;;;;
+119;1;ram;;hct9851k;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;120;60;66;;1;rect;;;;
+120;1;ram;;hct9851h;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;120;80;66;;1;rect;;;;
+121;1;ram;;hct9851a;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;120;90;66;;1;rect;;;;
+122;1;ram;;hct9851t;rám v.66;Unterbauten h. 66;base frame h. 66;Piètement en bois h. 66;120;100;66;;1;rect;;;;
+123;1;ram;;hct9853z;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;40;40;76;;1;rect;;;;
+124;1;ram;;hct9853x;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;50;50;76;;1;rect;;;;
+125;1;ram;;hct9853s;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;80;60;76;;1;rect;;;;
+126;1;ram;;hct9853u;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;80;80;76;;1;rect;;;;
+127;1;ram;;hct9853j;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;90;30;76;;1;rect;;;;
+128;1;ram;;hct9853q;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;90;40;76;;1;rect;;;;
+129;1;ram;;hct9853d;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;90;60;76;;1;rect;;;;
+130;1;ram;;hct9853r;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;90;90;76;;1;rect;;;;
+131;1;ram;;hct9853n;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;100;20;76;;1;rect;;;;
+132;1;ram;;hct9853f;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;100;30;76;;1;rect;;;;
+133;1;ram;;hct9853p;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;100;40;76;;1;rect;;;;
+134;1;ram;;hct9853w;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;100;50;76;;1;rect;;;;
+135;1;ram;;hct9853m;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;100;60;76;;1;rect;;;;
+136;1;ram;;hct9853e;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;100;80;76;;1;rect;;;;
+137;1;ram;;hct9853c;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;100;90;76;;1;rect;;;;
+138;1;ram;;hct9853y;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;100;100;76;;1;rect;;;;
+139;1;ram;;hct9857l;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;110;20;76;;1;rect;;;;
+140;1;ram;;hct9857g;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;110;30;76;;1;rect;;;;
+141;1;ram;;hct9857b;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;110;40;76;;1;rect;;;;
+142;1;ram;;hct9857v;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;110;50;76;;1;rect;;;;
+143;1;ram;;hct9857k;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;110;60;76;;1;rect;;;;
+144;1;ram;;hct9857h;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;110;80;76;;1;rect;;;;
+145;1;ram;;hct9857a;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;110;90;76;;1;rect;;;;
+146;1;ram;;hct9857y;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;110;100;76;;1;rect;;;;
+147;1;ram;;hct9857t;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;110;110;76;;1;rect;;;;
+148;1;ram;;hct9853l;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;120;20;76;;1;rect;;;;
+149;1;ram;;hct9853g;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;120;30;76;;1;rect;;;;
+150;1;ram;;hct9853b;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;120;40;76;;1;rect;;;;
+151;1;ram;;hct9853v;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;120;50;76;;1;rect;;;;
+152;1;ram;;hct9853k;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;120;60;76;;1;rect;;;;
+153;1;ram;;hct9853h;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;120;80;76;;1;rect;;;;
+154;1;ram;;hct9853a;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;120;90;76;;1;rect;;;;
+155;1;ram;;hct9853t;rám v.76;Unterbauten h. 76;base frame h. 76;Piètement en bois h. 76;120;100;76;;1;rect;;;;
+156;1;sloupek_desky;;hct9560-2sa;Sloupek SA v. 8 cm;Stütze SA h. 8 cm;Strut SA h. 8 cm;Colonne SA h. 8 cm;4;2;8;;6;rect;;;;
+157;1;sloupek_desky;;hct9560-4sa;Sloupek SA v. 10 cm;Stütze SA h. 10 cm;Strut SA h. 10 cm;Colonne SA h. 10 cm;4;2;10;;6;rect;;;;
+158;1;sloupek_desky;;hct9560-5sa;Sloupek SA v. 12 cm;Stütze SA h. 12 cm;Strut SA h. 12 cm;Colonne SA h. 12 cm;4;2;12;;6;rect;;;;
+159;1;sloupek_desky;;hct9560-1sa;Sloupek SA v. 14 cm;Stütze SA h. 14 cm;Strut SA h. 14 cm;Colonne SA h. 14 cm;4;2;14;;6;rect;;;;
+160;1;sloupek_desky;;hct9560-3sa;Sloupek SA v. 19 cm;Stütze SA h. 19 cm;Strut SA h. 19 cm;Colonne SA h. 19 cm;4;2;19;;6;rect;;;;
+161;1;sloupek_desky;;hct9560-6sa;Sloupek SA v. 20 cm;Stütze SA h. 20 cm;Strut SA h. 20 cm;Colonne SA h. 20 cm;4;2;20;;6;rect;;;;
+162;1;sloupek_desky;;hct9560-7sa;Sloupek SA v. 9 cm;Stütze SA h. 9 cm;Strut SA h. 9 cm;Colonne SA h. 9 cm;4;2;9;;6;rect;;;;
+163;1;sloupek_desky;;hct9560-8sa;Sloupek SA v. 11 cm;Stütze SA h. 11 cm;Strut SA h. 11 cm;Colonne SA h. 11 cm;4;2;11;;6;rect;;;;
+164;1;sloupek_desky;;hct9560-9sa;Sloupek SA v. 13 cm;Stütze SA h. 13 cm;Strut SA h. 13 cm;Colonne SA h. 13 cm;4;2;13;;6;rect;;;;
+165;1;sloupek_desky;;hct9560-10sa;Sloupek SA v. 15 cm;Stütze SA h. 15 cm;Strut SA h. 15 cm;Colonne SA h. 15 cm;4;2;15;;6;rect;;;;
+166;1;sloupek_desky;;hct9560-11sa;Sloupek SA v. 16 cm;Stütze SA h. 16 cm;Strut SA h. 16 cm;Colonne SA h. 16 cm;4;2;16;;6;rect;;;;
+167;1;sloupek_desky;;hct9560-12sa;Sloupek SA v. 17 cm;Stütze SA h. 17 cm;Strut SA h. 17 cm;Colonne SA h. 17 cm;4;2;17;;6;rect;;;;
+168;1;sloupek_desky;;hct9560-13sa;Sloupek SA v. 18 cm;Stütze SA h. 18 cm;Strut SA h. 18 cm;Colonne SA h. 18 cm;4;2;18;;6;rect;;;;
+169;1;segment_napoj;H0;hct9652da;Napojovací segment 2-kolejný;Anschlusssegment 2-gleisig;Connecting segment double-track;Segment de raccordement à double voie;25,7;14,15;0,5;;1;rect;U;;;
+170;1;segment_napoj;H0;hct9652a;Napojovací segment 1-kolejný;Anschlusssegment 1-gleisig;Connecting segment single-track;Segment de raccordement à voie unique;15;8;0,5;;1;rect;U;;;
+171;1;segment_napoj;TT;hct9705da;Napojovací segment 2-kolejný;Anschlusssegment 2-gleisig;Connecting segment double-track;Segment de raccordement à double voie;19;10,3;0,5;;1;rect;U;;;
+172;1;segment_napoj;TT;hct9705a;Napojovací segment 1-kolejný;Anschlusssegment 1-gleisig;Connecting segment single-track;Segment de raccordement à voie unique;11,6;6;0,5;;1;rect;U;;;
+173;1;segment_napoj;N;hct9974d;Napojovací segment 2-kolejný;Anschlusssegment 2-gleisig;Connecting segment double-track;Segment de raccordement à double voie;13,9;7,3;0,3;;1;rect;U;;;
+174;1;segment_napoj;N;hct9974;Napojovací segment 1-kolejný;Anschlusssegment 1-gleisig;Connecting segment single-track;Segment de raccordement à voie unique;8,1;4;0,3;;1;rect;U;;;
+175;1;segment_napoj;Märklin;mc24190dv;Napojovací segment 2-kolejný;Anschlusssegment 2-gleisig;Connecting segment double-track;Segment de raccordement à double voie;25,7;15,75;0,5;;1;rect;U;;;
+176;1;segment_napoj;Märklin;mc24190v;Napojovací segment 1-kolejný;Anschlusssegment 1-gleisig;Connecting segment single-track;Segment de raccordement à voie unique;15;8;0,5;;1;rect;U;;;
+177;1;segment_rov;H0;hct9657;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;92;8;0,5;;2;rect;UA;;;
+178;1;segment_rov;H0;hct9655;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;46;8;0,5;;4;rect;UA;;;
+179;1;segment_rov;H0;hct9653;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;23;8;0,5;;6;rect;UA;;;
+180;1;segment_rov;H0;hct9651;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;11,5;8;0,5;;6;rect;UA;;;
+181;1;segment_rov;H0;hct9651A;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;11,9;8;0,5;;6;rect;UA;;;
+182;1;segment_rov;H0;hct9650;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;5,75;8;0,5;;6;rect;UA;;;
+183;1;segment_spoj;H0;hct9652xa;Spojovací / redukční segment 1-kolejný;Verbindungs-/Reduziersegment 1-gleisig;Connecting/reducing segment single-track;Segment de raccordement/réduction à voie unique;11,5;8;0,5;;1;rect;AA;;;
+184;1;segment_spoj;H0;hct9652xu;Spojovací / redukční segment 1-kolejný;Verbindungs-/Reduziersegment 1-gleisig;Connecting/reducing segment single-track;Segment de raccordement/réduction à voie unique;11,5;8;0,5;;1;rect;UU;;;
+185;1;segment_rov;Märklin;mc24064;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;6,43;8;0,5;;6;rect;UA;;;
+186;1;segment_rov;Märklin;mc24071;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;7,08;8;0,5;;6;rect;UA;;;
+187;1;segment_rov;Märklin;mc24077;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;7,75;8;0,5;;6;rect;UA;;;
+188;1;segment_rov;Märklin;mc24094;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;9,42;8;0,5;;6;rect;UA;;;
+189;1;segment_rov;Märklin;mc24172;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;17,17;8;0,5;;6;rect;UA;;;
+190;1;segment_rov;Märklin;mc24188;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;18,83;8;0,5;;6;rect;UA;;;
+191;1;segment_rov;Märklin;mc24229;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;22,93;8;0,5;;6;rect;UA;;;
+192;1;segment_rov;Märklin;mc24236;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;23,61;8;0,5;;6;rect;UA;;;
+193;1;segment_rov;Märklin;mc24360;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;36;8;0,5;;6;rect;UA;;;
+194;1;segment_rov;TT;hct9714;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;88,8;6;0,5;;2;rect;UA;;;
+195;1;segment_rov;TT;hct9712;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;44,4;6;0,5;;4;rect;UA;;;
+196;1;segment_rov;TT;hct9710;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;22,2;6;0,5;;6;rect;UA;;;
+197;1;segment_rov;TT;hct9715;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;4,15;6;0,5;;6;rect;UA;;;
+198;1;segment_rov;TT;hct9716;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;4,3;6;0,5;;6;rect;UA;;;
+199;1;segment_rov;TT;hct9717;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;8,3;6;0,5;;6;rect;UA;;;
+200;1;segment_rov;TT;hct9718;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;16,6;6;0,5;;6;rect;UA;;;
+201;1;segment_spoj;TT;hct9705xa;Spojovací / redukční segment 1-kolejný;Verbindungs-/Reduziersegment 1-gleisig;Connecting/reducing segment single-track;Segment de raccordement/réduction à voie unique;12,8;6;0,5;;1;rect;AA;;;
+202;1;segment_spoj;TT;hct9705xu;Spojovací / redukční segment 1-kolejný;Verbindungs-/Reduziersegment 1-gleisig;Connecting/reducing segment single-track;Segment de raccordement/réduction à voie unique;12,8;6;0,5;;1;rect;UU;;;
+203;1;segment_rov;N;hct9988;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;88,8;4;0,3;;2;rect;UA;;;
+204;1;segment_rov;N;hct9986;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;44,4;4;0,3;;4;rect;UA;;;
+205;1;segment_rov;N;hct9984;Rovný segment 1-kolejný;Gerade-Segment 1-gleisig;Straight segment single-track;Segment droit à voie unique;22,2;4;0,3;;6;rect;UA;;;
+206;1;segment_spoj;N;hct9974xa;Spojovací / redukční segment 1-kolejný;Verbindungs-/Reduziersegment 1-gleisig;Connecting/reducing segment single-track;Segment de raccordement/réduction à voie unique;11,1;4;0,3;;1;rect;AA;;;
+207;1;segment_spoj;N;hct9974xu;Spojovací / redukční segment 1-kolejný;Verbindungs-/Reduziersegment 1-gleisig;Connecting/reducing segment single-track;Segment de raccordement/réduction à voie unique;11,1;4;0,3;;1;rect;UU;;;
+208;1;segment_rov;H0;hct9657d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;92;14,15;0,5;;2;rect;UA;;;
+209;1;segment_rov;H0;hct9655d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;46;14,15;0,5;;4;rect;UA;;;
+210;1;segment_rov;H0;hct9653d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;23;14,15;0,5;;6;rect;UA;;;
+211;1;segment_rov;H0;hct9651d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;11,5;14,15;0,5;;6;rect;UA;;;
+212;1;segment_rov;H0;hct9651ad;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;11,9;14,15;0,5;;6;rect;UA;;;
+213;1;segment_rov;H0;hct9650d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;5,75;14,15;0,5;;6;rect;UA;;;
+214;1;segment_spoj;H0;hct9652dxa;Spojovací / redukční segment 2-kolejný;Verbindungs-/Reduziersegment 2-gleisig;Connecting/reducing segment double-track;Segment de raccordement/réduction à double voie;11,5;14,15;0,5;;1;rect;AA;;;
+215;1;segment_spoj;H0;hct9652dxu;Spojovací / redukční segment 2-kolejný;Verbindungs-/Reduziersegment 2-gleisig;Connecting/reducing segment double-track;Segment de raccordement/réduction à double voie;11,5;14,15;0,5;;1;rect;UU;;;
+216;1;segment_rov;Märklin;mc24064d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;6,43;15,75;0,5;;6;rect;UA;;;
+217;1;segment_rov;Märklin;mc24071d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;7,08;15,75;0,5;;6;rect;UA;;;
+218;1;segment_rov;Märklin;mc24077d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;7,75;15,75;0,5;;6;rect;UA;;;
+219;1;segment_rov;Märklin;mc24094d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;9,42;15,75;0,5;;6;rect;UA;;;
+220;1;segment_rov;Märklin;mc24172d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;17,17;15,75;0,5;;6;rect;UA;;;
+221;1;segment_rov;Märklin;mc24188d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;18,83;15,75;0,5;;6;rect;UA;;;
+222;1;segment_rov;Märklin;mc24229d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;22,93;15,75;0,5;;6;rect;UA;;;
+223;1;segment_rov;Märklin;mc24236d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;23,61;15,75;0,5;;6;rect;UA;;;
+224;1;segment_rov;Märklin;mc24360d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;36;15,75;0,5;;6;rect;UA;;;
+225;1;segment_rov;TT;hct9714d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;88,8;10,3;0,5;;2;rect;UA;;;
+226;1;segment_rov;TT;hct9712d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;44,4;10,3;0,5;;4;rect;UA;;;
+227;1;segment_rov;TT;hct9710d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;22,2;10,3;0,5;;6;rect;UA;;;
+228;1;segment_rov;TT;hct9715d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;4,15;10,3;0,5;;6;rect;UA;;;
+229;1;segment_rov;TT;hct9716d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;4,3;10,3;0,5;;6;rect;UA;;;
+230;1;segment_rov;TT;hct9717d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;8,3;10,3;0,5;;6;rect;UA;;;
+231;1;segment_rov;TT;hct9718d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;16,6;10,3;0,5;;6;rect;UA;;;
+232;1;segment_spoj;TT;hct9705dxa;Spojovací / redukční segment 2-kolejný;Verbindungs-/Reduziersegment 2-gleisig;Connecting/reducing segment double-track;Segment de raccordement/réduction à double voie;12,8;10,3;0,5;;1;rect;AA;;;
+233;1;segment_spoj;TT;hct9705dxu;Spojovací / redukční segment 2-kolejný;Verbindungs-/Reduziersegment 2-gleisig;Connecting/reducing segment double-track;Segment de raccordement/réduction à double voie;12,8;10,3;0,5;;1;rect;UU;;;
+234;1;segment_rov;N;hct9988d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;88,8;7,3;0,3;;2;rect;UA;;;
+235;1;segment_rov;N;hct9986d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;44,4;7,3;0,3;;4;rect;UA;;;
+236;1;segment_rov;N;hct9984d;Rovný segment 2-kolejný;Gerade-Segment 2-gleisig;Straight segment double-track;Segment droit à double voie;22,2;7,3;0,3;;6;rect;UA;;;
+237;1;segment_spoj;N;hct9974dxa;Spojovací / redukční segment 2-kolejný;Verbindungs-/Reduziersegment 2-gleisig;Connecting/reducing segment double-track;Segment de raccordement/réduction à double voie;11,1;7,3;0,3;;1;rect;AA;;;
+238;1;segment_spoj;N;hct9974dxu;Spojovací / redukční segment 2-kolejný;Verbindungs-/Reduziersegment 2-gleisig;Connecting/reducing segment double-track;Segment de raccordement/réduction à double voie;11,1;7,3;0,3;;6;rect;UU;;;
+239;1;segment_obl;H0;hct9662d;Obloukový segment 2-kolejný R=358/419.6, 30°;Bogensegment 2-gleisig R=358/419.6, 30°;Curved segment double-track R=358/419.6, 30°;Segment courbe à double voie R=358/419.6, 30°;;14,15;0,5;;6;arc;UA;31,805;45,955;30
+240;1;segment_obl;H0;hct9672d;Obloukový segment 2-kolejný R=358/419.6, 60°;Bogensegment 2-gleisig R=358/419.6, 60°;Curved segment double-track R=358/419.6, 60°;Segment courbe à double voie R=358/419.6, 60°;;14,15;0,5;;3;arc;UA;31,805;45,955;60
+241;1;segment_obl;H0;hct9663d;Obloukový segment 2-kolejný R=419.6/481.2, 30°;Bogensegment 2-gleisig R=419.6/481.2, 30°;Curved segment double-track R=419.6/481.2, 30°;Segment courbe à double voie R=419.6/481.2, 30°;;14,15;0,5;;6;arc;UA;37,965;52,115;30
+242;1;segment_obl;H0;hct9673d;Obloukový segment 2-kolejný R=419.6/481.2, 60°;Bogensegment 2-gleisig R=419.6/481.2, 60°;Curved segment double-track R=419.6/481.2, 60°;Segment courbe à double voie R=419.6/481.2, 60°;;14,15;0,5;;3;arc;UA;37,965;52,115;60
+243;1;segment_obl;H0;hct9664d;Obloukový segment 2-kolejný R=481.2/542.8, 30°;Bogensegment 2-gleisig R=481.2/542.8, 30°;Curved segment double-track R=481.2/542.8, 30°;Segment courbe à double voie R=481.2/542.8, 30°;;14,15;0,5;;6;arc;UA;44,125;58,275;30
+244;1;segment_obl;H0;hct9674d;Obloukový segment 2-kolejný R=481.2/542.8, 60°;Bogensegment 2-gleisig R=481.2/542.8, 60°;Curved segment double-track R=481.2/542.8, 60°;Segment courbe à double voie R=481.2/542.8, 60°;;14,15;0,5;;3;arc;UA;44,125;58,275;60
+245;1;segment_obl;H0;hct9665d;Obloukový segment 2-kolejný R=542.8/604.4, 30°;Bogensegment 2-gleisig R=542.8/604.4, 30°;Curved segment double-track R=542.8/604.4, 30°;Segment courbe à double voie R=542.8/604.4, 30°;;14,15;0,5;;6;arc;UA;50,285;64,435;30
+246;1;segment_obl;H0;hct9675d;Obloukový segment 2-kolejný R=542.8/604.4, 60°;Bogensegment 2-gleisig R=542.8/604.4, 60°;Curved segment double-track R=542.8/604.4, 60°;Segment courbe à double voie R=542.8/604.4, 60°;;14,15;0,5;;3;arc;UA;50,285;64,435;60
+247;1;segment_obl;H0;hct9677d;Obloukový segment 2-kolejný R=826.4/888, 30°;Bogensegment 2-gleisig R=826.4/888, 30°;Curved segment double-track R=826.4/888, 30°;Segment courbe à double voie R=826.4/888, 30°;;14,15;0,5;;3;arc;UA;78,645;92,795;30
+248;1;segment_obl;H0;hct9667d;Obloukový segment 2-kolejný R=826.4/888, 15°;Bogensegment 2-gleisig R=826.4/888, 15°;Curved segment double-track R=826.4/888, 15°;Segment courbe à double voie R=826.4/888, 15°;;14,15;0,5;;6;arc;UA;78,645;92,795;15
+249;1;segment_obl;H0;hct9670d;Obloukový segment 2-kolejný R=1900.4/1962.0, 5°;Bogensegment 2-gleisig R=1900.4/1962.0, 5°;Curved segment double-track R=1900.4/1962.0, 5°;Segment courbe à double voie R=1900.4/1962.0, 5°;;14,15;0,5;;6;arc;UA;186,045;200,195;5
+250;1;segment_obl;H0;hct9662;Obloukový segment 1-kolejný R=358, 30°;Bogensegment 1-gleisig R=358, 30°;Curved segment single-track R=358, 30°;Segment courbe à voie unique R=358, 30°;;8;0,5;;6;arc;UA;31,8;39,8;30
+251;1;segment_obl;H0;hct9672;Obloukový segment 1-kolejný R=358, 60°;Bogensegment 1-gleisig R=358, 60°;Curved segment single-track R=358, 60°;Segment courbe à voie unique R=358, 60°;;8;0,5;;3;arc;UA;31,8;39,8;60
+252;1;segment_obl;H0;hct9663;Obloukový segment 1-kolejný R=419.6, 30°;Bogensegment 1-gleisig R=419.6, 30°;Curved segment single-track R=419.6, 30°;Segment courbe à voie unique R=419.6, 30°;;8;0,5;;6;arc;UA;37,96;45,96;30
+253;1;segment_obl;H0;hct9673;Obloukový segment 1-kolejný R=419.6, 60°;Bogensegment 1-gleisig R=419.6, 60°;Curved segment single-track R=419.6, 60°;Segment courbe à voie unique R=419.6, 60°;;8;0,5;;3;arc;UA;37,96;45,96;60
+254;1;segment_obl;H0;hct9664;Obloukový segment 1-kolejný R=481.2, 30°;Bogensegment 1-gleisig R=481.2, 30°;Curved segment single-track R=481.2, 30°;Segment courbe à voie unique R=481.2, 30°;;8;0,5;;6;arc;UA;44,12;52,12;30
+255;1;segment_obl;H0;hct9674;Obloukový segment 1-kolejný R=481.2, 60°;Bogensegment 1-gleisig R=481.2, 60°;Curved segment single-track R=481.2, 60°;Segment courbe à voie unique R=481.2, 60°;;8;0,5;;3;arc;UA;44,12;52,12;60
+256;1;segment_obl;H0;hct9665;Obloukový segment 1-kolejný R=542.8, 30°;Bogensegment 1-gleisig R=542.8, 30°;Curved segment single-track R=542.8, 30°;Segment courbe à voie unique R=542.8, 30°;;8;0,5;;6;arc;UA;50,28;58,28;30
+257;1;segment_obl;H0;hct9675;Obloukový segment 1-kolejný R=542.8, 60°;Bogensegment 1-gleisig R=542.8, 60°;Curved segment single-track R=542.8, 60°;Segment courbe à voie unique R=542.8, 60°;;8;0,5;;3;arc;UA;50,28;58,28;60
+258;1;segment_obl;H0;hct9666;Obloukový segment 1-kolejný R=604.4, 30°;Bogensegment 1-gleisig R=604.4, 30°;Curved segment single-track R=604.4, 30°;Segment courbe à voie unique R=604.4, 30°;;8;0,5;;6;arc;UA;56,44;64,44;30
+259;1;segment_obl;H0;hct9676;Obloukový segment 1-kolejný R=604.4, 60°;Bogensegment 1-gleisig R=604.4, 60°;Curved segment single-track R=604.4, 60°;Segment courbe à voie unique R=604.4, 60°;;8;0,5;;3;arc;UA;56,44;64,44;60
+260;1;segment_obl;H0;hct9667;Obloukový segment 1-kolejný R=826.4, 15°;Bogensegment 1-gleisig R=826.4, 15°;Curved segment single-track R=826.4, 15°;Segment courbe à voie unique R=826.4, 15°;;8;0,5;;6;arc;UA;78,64;86,64;15
+261;1;segment_obl;H0;hct9668;Obloukový segment 1-kolejný R=888.0, 15°;Bogensegment 1-gleisig R=888.0, 15°;Curved segment single-track R=888.0, 15°;Segment courbe à voie unique R=888.0, 15°;;8;0,5;;6;arc;UA;84,8;92,8;15
+262;1;segment_obl;H0;hct9669;Obloukový segment 1-kolejný R=1900.4, 5°;Bogensegment 1-gleisig R=1900.4, 5°;Curved segment single-track R=1900.4, 5°;Segment courbe à voie unique R=1900.4, 5°;;8;0,5;;6;arc;UA;186,04;194,04;5
+263;1;segment_obl;H0;hct9670;Obloukový segment 1-kolejný R=1962.0, 5°;Bogensegment 1-gleisig R=1962.0, 5°;Curved segment single-track R=1962.0, 5°;Segment courbe à voie unique R=1962.0, 5°;;8;0,5;;6;arc;UA;192,2;200,2;5
+264;1;segment_obl;Märklin;mc24115;Obloukový segment 1-kolejný R=360, 15°;Bogensegment 1-gleisig R=360, 15°;Curved segment single-track R=360, 15°;Segment courbe à voie unique R=360, 15°;;8;0,5;;6;arc;UA;32;40;15
+265;1;segment_obl;Märklin;mc24130;Obloukový segment 1-kolejný R=360, 30°;Bogensegment 1-gleisig R=360, 30°;Curved segment single-track R=360, 30°;Segment courbe à voie unique R=360, 30°;;8;0,5;;6;arc;UA;32;40;30
+266;1;segment_obl;Märklin;mc24215;Obloukový segment 1-kolejný R=437.5, 15°;Bogensegment 1-gleisig R=437.5, 15°;Curved segment single-track R=437.5, 15°;Segment courbe à voie unique R=437.5, 15°;;8;0,5;;6;arc;UA;39,75;47,75;15
+267;1;segment_obl;Märklin;mc24224;Obloukový segment 1-kolejný R=437.5, 24.3°;Bogensegment 1-gleisig R=437.5, 24.3°;Curved segment single-track R=437.5, 24.3°;Segment courbe à voie unique R=437.5, 24.3°;;8;0,5;;6;arc;UA;39,75;47,75;24,3
+268;1;segment_obl;Märklin;mc24230;Obloukový segment 1-kolejný R=437.5, 30°;Bogensegment 1-gleisig R=437.5, 30°;Curved segment single-track R=437.5, 30°;Segment courbe à voie unique R=437.5, 30°;;8;0,5;;6;arc;UA;39,75;47,75;30
+269;1;segment_obl;Märklin;mc24315;Obloukový segment 1-kolejný R=515, 15°;Bogensegment 1-gleisig R=515, 15°;Curved segment single-track R=515, 15°;Segment courbe à voie unique R=515, 15°;;8;0,5;;6;arc;UA;47,5;55,5;15
+270;1;segment_obl;Märklin;mc24330;Obloukový segment 1-kolejný R=515, 30°;Bogensegment 1-gleisig R=515, 30°;Curved segment single-track R=515, 30°;Segment courbe à voie unique R=515, 30°;;8;0,5;;6;arc;UA;47,5;55,5;30
+271;1;segment_obl;Märklin;mc24430;Obloukový segment 1-kolejný R=579.3, 30°;Bogensegment 1-gleisig R=579.3, 30°;Curved segment single-track R=579.3, 30°;Segment courbe à voie unique R=579.3, 30°;;8;0,5;;6;arc;UA;53,93;61,93;30
+272;1;segment_obl;Märklin;mc24530;Obloukový segment 1-kolejný R=643.6, 30°;Bogensegment 1-gleisig R=643.6, 30°;Curved segment single-track R=643.6, 30°;Segment courbe à voie unique R=643.6, 30°;;8;0,5;;6;arc;UA;60,36;68,36;30
+273;1;segment_obl;Märklin;mc24912;Obloukový segment 1-kolejný R=1114.6, 12.1°;Bogensegment 1-gleisig R=1114.6, 12.1°;Curved segment single-track R=1114.6, 12.1°;Segment courbe à voie unique R=1114.6, 12.1°;;8;0,5;;6;arc;UA;107,46;115,46;12,1
+274;1;segment_obl;Märklin;mc24130d;Obloukový segment 2-kolejný R=360/437.5, 30°;Bogensegment 2-gleisig R=360/437.5, 30°;Curved segment double-track R=360/437.5, 30°;Segment courbe à double voie R=360/437.5, 30°;;15,75;0,5;;6;arc;UA;32;47,75;30
+275;1;segment_obl;Märklin;mc24130-6d;Obloukový segment 2-kolejný R=360/437.5, 60°;Bogensegment 2-gleisig R=360/437.5, 60°;Curved segment double-track R=360/437.5, 60°;Segment courbe à double voie R=360/437.5, 60°;;15,75;0,5;;3;arc;UA;32;47,75;60
+276;1;segment_obl;Märklin;mc24230d;Obloukový segment 2-kolejný R=437.5/515, 30°;Bogensegment 2-gleisig R=437.5/515, 30°;Curved segment double-track R=437.5/515, 30°;Segment courbe à double voie R=437.5/515, 30°;;15,75;0,5;;6;arc;UA;39,75;55,5;30
+277;1;segment_obl;Märklin;mc24230-6d;Obloukový segment 2-kolejný R=437.5/515, 60°;Bogensegment 2-gleisig R=437.5/515, 60°;Curved segment double-track R=437.5/515, 60°;Segment courbe à double voie R=437.5/515, 60°;;15,75;0,5;;3;arc;UA;39,75;55,5;60
+278;1;segment_obl;Märklin;mc24330d;Obloukový segment 2-kolejný R=515/579.3, 30°;Bogensegment 2-gleisig R=515/579.3, 30°;Curved segment double-track R=515/579.3, 30°;Segment courbe à double voie R=515/579.3, 30°;;15,75;0,5;;6;arc;UA;46,84;62,59;30
+279;1;segment_obl;Märklin;mc24430d;Obloukový segment 2-kolejný R=579.3/643.6, 30°;Bogensegment 2-gleisig R=579.3/643.6, 30°;Curved segment double-track R=579.3/643.6, 30°;Segment courbe à double voie R=579.3/643.6, 30°;;15,75;0,5;;6;arc;UA;53,27;69,02;30
+280;1;segment_obl;TT;hct9726d;Obloukový segment 2-kolejný R=267/310, 30°;Bogensegment 2-gleisig R=267/310, 30°;Curved segment double-track R=267/310, 30°;Segment courbe à double voie R=267/310, 30°;;10,3;0,5;;6;arc;UA;23,7;34;30
+281;1;segment_obl;TT;hct9732d;Obloukový segment 2-kolejný R=267/310, 60°;Bogensegment 2-gleisig R=267/310, 60°;Curved segment double-track R=267/310, 60°;Segment courbe à double voie R=267/310, 60°;;10,3;0,5;;3;arc;UA;23,7;34;60
+282;1;segment_obl;TT;hct9734d;Obloukový segment 2-kolejný R=310/353, 30°;Bogensegment 2-gleisig R=310/353, 30°;Curved segment double-track R=310/353, 30°;Segment courbe à double voie R=310/353, 30°;;10,3;0,5;;6;arc;UA;28;38,3;30
+283;1;segment_obl;TT;hct9735d;Obloukový segment 2-kolejný R=310/353, 60°;Bogensegment 2-gleisig R=310/353, 60°;Curved segment double-track R=310/353, 60°;Segment courbe à double voie R=310/353, 60°;;10,3;0,5;;3;arc;UA;28;38,3;60
+284;1;segment_obl;TT;hct9738d;Obloukový segment 2-kolejný R=353/396, 30°;Bogensegment 2-gleisig R=353/396, 30°;Curved segment double-track R=353/396, 30°;Segment courbe à double voie R=353/396, 30°;;10,3;0,5;;6;arc;UA;32,3;42,6;30
+285;1;segment_obl;TT;hct9739d;Obloukový segment 2-kolejný R=353/396, 60°;Bogensegment 2-gleisig R=353/396, 60°;Curved segment double-track R=353/396, 60°;Segment courbe à double voie R=353/396, 60°;;10,3;0,5;;3;arc;UA;32,3;42,6;60
+286;1;segment_obl;TT;hct9723;Obloukový segment 1-kolejný R=310, 30°;Bogensegment 1-gleisig R=310, 30°;Curved segment single-track R=310, 30°;Segment courbe à voie unique R=310, 30°;;6;0,5;;6;arc;UA;28;34;30
+287;1;segment_obl;TT;hct9733;Obloukový segment 1-kolejný R=310, 60°;Bogensegment 1-gleisig R=310, 60°;Curved segment single-track R=310, 60°;Segment courbe à voie unique R=310, 60°;;6;0,5;;3;arc;UA;28;34;60
+288;1;segment_obl;TT;hct9736;Obloukový segment 1-kolejný R=353, 30°;Bogensegment 1-gleisig R=353, 30°;Curved segment single-track R=353, 30°;Segment courbe à voie unique R=353, 30°;;6;0,5;;6;arc;UA;32,3;38,3;30
+289;1;segment_obl;TT;hct9737;Obloukový segment 1-kolejný R=353, 60°;Bogensegment 1-gleisig R=353, 60°;Curved segment single-track R=353, 60°;Segment courbe à voie unique R=353, 60°;;6;0,5;;3;arc;UA;32,3;38,3;60
+290;1;segment_obl;TT;hct9738;Obloukový segment 1-kolejný R=396, 30°;Bogensegment 1-gleisig R=396, 30°;Curved segment single-track R=396, 30°;Segment courbe à voie unique R=396, 30°;;6;0,5;;6;arc;UA;36,6;42,6;30
+291;1;segment_obl;TT;hct9739;Obloukový segment 1-kolejný R=396, 60°;Bogensegment 1-gleisig R=396, 60°;Curved segment single-track R=396, 60°;Segment courbe à voie unique R=396, 60°;;6;0,5;;3;arc;UA;36,6;42,6;60
+292;1;segment_obl;N;hct9975;Obloukový segment 1-kolejný R=194.6, 30°;Bogensegment 1-gleisig R=194.6, 30°;Curved segment single-track R=194.6, 30°;Segment courbe à voie unique R=194.6, 30°;;4;0,3;;6;arc;UA;17,46;21,46;30
+293;1;segment_obl;N;hct9977;Obloukový segment 1-kolejný R=228.2, 30°;Bogensegment 1-gleisig R=228.2, 30°;Curved segment single-track R=228.2, 30°;Segment courbe à voie unique R=228.2, 30°;;4;0,3;;6;arc;UA;20,82;24,82;30
+294;1;segment_obl;N;hct9978;Obloukový segment 1-kolejný R=261.8, 30°;Bogensegment 1-gleisig R=261.8, 30°;Curved segment single-track R=261.8, 30°;Segment courbe à voie unique R=261.8, 30°;;4;0,3;;6;arc;UA;24,18;28,18;30
+295;1;segment_obl;N;hct9979;Obloukový segment 1-kolejný R=295.4, 30°;Bogensegment 1-gleisig R=295.4, 30°;Curved segment single-track R=295.4, 30°;Segment courbe à voie unique R=295.4, 30°;;4;0,3;;6;arc;UA;27,54;31,54;30
+296;1;segment_obl;N;hct9980;Obloukový segment 1-kolejný R=194.6, 60°;Bogensegment 1-gleisig R=194.6, 60°;Curved segment single-track R=194.6, 60°;Segment courbe à voie unique R=194.6, 60°;;4;0,3;;3;arc;UA;17,46;21,46;60
+297;1;segment_obl;N;hct9981;Obloukový segment 1-kolejný R=295.4, 60°;Bogensegment 1-gleisig R=295.4, 60°;Curved segment single-track R=295.4, 60°;Segment courbe à voie unique R=295.4, 60°;;4;0,3;;3;arc;UA;27,54;31,54;60
+298;1;segment_obl;N;hct9982;Obloukový segment 1-kolejný R=228.2, 60°;Bogensegment 1-gleisig R=228.2, 60°;Curved segment single-track R=228.2, 60°;Segment courbe à voie unique R=228.2, 60°;;4;0,3;;3;arc;UA;20,82;24,82;60
+299;1;segment_obl;N;hct9983;Obloukový segment 1-kolejný R=261.8, 60°;Bogensegment 1-gleisig R=261.8, 60°;Curved segment single-track R= 261.8, 60°;Segment courbe à voie unique R= 261.8, 60°;;4;0,3;;3;arc;UA;24,18;28,18;60
+300;1;segment_obl;N;hct9975d;Obloukový segment 2-kolejný R=194.6/228.2, 30°;Bogensegment 2-gleisig R=194.6/228.2, 30°;Curved segment double-track R=194.6/228.2, 30°;Segment courbe à double voie R=194.6/228.2, 30°;;7,3;0,3;;6;arc;UA;17,49;24,79;30
+301;1;segment_obl;N;hct9980d;Obloukový segment 2-kolejný R=194.6/228.2, 60°;Bogensegment 2-gleisig R=194.6/228.2, 60°;Curved segment double-track R=194.6/228.2, 60°;Segment courbe à double voie R=194.6/228.2, 60°;;7,3;0,3;;3;arc;UA;17,49;24,79;60
+302;1;segment_obl;N;hct9977d;Obloukový segment 2-kolejný R=261.8/295.4, 30°;Bogensegment 2-gleisig R=261.8/295.4, 30°;Curved segment double-track R=261.8/295.4, 30°;Segment courbe à double voie R=261.8/295.4, 30°;;7,3;0,3;;6;arc;UA;24,21;31,51;30
+303;1;segment_obl;N;hct9982d;Obloukový segment 2-kolejný R=261.8/295.4, 60°;Bogensegment 2-gleisig R=261.8/295.4, 60°;Curved segment double-track R=261.8/295.4, 60°;Segment courbe à double voie R=261.8/295.4, 60°;;7,3;0,3;;3;arc;UA;24,21;31,51;60
+304;1;segment_naj;H0;hct9654;Nájezdový segment 1-kolejný;Auffahrtsegment 1-gleisig;Entry segment single-track;Segment d’entrée à voie unique;52;8;0,3;;1;rect;A;;;
+305;1;segment_vyj;H0;hct9652;Výjezdový segment 1-kolejný;Ausfahrtsegment 1-gleisig;Exit segment single-track;Segment de sortie à voie unique;46;8;0,5;;1;rect;UA;;;
+306;1;segment_naj;H0;hct9654d;Nájezdový segment 2-kolejný;Auffahrtsegment 2-gleisig;Entry segment double-track;Segment d’entrée à double voie;52;14,15;0,3;;1;rect;A;;;
+307;1;segment_vyj;H0;hct9652d;Výjezdový segment 2-kolejný;Ausfahrtsegment 2-gleisig;Exit segment double-track;Segment de sortie à double voie;46;14,15;0,5;;1;rect;UA;;;
+308;1;segment_naj;Märklin;mc24188s;Nájezdový segment 1-kolejný;Auffahrtsegment 1-gleisig;Entry segment single-track;Segment d’entrée à voie unique;52;8;0,3;;1;rect;A;;;
+309;1;segment_vyj;Märklin;mc24188a;Výjezdový segment 1-kolejný;Ausfahrtsegment 1-gleisig;Exit segment single-track;Segment de sortie à voie unique;46;8;0,5;;1;rect;UA;;;
+310;1;segment_naj;Märklin;mc24188ds;Nájezdový segment 2-kolejný;Auffahrtsegment 2-gleisig;Entry segment double-track;Segment d’entrée à double voie;52;15,75;0,3;;1;rect;A;;;
+311;1;segment_vyj;Märklin;mc24188da;Výjezdový segment 2-kolejný;Ausfahrtsegment 2-gleisig;Exit segment double-track;Segment de sortie à double voie;46;15,75;0,5;;1;rect;UA;;;
+312;1;segment_naj;TT;hct9700;Nájezdový segment 1-kolejný;Auffahrtsegment 1-gleisig;Entry segment single-track;Segment d’entrée à voie unique;38;6;0,3;;1;rect;A;;;
+313;1;segment_vyj;TT;hct9705;Výjezdový segment 1-kolejný;Ausfahrtsegment 1-gleisig;Exit segment single-track;Segment de sortie à voie unique;38;6;0,5;;1;rect;UA;;;
+314;1;segment_naj;TT;hct9700d;Nájezdový segment 2-kolejný;Auffahrtsegment 2-gleisig;Entry segment double-track;Segment d’entrée à double voie;38;10,3;0,3;;1;rect;A;;;
+315;1;segment_vyj;TT;hct9705d;Výjezdový segment 2-kolejný;Ausfahrtsegment 2-gleisig;Exit segment double-track;Segment de sortie à double voie;38;10,3;0,5;;1;rect;UA;;;
+316;1;segment_naj;N;hct9972;Nájezdový segment 1-kolejný;Auffahrtsegment 1-gleisig;Entry segment single-track;Segment d’entrée à voie unique;31,5;4;0,3;;1;rect;A;;;
+317;1;segment_vyj;N;hct9973;Výjezdový segment 1-kolejný;Ausfahrtsegment 1-gleisig;Exit segment single-track;Segment de sortie à voie unique;20;4;0,3;;1;rect;UA;;;
+318;1;segment_naj;N;hct9972d;Nájezdový segment 2-kolejný;Auffahrtsegment 2-gleisig;Entry segment double-track;Segment d’entrée à double voie;31,5;7,3;0,3;;1;rect;A;;;
+319;1;segment_vyj;N;hct9973d;Výjezdový segment 2-kolejný;Ausfahrtsegment 2-gleisig;Exit segment double-track;Segment de sortie à double voie;20;7,3;0,3;;1;rect;UA;;;
+320;1;sloupek_zakl;H0, Märklin;hct9690-01;Sloupek základní S1 27,2 mm;Grundstütze S1 27,2 mm;Basic strut S1 27,2 mm;Montant de base S1 27,2 mm;1,5;0,5;2,7167;;12;rect;;;;
+321;1;sloupek_zakl;H0, Märklin;hct9690-02;Sloupek základní S2 36,3 mm;Grundstütze S2 36,3 mm;Basic strut S2 36,3 mm;Montant de base S2 36,3 mm;1,5;0,5;3,6333;;12;rect;;;;
+322;1;sloupek_zakl;H0, Märklin;hct9690-03;Sloupek základní S3 45,5 mm;Grundstütze S3 45,5 mm;Basic strut S3 45,5 mm;Montant de base S3 45,5 mm;1,5;0,5;4,55;;12;rect;;;;
+323;1;sloupek_zakl;H0, Märklin;hct9690-04;Sloupek základní S4 54,7 mm;Grundstütze S4 54,7 mm;Basic strut S4 54,7 mm;Montant de base S4 54,7 mm;1,5;0,5;5,4667;;12;rect;;;;
+324;1;sloupek_zakl;H0, Märklin;hct9690-05;Sloupek základní S5 63,8 mm;Grundstütze S5 63,8 mm;Basic strut S5 63,8 mm;Montant de base S5 63,8 mm;1,5;0,5;6,3833;;12;rect;;;;
+325;1;sloupek_zakl;H0, Märklin;hct9690-06;Sloupek základní S6 73 mm;Grundstütze S6 73 mm;Basic strut S6 73 mm;Montant de base S6 73 mm;1,5;0,5;7,3;;12;rect;;;;
+326;1;sloupek_zakl;H0, Märklin;hct9690-07;Sloupek základní S7 82,2 mm;Grundstütze S7 82,2 mm;Basic strut S7 82,2 mm;Montant de base S7 82,2 mm;1,5;0,5;8,2167;;12;rect;;;;
+327;1;sloupek_zakl;H0, Märklin;hct9690-08;Sloupek základní S8 91,3 mm;Grundstütze S8 91,3 mm;Basic strut S8 91,3 mm;Montant de base S8 91,3 mm;1,5;0,5;9,1333;;12;rect;;;;
+328;1;sloupek_zakl;H0, Märklin;hct9690-09;Sloupek základní S9 100,5 mm;Grundstütze S9 100,5 mm;Basic strut S9 100,5 mm;Montant de base S9 100,5 mm;1,5;0,5;10,05;;12;rect;;;;
+329;1;sloupek_zakl;H0, Märklin;hct9690-10;Sloupek základní S10 109,7 mm;Grundstütze S10 109,7 mm;Basic strut S10 109,7 mm;Montant de base S10 109,7 mm;1,5;0,5;10,9667;;12;rect;;;;
+330;1;sloupek_zakl;H0, Märklin;hct9690-11;Sloupek základní S11 118,8 mm;Grundstütze S11 118,8 mm;Basic strut S11 118,8 mm;Montant de base S11 118,8 mm;1,5;0,5;11,8833;;12;rect;;;;
+331;1;sloupek_zakl;H0, Märklin;hct9690-12;Sloupek základní S12 128 mm;Grundstütze S12 128 mm;Basic strut S12 128 mm;Montant de base S12 128 mm;1,5;0,5;12,8;;12;rect;;;;
+332;1;sloupek_sada;H0, Märklin;hct9691a;Sada sloupků S1–S12 (sada 12 párů);Grundstützen S1–S12 Satz von 12 Paar;Basic Struts set S1–S12 (12 pairs);Montants de base S1–S12 (lot de 12 paires);1,5;0,5;;;24;rect;;;;
+333;1;sloupek_nast;H0, Märklin;hct9691b;Sloupek nástavbový SR Δh 110 mm, sada;Erweiterungsstütze SR Δh 110 mm, Satz;Extension strut SR Δh 110 mm, Set;Montant d’extension SR Δh 110 mm, Lot;1,5;0,5;11;;24;rect;;;;
+334;1;sloupek_vyj;H0, Märklin;hct9690-15;Sloupek výjezdový SE360A 136,6 mm;Ausfahrtstütze SE360A 136,6 mm;Exit strut SE360A 136,6 mm;Montant de sortie SE360A 136,6 mm;1,5;0,5;13,66;;24;rect;;;;
+335;1;sloupek_vyj;H0, Märklin;hct9690-16;Sloupek výjezdový SE360B 140 mm;Ausfahrtstütze SE360B 140 mm;Exit strut SE360B 140 mm;Montant de sortie SE360B 140 mm;1,5;0,5;14;;24;rect;;;;
+336;1;sloupek_vyj;H0, Märklin;hct9690-30;Sloupek výjezdový SE540A 191,6 mm;Ausfahrtstütze SE540A 191,6 mm;Exit strut SE540A 191,6 mm;Montant de sortie SE540A 191,6 mm;1,5;0,5;19,16;;24;rect;;;;
+337;1;sloupek_vyj;H0, Märklin;hct9690-31;Sloupek výjezdový SE540B 195 mm;Ausfahrtstütze SE540B 195 mm;Exit strut SE540B 195 mm;Montant de sortie SE540B 195 mm;1,5;0,5;19,5;;24;rect;;;;
+338;1;sloupek_zakl;TT;hct9741-01;Sloupek základní S1 15,9 mm;Grundstütze S1 15,9 mm;Basic strut S1 15,9 mm;Montant de base S1 15,9 mm;1,5;0,5;1,5917;;12;rect;;;;
+339;1;sloupek_zakl;TT;hct9741-02;Sloupek základní S2 21,8 mm;Grundstütze S2 21,8 mm;Basic strut S2 21,8 mm;Montant de base S2 21,8 mm;1,5;0,5;2,1833;;12;rect;;;;
+340;1;sloupek_zakl;TT;hct9741-03;Sloupek základní S3 27,8 mm;Grundstütze S3 27,8 mm;Basic strut S3 27,8 mm;Montant de base S3 27,8 mm;1,5;0,5;2,775;;12;rect;;;;
+341;1;sloupek_zakl;TT;hct9741-04;Sloupek základní S4 33,7 mm;Grundstütze S4 33,7 mm;Basic strut S4 33,7 mm;Montant de base S4 33,7 mm;1,5;0,5;3,3667;;12;rect;;;;
+342;1;sloupek_zakl;TT;hct9741-05;Sloupek základní S5 39,6 mm;Grundstütze S5 39,6 mm;Basic strut S5 39,6 mm;Montant de base S5 39,6 mm;1,5;0,5;3,9583;;12;rect;;;;
+343;1;sloupek_zakl;TT;hct9741-06;Sloupek základní S6 45,5 mm;Grundstütze S6 45,5 mm;Basic strut S6 45,5 mm;Montant de base S6 45,5 mm;1,5;0,5;4,55;;12;rect;;;;
+344;1;sloupek_zakl;TT;hct9741-07;Sloupek základní S7 51,4 mm;Grundstütze S7 51,4 mm;Basic strut S7 51,4 mm;Montant de base S7 51,4 mm;1,5;0,5;5,1417;;12;rect;;;;
+345;1;sloupek_zakl;TT;hct9741-08;Sloupek základní S8 57,3 mm;Grundstütze S8 57,3 mm;Basic strut S8 57,3 mm;Montant de base S8 57,3 mm;1,5;0,5;5,7333;;12;rect;;;;
+346;1;sloupek_zakl;TT;hct9741-09;Sloupek základní S9 63,2 mm;Grundstütze S9 63,2 mm;Basic strut S9 63,2 mm;Montant de base S9 63,2 mm;1,5;0,5;6,325;;12;rect;;;;
+347;1;sloupek_zakl;TT;hct9741-10;Sloupek základní S10 69,2 mm;Grundstütze S10 69,2 mm;Basic strut S10 69,2 mm;Montant de base S10 69,2 mm;1,5;0,5;6,9167;;12;rect;;;;
+348;1;sloupek_zakl;TT;hct9741-11;Sloupek základní S11 75,1 mm;Grundstütze S11 75,1 mm;Basic strut S11 75,1 mm;Montant de base S11 75,1 mm;1,5;0,5;7,5083;;12;rect;;;;
+349;1;sloupek_zakl;TT;hct9741-12;Sloupek základní S12 81 mm;Grundstütze S12 81 mm;Basic strut S12 81 mm;Montant de base S12 81 mm;1,5;0,5;8,1;;12;rect;;;;
+350;1;sloupek_sada;TT;hct9740;Sada sloupků S1–S12 (sada 12 párů);Grundstützen S1–S12 Satz von 12 Paar;Basic Struts set S1–S12 (12 pairs);Montants de base S1–S12 (lot de 12 paires);;;;;24;rect;;;;
+351;1;sloupek_nast;TT;hct9740a;Sloupek nástavbový SR Δh 71 mm;Erweiterungsstütze SR Δh 71 mm;Extension strut SR Δh 71 mm;Montant d’extension SR Δh 71 mm;1,5;0,5;7,1;;12;rect;;;;
+352;1;sloupek_vyj;TT;hct9741-16;Sloupek výjezdový SE360 88,5 mm;Ausfahrtstütze SE360 88,5 mm;Exit strut SE360 88,5 mm;Montant de sortie SE360 88,5 mm;1,5;0,5;8,85;;12;rect;;;;
+353;1;sloupek_vyj;TT;hct9741-31;Sloupek výjezdový SE540 124 mm;Ausfahrtstütze SE540 124 mm;Exit strut SE540 124 mm;Montant de sortie SE540 124 mm;1,5;0,5;12,4;;12;rect;;;;
+354;1;sloupek_zakl;N;hct9970-01;Sloupek základní S1 12,4 mm;Grundstütze S1 12,4 mm;Basic strut S1 12,4 mm;Montant de base S1 12,4 mm;1,3;0,3;1,2375;;12;rect;;;;
+355;1;sloupek_zakl;N;hct9970-02;Sloupek základní S2 16,8 mm;Grundstütze S2 16,8 mm;Basic strut S2 16,8 mm;Montant de base S2 16,8 mm;1,3;0,3;1,675;;12;rect;;;;
+356;1;sloupek_zakl;N;hct9970-03;Sloupek základní S3 21,1 mm;Grundstütze S3 21,1 mm;Basic strut S3 21,1 mm;Montant de base S3 21,1 mm;1,3;0,3;2,1125;;12;rect;;;;
+357;1;sloupek_zakl;N;hct9970-04;Sloupek základní S4 25,5 mm;Grundstütze S4 25,5 mm;Basic strut S4 25,5 mm;Montant de base S4 25,5 mm;1,3;0,3;2,55;;12;rect;;;;
+358;1;sloupek_zakl;N;hct9970-05;Sloupek základní S5 29,9 mm;Grundstütze S5 29,9 mm;Basic strut S5 29,9 mm;Montant de base S5 29,9 mm;1,3;0,3;2,9875;;12;rect;;;;
+359;1;sloupek_zakl;N;hct9970-06;Sloupek základní S6 34,2 mm;Grundstütze S6 34,2 mm;Basic strut S6 34,2 mm;Montant de base S6 34,2 mm;1,3;0,3;3,425;;12;rect;;;;
+360;1;sloupek_zakl;N;hct9970-07;Sloupek základní S7 38,6 mm;Grundstütze S7 38,6 mm;Basic strut S7 38,6 mm;Montant de base S7 38,6 mm;1,3;0,3;3,8625;;12;rect;;;;
+361;1;sloupek_zakl;N;hct9970-08;Sloupek základní S8 43 mm;Grundstütze S8 43 mm;Basic strut S8 43 mm;Montant de base S8 43 mm;1,3;0,3;4,3;;12;rect;;;;
+362;1;sloupek_zakl;N;hct9970-09;Sloupek základní S9 47,4 mm;Grundstütze S9 47,4 mm;Basic strut S9 47,4 mm;Montant de base S9 47,4 mm;1,3;0,3;4,7375;;12;rect;;;;
+363;1;sloupek_zakl;N;hct9970-10;Sloupek základní S10 51,8 mm;Grundstütze S10 51,8 mm;Basic strut S10 51,8 mm;Montant de base S10 51,8 mm;1,3;0,3;5,175;;12;rect;;;;
+364;1;sloupek_zakl;N;hct9970-11;Sloupek základní S11 56,1 mm;Grundstütze S11 56,1 mm;Basic strut S11 56,1 mm;Montant de base S11 56,1 mm;1,3;0,3;5,6125;;12;rect;;;;
+365;1;sloupek_zakl;N;hct9970-12;Sloupek základní S12 60,5 mm;Grundstütze S12 60,5 mm;Basic strut S12 60,5 mm;Montant de base S12 60,5 mm;1,3;0,3;6,05;;12;rect;;;;
+366;1;sloupek_sada;N;hct9970-a;Sada sloupků S1–S12 (sada 12 párů);Grundstützen S1–S12 Satz von 12 Paar;Basic Struts set S1–S12 (12 pairs);Montants de base S1–S12 (lot de 12 paires);;;;;24;rect;;;;
+367;1;sloupek_nast;N;hct9971m;Sloupek nástavbový SR Δh 52,5 mm;Erweiterungsstütze SR Δh 52,5 mm;Extension strut SR Δh 52,5 mm;Montant d’extension SR Δh 52,5 mm;1,3;0,3;5,25;;12;rect;;;;
+368;1;sloupek_vyj;N;hct9970-16;Sloupek výjezdový SE360 65,8 mm;Ausfahrtstütze SE360 65,8 mm;Exit strut SE360 65,8 mm;Montant de sortie SE360 65,8 mm;1,3;0,3;6,58;;12;rect;;;;
+369;1;sloupek_vyj;N;hct9970-31;Sloupek výjezdový SE540 92 mm;Ausfahrtstütze SE540 92 mm;Exit strut SE540 92 mm;Montant de sortie SE540 92 mm;1,3;0,3;9,2;;12;rect;;;;
+370;1;sloupek_univ;;hct9691u;Univerzální sloupek 4 x 6 x 60 cm;Universalstütze 4 x 6 x 60 cm;Universal strut 4 x 6 x 60 cm;Montant universel 4 x 6 x 60 cm;4;6;60;;1;rect;;;;
+371;1;sloupek_univ;;hct9691w;Univerzální sloupek 2,7 x 4 x 60 cm;Universalstütze 2,7 x 4 x 60 cm;Universal strut 2,7 x 4 x 60 cm;Montant universel 2,7 x 4 x 60 cm;2,7;4;60;;1;rect;;;;
+372;1;koncovka_z;H0, Märklin, TT;hct9695z;Koncový díl Z pro sloupek;Endstück Z für die Stütze;End piece Z for the Strut;Pièce d’extrémité Z pour montant;1,5;0,5;0,2;;24;rect;;;;
+373;1;koncovka_z;N;hct9971z;Koncový díl Z pro sloupek;Endstück Z für die Stütze;End piece Z for the Strut;Pièce d’extrémité Z pour montant;1,3;0,3;0,2;;24;rect;;;;
+374;1;podlozka_sloupku;H0, Märklin, TT;hct9690u;Podložka sloupku 1 mm;Unterlegscheibe Stütze 1 mm;Strut spacer 1 mm;Cale de montant 1 mm;4;3;0,1;;24;rect;;;;
+376;1;podlozka_sloupku;N;hct9941u;Podložka sloupku 1 mm;Unterlegscheibe Stütze 1 mm;Strut spacer 1 mm;Cale de montant 1 mm;3;3;0,1;;24;rect;;;;
+378;1;sroub_dlouhy;H0, Märklin, TT;hct9691d;Šroub dlouhý pro podložku;Lange Schraube für Distanzstück;Long screw for the spacer;Vis longue pour entretoise;0,3;0,3;2,5;;24;circle;;;;
+379;1;sroub_dlouhy;N;hct9971d;Šroub dlouhý pro podložku;Lange Schraube für Distanzstück;Long screw for the spacer;Vis longue pour entretoise;0,3;0,3;1,6;;24;circle;;;;
+380;1;segment_rov;H0;hct9655y;Rovný segment 1-kolejný s odbočkou 15°;Gerade-Segment 1-gleisig mit Weiche 15°;Straight segment single-track with turnout 15°;Segment droit à voie unique avec aiguillage à 15°;46;8;0,5;;1;dxf;UA;;;
+381;1;segment_rov;H0;hct9655dy;Rovný segment 2-kolejný s odbočkou 15°;Gerade-Segment 2-gleisig mit Weiche 15°;Straight segment double-track with turnout 15°;Segment droit à double voie avec aiguillage à 15°;46;14,15;0,5;;1;dxf;UA;;;
+382;1;segment_obl;H0;hct9672dy;Obloukový segment 2-kolejný R=358/419.6, 60° s odbočkou;Bogensegment 2-gleisig R=358/419.6, 60° mit Weiche;Curved segment double-track R=358/419.6, 60° with turnout;Segment courbe à double voie R=358/419.6, 60° avec aiguillage;;14,15;0,5;;1;dxf;UA;31,805;45,955;60
+383;1;segment_obl;H0;hct9672y;Obloukový segment 1-kolejný R=358, 60° s odbočkou;Bogensegment 1-gleisig R=358, 60° mit Weiche;Curved segment single-track R=358, 60° with turnout;Segment courbe à voie unique R=358, 60° avec aiguillage;;8;0,5;;1;dxf;UA;31,8;39,8;60
+384;1;segment_obl;H0;hct9673y;Obloukový segment 1-kolejný R=419,6, 60° s odbočkou;Bogensegment 1-gleisig R=419,6, 60° mit Weiche;Curved segment single-track R=419,6, 60° with turnout;Segment courbe à voie unique R=419,6, 60° avec aiguillage;;8;0,5;;1;dxf;UA;37,96;45,96;60
+385;1;segment_obl;H0;hct9674dy;Obloukový segment 2-kolejný R=481.2/542.8, 60° s odbočkou;Bogensegment 2-gleisig R=481.2/542.8, 60° mit Weiche;Curved segment double-track R=481.2/542.8, 60° with turnout;Segment courbe à double voie R=481.2/542.8, 60° avec aiguillage;;14,15;0,5;;1;dxf;UA;44,125;58,275;60
+386;1;segment_obl;H0;hct9675y;Obloukový segment 1-kolejný R=542.8, 60° s odbočkou;Bogensegment 1-gleisig R=542.8, 60° mit Weiche;Curved segment single-track R=542.8, 60° with turnout;Segment courbe à voie unique R=542.8, 60° avec aiguillage;;8;0,5;;1;dxf;UA;50,28;58,28;60
+387;1;bed_deska;N;hct9633;Kolejové podloží-tlumící deska 60 x 40 x 0,3 (černá);Gleisunterlagen 60 x 40 x 0,3 (schwarz);Track bed plate 60 x 40 x 0,3 (black);Sous-couche de voie 60 x 40 x 0,3 (noire);60;40;0,3;;1;rect;;;;
+388;1;bed_deska;H0, Märklin, TT;hct9635;Kolejové podloží-tlumící deska 60 x 40 x 0,5 (černá);Gleisunterlagen 60 x 40 x 0,5 (schwarz);Track bed plate 60 x 40 x 0,5 (black);Sous-couche de voie 60 x 40 x 0,5 (noire);60;40;0,5;;1;rect;;;;
+389;1;bed_rov;H0;hct9655b;Rovné podloží 1-kolejné;Gerades Gleisbettungselement 1-gleisig;Straight track bed single-track;Élément droit de sous-couche pour voie unique;46;7;0,5;;12;rect;;;;
+390;1;bed_rov;H0;hct9655db;Rovné podloží 2-kolejné;Gerades Gleisbettungselement 2-gleisig;Straight track bed double-track;Élément droit de sous-couche pour voie double;46;13,15;0,5;;12;rect;;;;
+391;1;bed_rov;H0;hct9655by;Rovné podloží 1-kolejné s odbočkou 15°;Gerades Gleisbettungselement 1-gleisig mit Weiche 15°;Straight track bed single-track with turnout 15°;Élément droit de sous-couche pour voie unique avec aiguillage à 15°;46;7;0,5;;2;dxf;;;;
+392;1;bed_rov;H0;hct9655dby;Rovné podloží 2-kolejné s odbočkou 15°;Gerades Gleisbettungselement 2-gleisig mit Weiche 15°;Straight track bed double-track with turnout 15°;Élément droit de sous-couche pour voie double avec aiguillage à 15°;46;13,15;0,5;;2;dxf;;;;
+393;1;bed_rov;Märklin;mc24360b;Rovné podloží 1-kolejné;Gerades Gleisbettungselement 1-gleisig;Straight track bed single-track;Élément droit de sous-couche pour voie unique;36;7;0,5;;6;rect;;;;
+394;1;bed_rov;Märklin;mc24360db;Rovné podloží 2-kolejné;Gerades Gleisbettungselement 2-gleisig;Straight track bed double-track;Élément droit de sous-couche pour voie double;36;14,75;0,5;;6;rect;;;;
+395;1;bed_rov;TT;hct9712b;Rovné podloží 1-kolejné;Gerades Gleisbettungselement 1-gleisig;Straight track bed single-track;Élément droit de sous-couche pour voie unique;44,4;5;0,5;;12;rect;;;;
+396;1;bed_rov;TT;hct9712db;Rovné podloží 2-kolejné;Gerades Gleisbettungselement 2-gleisig;Straight track bed double-track;Élément droit de sous-couche pour voie double;44,4;9,3;0,5;;12;rect;;;;
+397;1;bed_rov;N;hct9986b;Rovné podloží 1-kolejné;Gerades Gleisbettungselement 1-gleisig;Straight track bed single-track;Élément droit de sous-couche pour voie unique;44;3;0,3;;12;rect;;;;
+398;1;bed_rov;N;hct9986db;Rovné podloží 2-kolejné;Gerades Gleisbettungselement 2-gleisig;Straight track bed double-track;Élément droit de sous-couche pour voie double;44;6,3;0,3;;12;rect;;;;
+399;1;bed_obl;H0;hct9662b;Obloukové podloží 1-kolejné R=358, 30°;Gebogenes Gleisbettungselement 1-gleisig R=358, 30°;Curved track bed single-track R=358, 30°;Élément courbe de sous-couche pour voie unique R=358, 30°;;7;0,5;;12;arc;;32,3;39,3;30
+400;1;bed_obl;H0;hct9663b;Obloukové podloží 1-kolejné R=419.6, 30°;Gebogenes Gleisbettungselement 1-gleisig R=419.6, 30°;Curved track bed single-track R=419.6, 30°;Élément courbe de sous-couche pour voie unique R=419.6, 30°;;7;0,5;;12;arc;;38,46;45,46;30
+401;1;bed_obl;H0;hct9664b;Obloukové podloží 1-kolejné R=481.2, 30°;Gebogenes Gleisbettungselement 1-gleisig R=481.2, 30°;Curved track bed single-track R=481.2, 30°;Élément courbe de sous-couche pour voie unique R=481.2, 30°;;7;0,5;;12;arc;;44,62;51,62;30
+402;1;bed_obl;H0;hct9665b;Obloukové podloží 1-kolejné R=542.8, 30°;Gebogenes Gleisbettungselement 1-gleisig R=542.8, 30°;Curved track bed single-track R=542.8, 30°;Élément courbe de sous-couche pour voie unique R=542.8, 30°;;7;0,5;;12;arc;;50,78;57,78;30
+403;1;bed_obl;H0;hct9666b;Obloukové podloží 1-kolejné R=604.4, 30°;Gebogenes Gleisbettungselement 1-gleisig R=604.4, 30°;Curved track bed single-track R=604.4, 30°;Élément courbe de sous-couche pour voie unique R=604.4, 30°;;7;0,5;;12;arc;;56,94;63,94;30
+404;1;bed_obl;H0;hct9667b;Obloukové podloží 1-kolejné R=826.4, 15°;Gebogenes Gleisbettungselement 1-gleisig R=826.4, 15°;Curved track bed single-track R=826.4, 15°;Élément courbe de sous-couche pour voie unique R=826.4, 15°;;7;0,5;;6;arc;;79,14;86,14;15
+405;1;bed_obl;H0;hct9668b;Obloukové podloží 1-kolejné R=888, 15°;Gebogenes Gleisbettungselement 1-gleisig R=888, 15°;Curved track bed single-track R=888, 15°;Élément courbe de sous-couche pour voie unique R=888, 15°;;7;0,5;;6;arc;;85,3;92,3;15
+406;1;bed_obl;H0;hct9670b;Obloukové podloží 1-kolejné R=1962, 5°;Gebogenes Gleisbettungselement 1-gleisig R=1962, 5°;Curved track bed single-track R=1962, 5°;Élément courbe de sous-couche pour voie unique R=1962, 5°;;7;0,5;;6;arc;;192,7;199,7;5
+407;1;bed_obl;H0;hct9672by;Obloukové podloží 1-kolejné R=358, 60° s odbočkou;Gebogenes Gleisbettungselement 1-gleisig R=358, 60° mit Weiche;Curved track bed single-track R=358, 60° with turnout;Élément courbe de sous-couche pour voie unique R=358, 60° avec aiguillage;;7;0,5;;2;dxf;;32,3;39,3;60
+408;1;bed_obl;H0;hct9673by;Obloukové podloží 1-kolejné R=419.6, 60° s odbočkou;Gebogenes Gleisbettungselement 1-gleisig R=419.6, 60° mit Weiche;Curved track bed single-track R=419.6, 60° with turnout;Élément courbe de sous-couche pour voie unique R=419.6, 60° avec aiguillage;;7;0,5;;2;dxf;;38,46;45,46;60
+409;1;bed_obl;H0;hct9675by;Obloukové podloží 1-kolejné R=542.8, 60° s odbočkou;Gebogenes Gleisbettungselement 1-gleisig R=542.8, 60° mit Weiche;Curved track bed single-track R=542.8, 60° with turnout;Élément courbe de sous-couche pour voie unique R=542.8, 60° avec aiguillage;;7;0,5;;2;dxf;;50,78;57,78;60
+410;1;bed_obl;H0;hct9662db;Obloukové podloží 2-kolejné R=358/419.6, 30°;Gebogenes Gleisbettungselement 2-gleisig R=358/419.6, 30°;Curved track bed double-track R=358/419.6, 30°;Élément courbe de sous-couche pour voie double R=358/419.6, 30°;;13,15;0,5;;12;arc;;32,305;45,455;30
+411;1;bed_obl;H0;hct9663db;Obloukové podloží 2-kolejné R=419.6/481.2, 30°;Gebogenes Gleisbettungselement 2-gleisig R=419.6/481.2, 30°;Curved track bed double-track R=419.6/481.2, 30°;Élément courbe de sous-couche pour voie double R=419.6/481.2, 30°;;13,15;0,5;;12;arc;;38,465;51,615;30
+412;1;bed_obl;H0;hct9664db;Obloukové podloží 2-kolejné R=481.2/542.8, 30°;Gebogenes Gleisbettungselement 2-gleisig R=481.2/542.8, 30°;Curved track bed double-track R=481.2/542.8, 30°;Élément courbe de sous-couche pour voie double R=481.2/542.8, 30°;;13,15;0,5;;12;arc;;44,625;57,775;30
+413;1;bed_obl;H0;hct9665db;Obloukové podloží 2-kolejné R=542.8/604.4, 30°;Gebogenes Gleisbettungselement 2-gleisig R=542.8/604.4, 30°;Curved track bed double-track R=542.8/604.4, 30°;Élément courbe de sous-couche pour voie double R=542.8/604.4, 30°;;13,15;0,5;;12;arc;;50,785;63,935;30
+414;1;bed_obl;H0;hct9677db;Obloukové podloží 2-kolejné R=826.4/888, 30°;Gebogenes Gleisbettungselement 2-gleisig R=826.4/888, 30°;Curved track bed double-track R=826.4/888, 30°;Élément courbe de sous-couche pour voie double R=826.4/888, 30°;;13,15;0,5;;6;arc;;79,145;92,295;30
+415;1;bed_obl;H0;hct9670db;Obloukové podloží 2-kolejné R=1900.4/1962, 5°;Gebogenes Gleisbettungselement 2-gleisig R=1900.4/1962, 5°;Curved track bed double-track R=1900.4/1962, 5°;Élément courbe de sous-couche pour voie double R=1900.4/1962, 5°;;13,15;0,5;;6;arc;;186,545;199,695;5
+416;1;bed_obl;H0;hct9672dby;Obloukové podloží 2-kolejné R=358/419.6, 60° s odbočkou;Gebogenes Gleisbettungselement 2-gleisig R=358/419.6, 60° mit Weiche;Curved track bed double-track R=358/419.6, 60° with turnout;Élément courbe de sous-couche pour voie double R=358/419.6, 60° avec aiguillage;;13,15;0,5;;2;dxf;;32,305;45,455;60
+417;1;bed_obl;H0;hct9674dby;Obloukové podloží 2-kolejné R=481.2/542.8, 60° s odbočkou;Gebogenes Gleisbettungselement 2-gleisig R=481.2/542.8, 60° mit Weiche;Curved track bed double-track R=481.2/542.8, 60° with turnout;Élément courbe de sous-couche pour voie double R=481.2/542.8, 60° avec aiguillage;;13,15;0,5;;2;dxf;;44,625;57,775;60
+418;1;bed_obl;Märklin;mc24115b;Obloukové podloží 1-kolejné R=360, 15°;Gebogenes Gleisbettungselement 1-gleisig R=360, 15°;Curved track bed single-track R=360, 15°;Élément courbe de sous-couche pour voie unique R=360, 15°;;7;0,5;;12;arc;;32,5;39,5;15
+419;1;bed_obl;Märklin;mc24215b;Obloukové podloží 1-kolejné R=360, 30°;Gebogenes Gleisbettungselement 1-gleisig R=360, 30°;Curved track bed single-track R=360, 30°;Élément courbe de sous-couche pour voie unique R=360, 30°;;7;0,5;;12;arc;;32,5;39,5;30
+420;1;bed_obl;Märklin;mc24230b;Obloukové podloží 1-kolejné R=437.5, 15°;Gebogenes Gleisbettungselement 1-gleisig R=437.5, 15°;Curved track bed single-track R=437.5, 15°;Élément courbe de sous-couche pour voie unique R=437.5, 15°;;7;0,5;;12;arc;;40,25;47,25;15
+421;1;bed_obl;Märklin;mc24315b;Obloukové podloží 1-kolejné R=437.5, 24.3°;Gebogenes Gleisbettungselement 1-gleisig R=437.5, 24.3°;Curved track bed single-track R=437.5, 24.3°;Élément courbe de sous-couche pour voie unique R=437.5, 24.3°;;7;0,5;;12;arc;;40,25;47,25;24,3
+422;1;bed_obl;Märklin;mc24330b;Obloukové podloží 1-kolejné R=437.5, 30°;Gebogenes Gleisbettungselement 1-gleisig R=437.5, 30°;Curved track bed single-track R=437.5, 30°;Élément courbe de sous-couche pour voie unique R=437.5, 30°;;7;0,5;;12;arc;;40,25;47,25;30
+423;1;bed_obl;Märklin;mc24430b;Obloukové podloží 1-kolejné R=515, 15°;Gebogenes Gleisbettungselement 1-gleisig R=515, 15°;Curved track bed single-track R=515, 15°;Élément courbe de sous-couche pour voie unique R=515, 15°;;7;0,5;;12;arc;;48;55;15
+424;1;bed_obl;Märklin;mc24530b;Obloukové podloží 1-kolejné R=515, 30°;Gebogenes Gleisbettungselement 1-gleisig R=515, 30°;Curved track bed single-track R=515, 30°;Élément courbe de sous-couche pour voie unique R=515, 30°;;7;0,5;;6;arc;;48;55;30
+425;1;bed_obl;Märklin;mc24912b;Obloukové podloží 1-kolejné R=579.3, 30°;Gebogenes Gleisbettungselement 1-gleisig R=579.3, 30°;Curved track bed single-track R=579.3, 30°;Élément courbe de sous-couche pour voie unique R=579.3, 30°;;7;0,5;;6;arc;;54,43;61,43;30
+426;1;bed_obl;Märklin;mc24130b;Obloukové podloží 1-kolejné R=643.6, 30°;Gebogenes Gleisbettungselement 1-gleisig R=643.6, 30°;Curved track bed single-track R=643.6, 30°;Élément courbe de sous-couche pour voie unique R=643.6, 30°;;7;0,5;;12;arc;;60,86;67,86;30
+427;1;bed_obl;Märklin;mc24224b;Obloukové podloží 1-kolejné R=1114.6, 12.1°;Gebogenes Gleisbettungselement 1-gleisig R=1114.6, 12.1°;Curved track bed single-track R=1114.6, 12.1°;Élément courbe de sous-couche pour voie unique R=1114.6, 12.1°;;7;0,5;;12;arc;;108,06;115,06;12,1
+428;1;bed_obl;Märklin;mc24130db;Obloukové podloží 2-kolejné R=360/437.5, 30°;Gebogenes Gleisbettungselement 2-gleisig R=360/437.5, 30°;Curved track bed double-track R=360/437.5, 30°;Élément courbe de sous-couche pour voie double R=360/437.5, 30°;;14,75;0,5;;6;arc;;32,5;47,25;30
+429;1;bed_obl;Märklin;mc24230db;Obloukové podloží 2-kolejné R=437.5/515, 30°;Gebogenes Gleisbettungselement 2-gleisig R=437.5/515, 30°;Curved track bed double-track R=437.5/515, 30°;Élément courbe de sous-couche pour voie double R=437.5/515, 30°;;14,75;0,5;;6;arc;;40,25;55;30
+430;1;bed_obl;Märklin;mc24330db;Obloukové podloží 2-kolejné R=515/579.3, 30°;Gebogenes Gleisbettungselement 2-gleisig R=515/579.3, 30°;Curved track bed double-track R=515/579.3, 30°;Élément courbe de sous-couche pour voie double R=515/579.3, 30°;;14,75;0,5;;6;arc;;47,34;62,09;30
+431;1;bed_obl;Märklin;mc24430db;Obloukové podloží 2-kolejné R=579.3/643.6, 30°;Gebogenes Gleisbettungselement 2-gleisig R=579.3/643.6, 30°;Curved track bed double-track R=579.3/643.6, 30°;Élément courbe de sous-couche pour voie double R=579.3/643.6, 30°;;14,75;0,5;;6;arc;;53,77;68,52;30
+432;1;bed_obl;TT;hct9723b;Obloukové podloží 1-kolejné R=267, 30°;Gebogenes Gleisbettungselement 1-gleisig R=267, 30°;Curved track bed single-track R=267, 30°;Élément courbe de sous-couche pour voie unique R=267, 30°;;5;0,5;;12;arc;;24,2;29,2;30
+433;1;bed_obl;TT;hct9722b;Obloukové podloží 1-kolejné R=310, 30°;Gebogenes Gleisbettungselement 1-gleisig R=310, 30°;Curved track bed single-track R=310, 30°;Élément courbe de sous-couche pour voie unique R=310, 30°;;5;0,5;;12;arc;;28,5;33,5;30
+434;1;bed_obl;TT;hct9736b;Obloukové podloží 1-kolejné R=353, 30°;Gebogenes Gleisbettungselement 1-gleisig R=353, 30°;Curved track bed single-track R=353, 30°;Élément courbe de sous-couche pour voie unique R=353, 30°;;5;0,5;;12;arc;;32,8;37,8;30
+435;1;bed_obl;TT;hct9738b;Obloukové podloží 1-kolejné R=396, 30°;Gebogenes Gleisbettungselement 1-gleisig R=396, 30°;Curved track bed single-track R=396, 30°;Élément courbe de sous-couche pour voie unique R=396, 30°;;5;0,5;;12;arc;;37,1;42,1;30
+436;1;bed_obl;TT;hct9726db;Obloukové podloží 2-kolejné R=267/310, 30°;Gebogenes Gleisbettungselement 2-gleisig R=267/310, 30°;Curved track bed double-track R=267/310, 30°;Élément courbe de sous-couche pour voie double R=267/310, 30°;;9,3;0,5;;12;arc;;24,2;33,5;30
+437;1;bed_obl;TT;hct9734db;Obloukové podloží 2-kolejné R=310/353, 30°;Gebogenes Gleisbettungselement 2-gleisig R=310/353, 30°;Curved track bed double-track R=310/353, 30°;Élément courbe de sous-couche pour voie double R=310/353, 30°;;9,3;0,5;;12;arc;;28,5;37,8;30
+438;1;bed_obl;TT;hct9738db;Obloukové podloží 2-kolejné R=353/396, 30°;Gebogenes Gleisbettungselement 2-gleisig R=353/396, 30°;Curved track bed double-track R=353/396, 30°;Élément courbe de sous-couche pour voie double R=353/396, 30°;;9,3;0,5;;12;arc;;32,8;42,1;30
+439;1;bed_obl;N;hct9975b;Obloukové podloží 1-kolejné R=194.6, 30°;Gebogenes Gleisbettungselement 1-gleisig R=194.6, 30°;Curved track bed single-track R=194.6, 30°;Élément courbe de sous-couche pour voie unique R=194.6, 30°;;3;0,3;;12;arc;;17,96;20,96;30
+440;1;bed_obl;N;hct9977b;Obloukové podloží 1-kolejné R=228.2, 30°;Gebogenes Gleisbettungselement 1-gleisig R=228.2, 30°;Curved track bed single-track R=228.2, 30°;Élément courbe de sous-couche pour voie unique R=228.2, 30°;;3;0,3;;12;arc;;21,32;24,32;30
+441;1;bed_obl;N;hct9978b;Obloukové podloží 1-kolejné R=261.8, 30°;Gebogenes Gleisbettungselement 1-gleisig R=261.8, 30°;Curved track bed single-track R=261.8, 30°;Élément courbe de sous-couche pour voie unique R=261.8, 30°;;3;0,3;;12;arc;;24,68;27,68;30
+442;1;bed_obl;N;hct9979b;Obloukové podloží 1-kolejné R=295.4, 30°;Gebogenes Gleisbettungselement 1-gleisig R=295.4, 30°;Curved track bed single-track R=295.4, 30°;Élément courbe de sous-couche pour voie unique R=295.4, 30°;;3;0,3;;12;arc;;28,04;31,04;30
+443;1;bed_obl;N;hct9975db;Obloukové podloží 2-kolejné R=194.6/228.2, 30°;Gebogenes Gleisbettungselement 2-gleisig R=194.6/228.2, 30°;Curved track bed double-track R=194.6/228.2, 30°;Élément courbe de sous-couche pour voie double R=194.6/228.2, 30°;;6,3;0,3;;12;arc;;17,99;24,29;30
+444;1;bed_obl;N;hct9977db;Obloukové podloží 2-kolejné R=261.8/295.4, 30°;Gebogenes Gleisbettungselement 2-gleisig R=261.8/295.4, 30°;Curved track bed double-track R=261.8/295.4, 30°;Élément courbe de sous-couche pour voie double R=261.8/295.4, 30°;;6,3;0,3;;12;arc;;24,71;31,01;30

@@ -1,0 +1,604 @@
+/* ===== Jeden program: hlavička, pravý panel Vyvýšené dráhy ===== */
+.itrack-app-header{gap:12px}
+.kb-sub{margin-left:4px;padding-left:12px;border-left:1px solid var(--it-line-soft);color:var(--it-muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.kb-sp{flex:1}
+.kb-manual{display:inline-flex;align-items:center;gap:4px;height:30px;padding:0 10px;border:1px solid var(--it-ctl-line);border-radius:var(--it-r);background:var(--it-ctl);color:var(--it-text);font-weight:700;text-decoration:none;white-space:nowrap}
+.kb-manual:hover{background:var(--it-hover)}
+/* oba panely stejně široké */
+.wrap{--left-panel-width:260px!important;--right-panel-width:260px!important}
+@media(min-width:851px) and (max-width:1100px){.wrap{--left-panel-width:225px!important;--right-panel-width:225px!important}}
+/* záhlaví panelů: název + připnutí, pod ním stav dat (vlevo i vpravo stejně) */
+.kb-ptitle,#lbl3D::before{font-size:var(--it-fs-l);font-weight:700;color:var(--it-text);flex:1}
+#lbl3D{font-size:0!important;flex:1}#lbl3D::before{content:attr(data-kb)}#lbl3D:not([data-kb])::before{content:"Vyvýšené dráhy"}
+.kb-lstatus{flex:none!important;margin:0 0 8px}
+.kb-dstatus{flex:none;margin:0 0 8px;font-size:var(--it-fs-s)}
+.kb-dstatus.dr .lp-data{justify-content:flex-start;gap:6px}
+.kb-dstatus.dr .lp-badge{font-size:var(--it-fs-s);gap:5px}
+.kb-dstatus.dr .lp-link{font-size:var(--it-fs-s)}
+.kb-dstatus.dr .lp-more summary{font-size:var(--it-fs-s)}
+.kb-dstatus.dr .lp-more .it-status{font-size:var(--it-fs-s);margin:1px 0;text-decoration:underline;cursor:pointer}
+/* pravý panel */
+#axonStrip{display:flex!important;flex-direction:column;min-height:0;overflow:hidden;gap:0!important}
+#dr-panel{flex:1;min-height:0;display:flex;flex-direction:column;font-size:var(--it-fs)}
+.dr-body{flex:1;min-height:0;overflow:auto;padding-right:2px}
+.dr-foot{flex:none;padding-top:8px}
+.dr-foot #dr-billOpen{width:100%}
+#dr-kindChips,#dr-view3d,#dr-scaleSeg{display:none!important}
+#dr-panel .section-title{font-weight:700;font-size:var(--it-fs);display:flex;align-items:center;justify-content:space-between;margin:2px 0 4px}
+#dr-panel .section-title .lp-info{width:20px;height:20px;min-height:0;padding:0;font-size:11px}
+#dr-panel .itrack-accordion>summary{display:flex;align-items:center;gap:7px;cursor:pointer;list-style:none;padding:7px 0;font-weight:700}
+#dr-panel .itrack-accordion>summary::before{content:"";flex:none;margin-left:2px;padding:3px;border:solid #475467;border-width:0 1.6px 1.6px 0;transform:rotate(-45deg);transition:transform .12s}
+#dr-panel .itrack-accordion[open]>summary::before{transform:rotate(45deg)}
+#dr-panel .itrack-accordion>summary::-webkit-details-marker{display:none}
+#dr-panel .kb-cnt{margin-left:auto;display:inline-flex;gap:3px}
+#dr-panel .cnt{display:inline-block;min-width:16px;padding:0 5px;border-radius:8px;font-size:10px;color:#fff;line-height:16px;font-weight:700;font-style:normal;text-align:center}
+#dr-panel .cnt.e{background:#d92d20}#dr-panel .cnt.w{background:#1570ef}#dr-panel .cnt.on{background:#0f9d8f}
+/* výběry „popisek – rolovací menu“ a řádek díl + ＋ jako u desek vlevo */
+#dr-panel .board-filters{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 6px;align-items:center;margin:5px 0}
+#dr-panel .board-filters label{font-size:var(--it-fs-s);color:var(--it-muted)}
+#dr-panel .board-filters select,#dr-panel select{height:26px;min-height:26px;font-size:var(--it-fs-s);padding:2px 4px}
+#dr-panel .inline{display:flex;gap:4px;align-items:center}
+#dr-panel .inline>select{flex:1;min-width:0}
+#dr-panel .inline>button{width:var(--it-ctl);height:var(--it-ctl);padding:0;flex:none;font-size:15px}
+#dr-panel .kb-seg{border-radius:var(--it-r)}
+#dr-panel .kb-seg button{min-height:26px;height:26px;padding:0 4px;font-size:var(--it-fs-s)}
+#dr-panel .kb-full{width:100%}
+/* obsah sekcí modulu – kompaktně jako levý panel */
+#dr-panel .lp-sec{padding:2px 1px 9px;background:none;border:0;gap:6px}
+#dr-panel .kb-acc .lp-h{min-height:0;justify-content:flex-end;text-transform:none;letter-spacing:0;font-weight:400;font-size:var(--it-fs-s)}
+#dr-panel .kb-acc .lp-h>span:first-child{display:none}
+#dr-panel .kb-acc .lp-h:not(:has(>:not(span:first-child))){display:none}
+#dr-panel button{min-height:26px;font-size:var(--it-fs-s);padding:3px 6px}
+#dr-panel input[type=number],#dr-panel input[type=text]{height:26px;min-height:26px;font-size:var(--it-fs-s);padding:2px 5px}
+#dr-panel .lp-g2,#dr-panel .lp-g3,#dr-panel .lp-g4{gap:4px}
+#dr-panel .lp-g3>button{min-height:26px}
+#dr-panel .lp-ico{flex-direction:row!important;gap:4px;min-height:26px!important;font-size:var(--it-fs-s);line-height:1.2;justify-content:center}
+#dr-panel .lp-ico b{font-size:13px}
+#dr-panel .lp-full{min-height:26px;margin-top:4px!important}
+#dr-panel h4{margin:8px 0 0;font-size:var(--it-fs);font-weight:700}
+#dr-panel .lp-title{font-size:var(--it-fs-l)}
+#dr-panel .lp-subt{font-size:var(--it-fs-s)}
+#dr-panel .lp-kv{font-size:var(--it-fs-s);gap:2px 8px}
+#dr-panel .lp-stack label,#dr-panel .lp-fld label,#dr-panel .lp-fld3 label{font-size:var(--it-fs-s)}
+#dr-panel .lp-fld{grid-template-columns:minmax(0,1fr) 80px}
+#dr-panel .lp-fld3{grid-template-columns:minmax(0,1fr) 32px 32px}
+#dr-panel .lp-fld3 button{padding:0}
+#dr-panel .lp-chk,#dr-panel .lp-check{font-size:var(--it-fs-s)}
+#dr-panel .hint{font-size:var(--it-fs-s)}
+#dr-panel .lp-empty{font-size:var(--it-fs-s);color:var(--it-muted);margin:2px 0}
+/* společné měřítko v horní liště */
+.kb-scale{display:inline-flex;align-items:center;gap:5px;margin-left:6px;font-size:var(--it-fs-s);color:var(--it-muted);white-space:nowrap}
+.kb-scale select{height:30px;font-size:var(--it-fs);padding:2px 4px;color:var(--it-text)}
+.workspace-wrap.orbit-mode .dr.legend,.workspace-wrap.orbit-mode .rond-card.dr{display:none}
+/* diagnostika výkonu hlavního programu – přesunuto do hlavičky, aby nezakrývala tlačítko Výkaz drah */
+#perf175Button{top:9px!important;bottom:auto!important;right:360px!important;padding:5px 9px!important}
+/* tlačítka nápovědy a zrušení výběru na řádku nadpisu skupiny Vybraný díl */
+#dr-panel #kbAccSel .lp-h{margin-top:-31px;margin-bottom:4px;position:relative;pointer-events:none}
+#dr-panel #kbAccSel .lp-h button{pointer-events:auto;width:22px;height:22px;min-height:0;padding:0}
+/* KROK 2: vrstvy drah, přidání a přejmenování vrstev, Z drah jen pro čtení, společný výkaz */
+.kb-trk.kb-nolbl text{display:none}
+.kb-trk.kb-locked,.kb-trk.kb-locked *{pointer-events:none!important}
+.kb-swatch{cursor:pointer}
+.kb-swatch:hover{outline:2px solid #1570ef;outline-offset:1px}
+
+.kb-lname{cursor:text}
+.kb-lname-edit{width:100%;min-width:0;height:22px;font-size:12px;padding:1px 4px}
+.kb-layer-add{display:flex;gap:4px;margin:6px 0 2px}
+.kb-layer-add button{flex:1;min-height:24px;font-size:11px;padding:2px 4px}
+#objectZ.kb-ro{background:#f2f4f7;color:#475467;cursor:default}
+tr.kb-first-track>td{border-top:2px solid #98a2b3}
+
+/* popisky drah větší – srovnatelné s popisky desek */
+.dr .lbl-sec,.lbl-sec.dr{font-size:44px!important;stroke-width:5px!important}
+.dr .lbl-seg.cut{font-size:40px!important}
+
+.dr .app, .app.dr{flex:1;min-height:0;display:grid;grid-template-columns:260px minmax(0,1fr);gap:8px;padding:8px}
+.dr .side, .side.dr{min-height:0;overflow:auto;display:flex;flex-direction:column}
+.dr .side p, .side.dr p{margin:0}
+.dr .test-badge, .test-badge.dr{display:inline-block;margin-left:10px;padding:2px 7px;border-radius:4px;background:#fff3cd;color:#7a5b00;border:1px solid #e6c65c;font-size:var(--it-fs-s);font-weight:700}
+.dr .row, .row.dr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 6px;align-items:center;margin:4px 0}
+.dr .row label, .row.dr label,.dr .lbl, .lbl.dr{font-size:var(--it-fs-s);color:var(--it-muted)}
+.dr .row select, .row.dr select,.dr .row input, .row.dr input{width:100%}
+.dr .grid3, .grid3.dr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:4px 0}
+.dr .grid3 label, .grid3.dr label{display:flex;flex-direction:column;gap:2px;font-size:var(--it-fs-s);color:var(--it-muted)}
+.dr .grid3 input, .grid3.dr input{width:100%}
+.dr .btnrow, .btnrow.dr{display:flex;gap:4px;margin-top:6px}
+.dr .btnrow button, .btnrow.dr button{flex:1}
+.dr .hint, .hint.dr{font-size:var(--it-fs-s);color:var(--it-muted);margin:6px 0 0;line-height:1.4}
+.dr .info dl, .info.dr dl{display:grid;grid-template-columns:1fr auto;gap:2px 8px;margin:4px 0}
+.dr .info dt, .info.dr dt{color:#344054}
+.dr .info dd, .info.dr dd{margin:0;text-align:right;font-weight:700}
+.dr .posts-table, .posts-table.dr{width:100%;border-collapse:collapse;font-size:var(--it-fs-s);margin-top:6px}
+.dr .posts-table td, .posts-table.dr td,.dr .posts-table th, .posts-table.dr th{padding:3px 4px;border-bottom:1px solid var(--it-line-soft);text-align:left}
+.dr .posts-table td.err, .posts-table.dr td.err{color:var(--it-warn)}
+.dr .checks, .checks.dr{font-size:var(--it-fs-s);line-height:1.45}
+.dr .checks li, .checks.dr li{margin:2px 0}
+.dr .checks .ok, .checks.dr .ok{color:#067647}
+.dr .checks .err, .checks.dr .err{color:var(--it-warn)}
+.dr .checks .warn, .checks.dr .warn{color:#1849a9}
+.dr .checks .info, .checks.dr .info{color:#475467}
+.dr ul.checks, ul.checks.dr{padding-left:0;margin:4px 0;list-style:none}
+.dr ul.checks li, ul.checks.dr li{position:relative;padding-left:16px}
+.dr ul.checks li::before, ul.checks.dr li::before{content:"";position:absolute;left:3px;top:.5em;width:8px;height:8px;border-radius:50%;background:#98a2b3}
+.dr ul.checks li.ok::before, ul.checks.dr li.ok::before{background:#2f7d4f}
+.dr ul.checks li.err::before, ul.checks.dr li.err::before{background:#b42318}
+.dr ul.checks li.warn::before, ul.checks.dr li.warn::before{background:#1570ef}
+.dr #dr-checks .chk-head, #dr-checks.dr .chk-head{flex-direction:column;align-items:flex-start;gap:2px}
+.dr .chk-n, .chk-n.dr{display:flex;gap:10px;flex-wrap:wrap;font-weight:400;color:#475467;white-space:nowrap}
+.dr .chk-c, .chk-c.dr{display:inline-flex;align-items:center;gap:4px}
+.dr .chk-legend, .chk-legend.dr{display:flex;flex-wrap:wrap;gap:4px 12px;margin:2px 0 6px;font-size:11.5px;color:#475467}
+.dr .chk-legend span, .chk-legend.dr span{display:inline-flex;align-items:center;gap:4px}
+.dr .viewer, .viewer.dr{min-width:0;min-height:0;display:flex;flex-direction:column;padding:8px}
+.dr .toolbar, .toolbar.dr{display:flex;align-items:center;flex-wrap:wrap;gap:4px;padding-bottom:6px;margin-bottom:6px;border-bottom:1px solid var(--it-line-soft)}
+.dr .toolbar .tb-sep, .toolbar.dr .tb-sep{width:1px;height:20px;background:var(--it-line);margin:0 3px}
+.dr .toolbar button, .toolbar.dr button{min-width:var(--it-ctl)}
+.dr .toolbar .icon, .toolbar.dr .icon{width:17px;height:17px}
+.dr .toolbar button:has(.icon), .toolbar.dr button:has(.icon){gap:5px}
+.dr .toolbar .spacer, .toolbar.dr .spacer{flex:1}
+.dr .zoom-pct, .zoom-pct.dr{min-width:52px;text-align:center;font-size:var(--it-fs-s);color:var(--it-muted);font-variant-numeric:tabular-nums}
+.dr .stage, .stage.dr{position:relative;flex:1;min-height:0;border:1px solid var(--it-line);border-radius:6px;background:#fff;overflow:hidden}
+.dr #dr-plan2d, #dr-plan2d.dr{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;user-select:none;cursor:default}
+.dr #dr-view3d, #dr-view3d.dr{position:absolute;inset:0;width:100%;height:100%;display:none;touch-action:none;cursor:grab}
+.dr .stage.is-3d #dr-plan2d, .stage.is-3d.dr #dr-plan2d{display:none}
+.dr .stage.is-3d #dr-view3d, .stage.is-3d.dr #dr-view3d{display:block}
+.dr .mode-banner, .mode-banner.dr{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:5;max-width:calc(100% - 20px);padding:7px 12px;border-radius:var(--it-r);background:rgba(29,39,51,.95);color:#fff;font-size:var(--it-fs);box-shadow:0 3px 12px rgba(0,0,0,.2)}
+.dr .drtoast, .drtoast.dr{position:absolute;right:10px;bottom:10px;z-index:6;max-width:min(520px,calc(100% - 20px));padding:7px 11px;border-radius:var(--it-r);background:var(--it-press);color:#fff;font-size:var(--it-fs);display:none}
+.dr .drtoast.visible, .drtoast.visible.dr{display:block}
+.dr .drtoast.err, .drtoast.err.dr{background:#fff;color:var(--it-warn);border:1px solid var(--it-warn)}
+.dr .legend, .legend.dr{position:absolute;left:10px;bottom:10px;z-index:4;display:flex;flex-wrap:wrap;gap:4px 10px;padding:5px 8px;border-radius:var(--it-r);background:rgba(255,255,255,.92);font-size:var(--it-fs-s);color:#344054;pointer-events:none}
+.dr .legend i, .legend.dr i{display:inline-block;width:11px;height:11px;margin-right:4px;border:1px solid #8a939e;border-radius:2px;vertical-align:-1px}
+.dr .seg, .seg.dr{stroke:#333;stroke-width:1.2;vector-effect:non-scaling-stroke;cursor:grab}
+.dr .seg.sel-sec, .seg.sel-sec.dr{stroke:#7c3aed;stroke-width:2.5}
+.dr .seg.sel, .seg.sel.dr{stroke:#c21c1c;stroke-width:3.5}
+.dr .seg.coll, .seg.coll.dr{stroke:#e24a32;stroke-dasharray:6 4;stroke-width:3}
+.dr .box, .box.dr{fill:#eef0f3;stroke:#98a2b3;stroke-width:1.2;vector-effect:non-scaling-stroke;cursor:grab}
+.dr .box.sel, .box.sel.dr{stroke:#c21c1c;stroke-width:2.5}
+.dr .wedge, .wedge.dr{fill:#344054;pointer-events:none}
+.dr .post, .post.dr{fill:#5b6b7a;stroke:#1d2733;stroke-width:.8;vector-effect:non-scaling-stroke;pointer-events:none}
+.dr .post.err, .post.err.dr{fill:#e24a32}
+.dr .post-preview, .post-preview.dr{fill:none;stroke:#5b6b7a;stroke-width:1.2;stroke-dasharray:4 3;vector-effect:non-scaling-stroke;pointer-events:none}
+.dr .post-preview.err, .post-preview.err.dr{stroke:#e24a32}
+.dr .foot, .foot.dr{fill:none;stroke:#8a939e;stroke-width:.8;vector-effect:non-scaling-stroke;pointer-events:none}
+.foot.clash{fill:rgba(226,74,50,.28)!important;stroke:#e24a32!important;stroke-width:1.6!important}
+.dr .port, .port.dr{stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke;cursor:pointer}
+.dr .port.ok, .port.ok.dr{fill:#16a34a}
+.dr .port.bad, .port.bad.dr{fill:#dc2626}
+.dr .port.pref, .port.pref.dr{stroke:#111;stroke-width:3}
+.dr .lbl-seg, .lbl-seg.dr{font:16px Arial;fill:#1d2733;pointer-events:none;text-anchor:middle;dominant-baseline:middle}
+.dr .lbl-box, .lbl-box.dr{font:18px Arial;fill:#475467;pointer-events:none}
+.dr #dr-billDialog, #dr-billDialog.dr{width:min(980px,96vw);max-width:96vw;max-height:90vh;padding:0;overflow:hidden;display:none;flex-direction:column}
+.dr #dr-billDialog[open], #dr-billDialog[open].dr{display:flex}
+.dr #dr-billDialog .content, #dr-billDialog.dr .content{padding:10px 16px;overflow:auto}
+.dr #dr-billDialog td.num, #dr-billDialog.dr td.num,.dr #dr-billDialog th.num, #dr-billDialog.dr th.num{text-align:right;white-space:nowrap}
+.dr #dr-msgDialog, #dr-msgDialog.dr{width:min(620px,94vw);padding:0;overflow:hidden;display:none;flex-direction:column}
+.dr #dr-msgDialog[open], #dr-msgDialog[open].dr{display:flex}
+.dr #dr-msgDialog .content, #dr-msgDialog.dr .content{padding:12px 16px;overflow:auto;line-height:1.45}
+.dr #dr-msgDialog .content ul, #dr-msgDialog.dr .content ul{margin:6px 0;padding-left:18px}
+.dr #dr-msgDialog .it-dialog-foot, #dr-msgDialog.dr .it-dialog-foot{display:flex;gap:6px;justify-content:flex-end;padding:10px 16px}
+.dr .edge-pick, .edge-pick.dr{stroke:#16a34a;stroke-width:6;vector-effect:non-scaling-stroke;cursor:pointer;opacity:.75}
+.dr .edge-pick:hover, .edge-pick.dr:hover{stroke:#15803d;opacity:1}
+.dr .seg.multi, .seg.multi.dr{stroke:#c21c1c;stroke-width:2.5;stroke-dasharray:5 3}
+.dr .asm-row, .asm-row.dr{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.dr .asm-row button, .asm-row.dr button{flex:1 1 auto}
+.dr #dr-msgDialog li.muted, #dr-msgDialog.dr li.muted{color:#98a2b3}
+.dr #dr-msgDialog .err, #dr-msgDialog.dr .err{color:var(--it-warn)}
+.dr #dr-msgDialog .ok, #dr-msgDialog.dr .ok{color:#067647;font-weight:600}
+.dr #dr-msgDialog p.err, #dr-msgDialog.dr p.err{color:var(--it-warn)}
+.dr .app, .app.dr{grid-template-columns:340px minmax(0,1fr)}
+.dr .lp, .lp.dr{padding:0!important;display:flex;flex-direction:column;overflow:hidden}
+.dr .lp-scroll, .lp-scroll.dr{flex:1;min-height:0;overflow:auto}
+.dr .lp-sec, .lp-sec.dr{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-bottom:1px solid var(--it-line-soft);background:var(--it-subtle)}
+.dr .lp-white, .lp-white.dr{background:#fff}
+.dr .lp-h, .lp-h.dr{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:22px;font-weight:700;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#4a5662}
+.dr .lp-hbtns, .lp-hbtns.dr{display:flex;gap:4px}
+.dr .lp-info, .lp-info.dr{width:22px;height:22px;min-height:22px;padding:0;border-radius:50%;font-weight:700;font-size:11px;color:#4a5662;text-transform:none;letter-spacing:0}
+.dr .lp-info[aria-pressed="true"], .lp-info[aria-pressed="true"].dr{background:var(--it-press);color:#fff}
+.dr .lp-link, .lp-link.dr{min-height:0;padding:0;border:0;background:none;color:#1f5f8b;text-decoration:underline;font-size:12px;text-transform:none;letter-spacing:0;font-weight:400}
+.dr .lp-link:hover:not(:disabled), .lp-link.dr:hover:not(:disabled){background:none;color:#174a6d}
+.dr .lp-count, .lp-count.dr{font-family:Consolas,monospace;font-weight:400;letter-spacing:0;color:var(--it-muted)}
+.dr .lp-seg, .lp-seg.dr{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border:1px solid var(--it-ctl-line);border-radius:var(--it-r);overflow:hidden}
+.dr .lp-seg button, .lp-seg.dr button{border:0;border-radius:0;border-right:1px solid var(--it-ctl-line);min-height:30px}
+.dr .lp-seg button:last-child, .lp-seg.dr button:last-child{border-right:0}
+.dr .lp-g2, .lp-g2.dr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.dr .lp-g3, .lp-g3.dr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.dr .lp-g2>button, .lp-g2.dr>button,.dr .lp-g3>button, .lp-g3.dr>button{min-height:32px;min-width:0}
+.dr .lp-chip.on, .lp-chip.on.dr{border-color:var(--it-press);background:#e6ebf1;font-weight:700}
+.dr .lp-full, .lp-full.dr{width:100%;min-height:34px}
+.dr .lp-stack, .lp-stack.dr{display:flex;flex-direction:column;gap:3px;min-width:0}
+.dr .lp-stack label, .lp-stack.dr label,.dr .lp-fld label, .lp-fld.dr label,.dr .lp-fld3 label, .lp-fld3.dr label{font-size:11px;color:var(--it-muted)}
+.dr .lp-stack select, .lp-stack.dr select,.dr .lp-stack input, .lp-stack.dr input{width:100%}
+.dr .lp-fld, .lp-fld.dr{display:grid;grid-template-columns:minmax(0,1fr) 88px;gap:3px 6px;align-items:end}
+.dr .lp-fld label, .lp-fld.dr label{grid-column:1/-1}
+.dr .lp-fld3, .lp-fld3.dr{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;gap:3px 6px}
+.dr .lp-fld3 label, .lp-fld3.dr label{grid-column:1/-1}
+.dr .lp-fld input, .lp-fld.dr input,.dr .lp-fld3 input, .lp-fld3.dr input{width:100%}
+.dr .lp-data, .lp-data.dr{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.dr .lp-badge, .lp-badge.dr{display:inline-flex;align-items:center;gap:6px;font-size:12px}
+.dr .lp-dot, .lp-dot.dr{width:9px;height:9px;border-radius:50%;background:#98a2b3;display:inline-block;flex:none}
+.dr .lp-dot.ok, .lp-dot.ok.dr{background:#2f7d4f}
+.dr .lp-dot.err, .lp-dot.err.dr{background:#b42318}
+.dr .lp-dot.warn, .lp-dot.warn.dr{background:#1570ef}
+.dr .lp-more summary, .lp-more.dr summary{cursor:pointer;color:var(--it-muted);font-size:11px}
+.dr .lp-more .itrack-data-statuses, .lp-more.dr .itrack-data-statuses{margin-top:6px}
+.dr .lp-list, .lp-list.dr{display:flex;flex-direction:column;gap:4px}
+.dr .lp-row, .lp-row.dr{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:32px;padding:4px 10px;background:#fff;text-align:left}
+.dr .lp-row.on, .lp-row.on.dr{border-color:var(--it-press);box-shadow:inset 3px 0 0 var(--it-press)}
+.dr .lp-row .lp-count, .lp-row.dr .lp-count{font-size:11px}
+.dr .lp-empty, .lp-empty.dr{color:var(--it-muted)}
+.dr .lp-sel .hint, .lp-sel.dr .hint,.dr .lp-sec .hint, .lp-sec.dr .hint{display:none}
+.dr .lp-sec.show-hints .hint, .lp-sec.show-hints.dr .hint,.dr .lp-sel .hint.keep, .lp-sel.dr .hint.keep{display:block}
+.dr .lp-sel h4, .lp-sel.dr h4{margin:6px 0 0;font-size:12.5px;color:var(--it-text)}
+.dr .lp-title, .lp-title.dr{font-size:14px;font-weight:700}
+.dr .lp-subt, .lp-subt.dr{font-size:11.5px;color:var(--it-muted)}
+.dr .lp-kv, .lp-kv.dr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;margin:0}
+.dr .lp-kv dt, .lp-kv.dr dt{color:var(--it-muted)}
+.dr .lp-kv dd, .lp-kv.dr dd{margin:0;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.dr .lp-ico, .lp-ico.dr{flex-direction:column;gap:1px;min-height:42px!important;font-size:11px;line-height:1.1}
+.dr .lp-ico b, .lp-ico.dr b{font-size:15px;font-weight:700}
+.dr .lp-pt, .lp-pt.dr{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:4px}
+.dr .lp-pt span, .lp-pt.dr span,.dr .lp-pt button, .lp-pt.dr button{border:1px solid var(--it-line);border-radius:4px;background:#fff;text-align:center;padding:2px 0;font-size:11px;line-height:1.25;min-width:0;height:auto;color:inherit}
+.dr .lp-pt button, .lp-pt.dr button{cursor:pointer}
+.dr .lp-pt button:hover, .lp-pt.dr button:hover{background:var(--it-hover)}
+.dr .lp-pt button.on, .lp-pt.dr button.on{background:#d1e9ff;border-color:#1570ef;font-weight:700}
+.dr .lp-pt .err, .lp-pt.dr .err{border-color:#b42318;color:#b42318}
+.dr .lp-pt span.sum, .lp-pt.dr span.sum{border-style:dashed}
+.dr .lp-sel details summary, .lp-sel.dr details summary{cursor:pointer;color:#1f5f8b;font-size:12px}
+.dr .lp-sel .btnrow, .lp-sel.dr .btnrow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}
+.dr .lp-sum, .lp-sum.dr{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.dr .lp-sum p, .lp-sum.dr p{flex-basis:100%;margin:0;font-size:12px}
+.dr .lp-sum .warn, .lp-sum.dr .warn{color:#1849a9}
+.dr .lp-sum .err, .lp-sum.dr .err{color:#b42318}
+.dr .lp-sum .ok, .lp-sum.dr .ok{color:#2f7d4f}
+.dr .lp-foot, .lp-foot.dr{display:flex;flex-direction:column;gap:6px;padding:10px 14px;border-top:1px solid var(--it-line);background:#fff}
+.dr .hl-seg, .hl-seg.dr{fill:none;stroke:#e11d48;stroke-width:14px;stroke-opacity:.55;vector-effect:non-scaling-stroke;stroke-width:6px;pointer-events:none;animation:hlp 1.2s ease-in-out infinite}
+.dr .hl-post, .hl-post.dr{fill:rgba(225,29,72,.12);stroke:#e11d48;stroke-width:3px;vector-effect:non-scaling-stroke;pointer-events:none;animation:hlp 1.2s ease-in-out infinite}
+
+@keyframes hlp{50%{stroke-opacity:.2}}
+@media (prefers-reduced-motion:reduce){.dr .hl-seg, .hl-seg.dr,.dr .hl-post, .hl-post.dr{animation:none}}
+.dr .box-pick, .box-pick.dr{fill:rgba(37,99,235,.10);stroke:#2563eb;stroke-width:3px;vector-effect:non-scaling-stroke;cursor:pointer}
+.dr .box-pick:hover, .box-pick.dr:hover{fill:rgba(37,99,235,.22)}
+.dr .box-pick.on, .box-pick.on.dr{fill:rgba(37,99,235,.30)}
+.dr #dr-checks li, #dr-checks.dr li{cursor:pointer;border-radius:4px}
+.dr #dr-checks li:hover, #dr-checks.dr li:hover{background:var(--it-hover)}
+.dr #dr-checks li.hl-on, #dr-checks.dr li.hl-on,.dr #dr-checksSum p.hl-on, #dr-checksSum.dr p.hl-on{outline:2px solid #e11d48;outline-offset:1px}
+.dr #dr-checksSum p, #dr-checksSum.dr p{cursor:pointer}
+.dr .lp-sel #dr-secInfo>.lp-g2, .lp-sel.dr #dr-secInfo>.lp-g2,.dr .lp-sel #dr-secInfo>.lp-g3, .lp-sel.dr #dr-secInfo>.lp-g3,.dr .lp-sel #dr-secInfo>.lp-stack, .lp-sel.dr #dr-secInfo>.lp-stack,.dr .lp-sel #dr-secInfo>.lp-fld, .lp-sel.dr #dr-secInfo>.lp-fld,.dr .lp-sel #dr-secInfo>.lp-fld3, .lp-sel.dr #dr-secInfo>.lp-fld3,.dr .lp-sel #dr-secInfo>.btnrow, .lp-sel.dr #dr-secInfo>.btnrow,.dr .lp-sel #dr-secInfo>.lp-pt, .lp-sel.dr #dr-secInfo>.lp-pt{margin-top:6px}
+.dr .lbl-sec, .lbl-sec.dr{font:bold 40px Arial;fill:#1f5f8b;pointer-events:none;text-anchor:middle;dominant-baseline:middle;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.dr .chk-grp, .chk-grp.dr{margin-top:8px}
+.dr .chk-head, .chk-head.dr{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:28px;padding:3px 8px;background:#fff;text-align:left;font-size:12px}
+.dr .chk-head.hl-on, .chk-head.hl-on.dr{outline:2px solid #e11d48;outline-offset:1px}
+.dr .chk-n, .chk-n.dr{display:inline-flex;align-items:center;gap:4px;font-variant-numeric:tabular-nums}
+.dr .chk-grp .checks, .chk-grp.dr .checks{margin-top:4px}
+.dr .lbl-rise, .lbl-rise.dr{font:bold 13px Arial;fill:#7a3e00;pointer-events:none;text-anchor:middle;dominant-baseline:middle;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.dr .lbl-rise.sub, .lbl-rise.sub.dr{font:11px Arial;fill:#7a3e00}
+.dr .it-palette, .it-palette.dr{position:absolute;z-index:8;display:flex;align-items:center;gap:3px;width:max-content;padding:3px;background:#fff;border:1px solid #8a939e;border-radius:6px;box-shadow:0 3px 10px rgba(16,24,40,.18);white-space:nowrap}
+.dr .it-palette[hidden], .it-palette[hidden].dr{display:none}
+.dr .it-palette>button, .it-palette.dr>button{width:var(--it-ctl);height:var(--it-ctl);min-width:0;padding:0;font-size:19px;line-height:1}
+.dr .it-palette>button[hidden], .it-palette.dr>button[hidden]{display:none}
+.dr .it-palette>button svg, .it-palette.dr>button svg{width:19px;height:19px}
+.dr .it-palette-grip, .it-palette-grip.dr{display:inline-flex;align-items:center;justify-content:center;width:18px;height:var(--it-ctl);margin-right:2px;cursor:move;touch-action:none;user-select:none;font-size:16px;color:var(--it-faint);border-right:1px solid var(--it-line-soft)}
+.dr .lp-check, .lp-check.dr{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--it-text)}
+.dr .lbl-cross, .lbl-cross.dr{font:bold 11px Arial;fill:#1849a9;text-anchor:middle;dominant-baseline:middle;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.dr .lbl-cross.bad, .lbl-cross.bad.dr{fill:#b42318}
+.dr .lp-switch, .lp-switch.dr{display:inline-flex;align-items:center;gap:5px;font-size:11px;text-transform:none;letter-spacing:0;font-weight:400;color:var(--it-text)}
+.dr .lp-g4, .lp-g4.dr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.dr .lp-g4 label, .lp-g4.dr label{font-size:11px;color:var(--it-muted);display:flex;flex-direction:column;gap:2px}
+.dr .lp-g4 input, .lp-g4.dr input{width:100%}
+.dr #dr-secExpert .lp-seg button.on, #dr-secExpert.dr .lp-seg button.on{background:var(--it-press);color:#fff}
+.dr #dr-expertBody:not([hidden]), #dr-expertBody.dr:not([hidden]){display:flex;flex-direction:column;gap:8px}
+.dr .split-mark, .split-mark.dr{stroke:#7c3aed;stroke-width:3;stroke-dasharray:6 4;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.dr #dr-tbSplit.on, #dr-tbSplit.on.dr{background:#ede9fe;border-color:#7c3aed}
+.dr .rond-card, .rond-card.dr{position:absolute;left:12px;top:12px;z-index:7;width:min(360px,calc(100% - 24px));padding:12px 14px 12px 16px;background:#fff;border:1px solid #8a939e;border-left:5px solid #1570ef;border-radius:8px;box-shadow:0 6px 18px rgba(16,24,40,.22);font-size:13px;line-height:1.45;color:#1f2933}
+.dr .rond-card[hidden], .rond-card[hidden].dr{display:none}
+.dr .rond-card p, .rond-card.dr p{margin:6px 0}
+.dr .rc-title, .rc-title.dr{font-weight:700;font-size:15px;color:#1849a9;padding-right:24px}
+.dr .rc-warn, .rc-warn.dr{color:#1849a9}
+.dr .rc-btns, .rc-btns.dr{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.dr .rc-btns>*, .rc-btns.dr>*{height:32px;padding:0 10px;font-size:13px}
+.dr .rc-link, .rc-link.dr{display:inline-flex;align-items:center;text-decoration:none;border-radius:6px;background:var(--it-press);border:1px solid var(--it-press);color:#fff;font-weight:700}
+.dr .rc-link:hover, .rc-link.dr:hover{filter:brightness(1.15)}
+.dr .rc-x, .rc-x.dr{position:absolute;right:6px;top:6px;width:26px;height:26px;padding:0;border:0;background:transparent;font-size:18px;line-height:1;color:#475467}
+.dr .chk-legend .chk-tip, .chk-legend.dr .chk-tip{flex-basis:100%;color:#667085}
+.dr .rc-code, .rc-code.dr{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:8px 0 4px;padding:6px 8px;background:#f2f4f7;border-radius:6px}
+.dr .rc-code span, .rc-code.dr span{flex-basis:100%;font-size:11.5px;color:#475467}
+.dr .rc-code code, .rc-code.dr code,.dr .rc-inline, .rc-inline.dr{font:600 13px ui-monospace,Consolas,monospace;letter-spacing:.02em;color:#1f2933;user-select:all}
+.dr .rc-code code, .rc-code.dr code{flex:1}
+.dr .rc-code button, .rc-code.dr button{height:28px;padding:0 10px;font-size:12.5px}
+.dr .lbl-post, .lbl-post.dr{font:600 10.5px Arial;fill:#344054;text-anchor:middle;dominant-baseline:middle;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.dr .lbl-post.bad, .lbl-post.bad.dr{fill:#b42318}
+.dr .post.hlc, .post.hlc.dr{fill:#1570ef!important;stroke:#1570ef}
+.dr .hl-col, .hl-col.dr{fill:none;stroke:#1570ef;stroke-width:3;vector-effect:non-scaling-stroke}
+.dr .posts-table tr[data-colrow], .posts-table.dr tr[data-colrow]{cursor:pointer}
+.dr .posts-table tr[data-colrow]:hover, .posts-table.dr tr[data-colrow]:hover{background:var(--it-hover)}
+.dr .posts-table tr.on, .posts-table.dr tr.on{background:#d1e9ff}
+.dr .lbl-kink, .lbl-kink.dr{font:bold 12px Arial;text-anchor:middle;dominant-baseline:middle;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.dr .lbl-kink.ok, .lbl-kink.ok.dr{fill:#067647}
+.dr .lbl-kink.warn, .lbl-kink.warn.dr{fill:#1849a9}
+/* KROK 97: S-oblouk = modré varování – barva jako .lbl-kink.warn */
+.dr .lbl-kink.err, .lbl-kink.err.dr{fill:#b42318}
+.dr .lbl-kink.info, .lbl-kink.info.dr{fill:#475467}
+.dr .lp-hr, .lp-hr.dr{display:inline-flex;align-items:center;gap:6px}
+.dr .lp-fold, .lp-fold.dr{width:26px;height:26px;padding:0;font-size:14px;line-height:1}
+.dr .lp-fold[hidden], .lp-fold[hidden].dr{display:none}
+.dr #dr-expertSum, #dr-expertSum.dr{margin:4px 0 0}
+.dr .busy, .busy.dr{position:absolute;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;gap:12px;background:rgba(255,255,255,.55);font-size:15px;font-weight:600;color:#1f2933}
+.dr .busy[hidden], .busy[hidden].dr{display:none}
+.dr .busy .spin, .busy.dr .spin{width:28px;height:28px;border-radius:50%;border:4px solid #d0d5dd;border-top-color:#1570ef;animation:itspin .8s linear infinite}
+
+@keyframes itspin{to{transform:rotate(360deg)}}
+.dr #dr-msgBody .rk, #dr-msgBody.dr .rk{display:block;font-size:11.5px;font-weight:600;color:#1849a9;text-transform:uppercase;letter-spacing:.03em}
+.dr .lp-chk, .lp-chk.dr{display:flex;gap:8px;align-items:center;font-size:13px;margin:4px 0 2px;cursor:pointer}
+.dr .lp-chk input, .lp-chk.dr input{margin:0}
+.dr .post.zend, .post.zend.dr{fill:#0f9d8f;stroke:#0b6b62}
+.dr .lbl-post.z, .lbl-post.z.dr{fill:#0b7a6f}
+.dr .ron-dlg, .ron-dlg.dr{width:min(560px,94vw);position:relative}
+.dr .ron-grid, .ron-grid.dr{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.dr .ron-val, .ron-val.dr{height:34px;display:flex;align-items:center;font-weight:600}
+.dr .ron-num, .ron-num.dr{display:grid;grid-template-columns:34px 1fr 34px;gap:6px}
+.dr .ron-num input, .ron-num.dr input{text-align:center;min-width:0}
+.dr .ron-prev, .ron-prev.dr{margin-top:12px;border-top:1px solid #e3e6ea;padding-top:10px}
+.dr .ron-joke, .ron-joke.dr{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-1deg);z-index:5;width:300px;padding:18px 22px 16px;border:2px solid #272727;border-radius:22px;box-shadow:5px 6px 0 #27272722;background:#fffdf5;text-align:center;font-size:16px;line-height:1.45}
+.dr .ron-joke[hidden], .ron-joke[hidden].dr{display:none}
+.dr .ron-joke .joke-smile, .ron-joke.dr .joke-smile{display:block;width:70px;height:70px;margin:0 auto 8px;transform:rotate(-8deg)}
+.dr .ron-joke p, .ron-joke.dr p{font-weight:600;margin:0 0 12px}
+.dr .ron-joke button, .ron-joke.dr button{border:1px solid #272727;border-radius:15px;background:#fff;padding:5px 14px;cursor:pointer}
+@media(max-width:560px){.dr .ron-grid, .ron-grid.dr{grid-template-columns:1fr}}
+.dr .lbl-seg.cut, .lbl-seg.cut.dr{fill:#c21c1c;font-weight:700;font-size:24px;pointer-events:auto;cursor:help}
+.dr .hint.bill-adj, .hint.bill-adj.dr{color:#c21c1c;font-weight:600}
+.dr #dr-exSpan input.kb-changed{background:#fff6d6} .dr .box.locked, .box.locked.dr{cursor:default;pointer-events:none}
+.dr .lp-lock, .lp-lock.dr{width:28px;height:24px;padding:2px;display:inline-flex;align-items:center;justify-content:center;margin-right:6px}
+.dr .lp-lock .icon, .lp-lock.dr .icon{width:15px;height:15px}
+.dr .lp-lock.on, .lp-lock.on.dr{background:#1d2733;color:#fff;border-color:#1d2733}
+/* ===== Tmavý vzhled (přepínač v hlavičce) – desky a díly drah si ponechávají své barvy ===== */
+html[data-theme=dark]{color-scheme:dark;
+  --it-bg:#11161c;--it-panel:#1a2129;--it-subtle:#212932;--it-hover:#2a333d;--it-line:#34404c;--it-line-soft:#2a333d;
+  --it-text:#e4e8ee;--it-muted:#9aa6b4;--it-faint:#6b7684;--it-ctl-line:#4a5663;--it-press:#c9d2dc;--it-warn:#ff8a80;
+  --it-shadow:0 1px 2px rgba(0,0,0,.4);--it-shadow-pop:0 10px 32px rgba(0,0,0,.55)}
+html[data-theme=dark] body{background:var(--it-bg);color:var(--it-text)}
+html[data-theme=dark] header.itrack-app-header,html[data-theme=dark] .itrack-app-header{background:#161c23;border-color:var(--it-line);color:var(--it-text)}
+html[data-theme=dark] .itrack-brand strong,html[data-theme=dark] .itrack-brand small{color:#f2f4f7}
+html[data-theme=dark] button,html[data-theme=dark] select,html[data-theme=dark] input:not([type=checkbox]):not([type=color]):not([type=range]),html[data-theme=dark] textarea,html[data-theme=dark] .kb-manual{
+  background-color:#232c36;color:var(--it-text);border-color:var(--it-ctl-line)}
+html[data-theme=dark] button:hover:not(:disabled),html[data-theme=dark] .kb-manual:hover{background-color:#2d3843}
+html[data-theme=dark] button:disabled{color:#5d6875;background-color:#1e252d}
+html[data-theme=dark] button.it-primary,html[data-theme=dark] button[aria-pressed="true"],html[data-theme=dark] button.active,
+html[data-theme=dark] .lp-seg button.on,html[data-theme=dark] .kb-seg button.on{background:#e4e8ee!important;border-color:#e4e8ee!important;color:#11161c!important}
+html[data-theme=dark] .itrack-pin[aria-pressed=true]{background:#2c3a4c;border-color:#5b7395;color:var(--it-text)}
+html[data-theme=dark] input[type=checkbox]{accent-color:#7fb2ff}
+html[data-theme=dark] .panel,html[data-theme=dark] #axonStrip,html[data-theme=dark] aside.side{background:var(--it-panel);border-color:var(--it-line);color:var(--it-text)}
+html[data-theme=dark] .itrack-accordion>summary::before,html[data-theme=dark] #dr-panel .itrack-accordion>summary::before{border-color:#aab4c0}
+html[data-theme=dark] .itrack-accordion>summary:hover{color:#fff}
+html[data-theme=dark] .itrack-data-statuses #catalogStatus,html[data-theme=dark] .itrack-data-statuses #priceStatus{color:var(--it-text)!important}
+html[data-theme=dark] svg.icon,html[data-theme=dark] .toolbtn svg,html[data-theme=dark] .layer-head svg{stroke:currentColor}
+/* výkres */
+html[data-theme=dark] #workspace{background:#151b22;border-color:var(--it-line)}
+html[data-theme=dark] #grid50pattern path{stroke:#1d252e}
+html[data-theme=dark] #grid100 path{stroke:#26303a}
+html[data-theme=dark] #grid500 path{stroke:#36424e}
+html[data-theme=dark] #userArea{fill:#3d8bd6;fill-opacity:.12;stroke:#4f9be0}
+html[data-theme=dark] #workspaceLogo,html[data-theme=dark] #axesIndicator{filter:invert(1) hue-rotate(180deg) brightness(.92)}
+html[data-theme=dark] #axesIndicator{background:transparent!important}
+html[data-theme=dark] #bbox text{fill:#4fd1a5}
+html[data-theme=dark] #areaLayer text{fill:#7db8ee}
+html[data-theme=dark] .dr .lbl-sec{fill:#7fc1f0;stroke:#151b22}
+html[data-theme=dark] .dr .lbl-rise,html[data-theme=dark] .dr .lbl-rise.sub{fill:#f2b36b;stroke:#151b22}
+html[data-theme=dark] .dr .lbl-kink,html[data-theme=dark] .dr .lbl-post,html[data-theme=dark] .dr .lbl-cross{stroke:#151b22}
+html[data-theme=dark] .dr .lbl-kink.ok{fill:#4fd1a5}html[data-theme=dark] .dr .lbl-kink.warn{fill:#8ab8ff}
+html[data-theme=dark] .dr .lbl-post{fill:#d0d7e0}html[data-theme=dark] .dr .lbl-post.z{fill:#3fd0bf}html[data-theme=dark] .dr .lbl-post.bad{fill:#ff8a80}
+html[data-theme=dark] #orbitView{background:#1e242c;border-color:var(--it-line)}
+html[data-theme=dark] #orbitView,html[data-theme=dark] #orbitHelp{color:var(--it-text)}
+html[data-theme=dark] .viewport-scroll{accent-color:#7d8a99;filter:brightness(.85)}
+/* plovoucí prvky, zprávy, dialogy */
+html[data-theme=dark] .it-palette,html[data-theme=dark] .it-floating-panel,html[data-theme=dark] .draw-panel,html[data-theme=dark] .modal,html[data-theme=dark] .modal-backdrop>.modal,
+html[data-theme=dark] .dr .rond-card,html[data-theme=dark] .dr .mode-banner,html[data-theme=dark] .dr .lp-row,html[data-theme=dark] .dr .lp-white,html[data-theme=dark] .dr .lp-foot,html[data-theme=dark] .dr .lp-pt button,html[data-theme=dark] .dr .lp-pt span,
+html[data-theme=dark] .legend.dr,html[data-theme=dark] .dr .ron-joke{background:#1f2730!important;color:var(--it-text);border-color:#4a5663}
+html[data-theme=dark] .warning-banner,html[data-theme=dark] .it-alert-btn,html[data-theme=dark] #clearUnsupported,html[data-theme=dark] .it-note-warn,html[data-theme=dark] .toast.connection-alert,html[data-theme=dark] .dr .drtoast.err,
+html[data-theme=dark] #partsSupports,html[data-theme=dark] #partsCollisions,html[data-theme=dark] #partsConnections{background:#2a1a1a!important;color:#ffb4ab;border-color:#b4473d}
+html[data-theme=dark] dialog{background:#1a2129;color:var(--it-text);border-color:#4a5663}
+html[data-theme=dark] dialog::backdrop{background:rgba(0,0,0,.6)}
+html[data-theme=dark] .it-dialog-head,html[data-theme=dark] dialog table thead th,html[data-theme=dark] dialog th{background:#212932;color:var(--it-text);border-color:var(--it-line)}
+html[data-theme=dark] dialog td{border-color:var(--it-line)}
+html[data-theme=dark] .dr .rc-code,html[data-theme=dark] .dr .lp-chip.on{background:#2a333d}
+html[data-theme=dark] #objectZ.kb-ro{background:#1e252d;color:#9aa6b4}
+html[data-theme=dark] .kb-sub{color:var(--it-muted)}
+html[data-theme=dark] #dr-panel .cnt.on{background:#0f9d8f}
+html[data-theme=dark] #kb-zm rect{fill:#10283a;stroke:#3d8bd6}html[data-theme=dark] #kb-zm text{fill:#9fd0ff}
+html[data-theme=dark] #zMeasureOverlay rect{fill:#10283a}html[data-theme=dark] #zMeasureOverlay text{fill:#9fd0ff}
+html[data-theme=dark] #perf175Button,html[data-theme=dark] #perf175Panel{background:#1f2730;color:var(--it-text);border-color:#4a5663}
+/* přepínač vzhledu */
+.kb-theme{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;padding:0;border:1px solid var(--it-ctl-line);border-radius:var(--it-r);background:#fff;cursor:pointer;font-size:15px;line-height:1}
+.kb-theme svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html[data-theme=dark] .kb-theme{background:#232c36!important;color:#ffd666!important;border-color:var(--it-ctl-line)!important}
+html[data-theme=dark] .itrack-pinbar{background:var(--it-panel);border-color:var(--it-line-soft);color:var(--it-text)}
+html[data-theme=dark] #orbitHelp{background:rgba(26,33,41,.92);color:var(--it-text)}
+html[data-theme=dark] .layer-head span{color:var(--it-muted)}
+
+
+/* KROK 7: sloupky SA – režim úprav podpěr */
+.workspace-wrap.sa-editing #boards,.workspace-wrap.sa-editing #dr-layer,.workspace-wrap.sa-editing #planLayer,.workspace-wrap.sa-editing #roomLayer,.workspace-wrap.sa-editing #bbox{opacity:.22;pointer-events:none!important}
+.workspace-wrap.sa-editing .it-palette,.workspace-wrap.sa-editing #dr-palette{display:none!important}
+.it-floating-panel.sa-panel{left:auto;right:12px;top:12px;transform:none;width:min(360px,calc(100% - 30px));font-size:var(--it-fs);line-height:1.45;max-height:calc(100% - 40px);overflow:auto}
+.sa-panel strong{display:block;font-size:var(--it-fs-l);margin-bottom:4px}
+.sa-panel .sa-row{margin:3px 0}
+.sa-panel .sa-warn,.sa-panel .sa-issues .sa-warnli{color:#b45309}
+.sa-panel .sa-info{color:var(--it-muted)}
+.sa-panel .sa-ok{color:#15803d}
+.sa-panel .sa-issues{margin:4px 0;padding-left:18px;max-height:130px;overflow:auto}
+.sa-panel .sa-issues li{cursor:pointer}
+.sa-panel .sa-issues .sa-err{color:#b42318}
+.sa-panel .sa-hint{margin-top:6px;color:var(--it-muted)}
+.sa-panel .sa-actions{display:flex;gap:6px;margin-top:10px;align-items:center}
+.sa-panel .sa-rot{margin-top:6px}.sa-panel .sa-rot button{flex:1}
+.sa-panel .sa-orient-row{display:flex;gap:6px;align-items:center;margin-top:6px}.sa-panel .sa-orient-row select{flex:1;min-width:0}
+.kb-danger{color:#b42318!important;border-color:#e4a59f!important;font-weight:600}
+.kb-danger:hover{background:#fef3f2!important}
+.sa-panel .lp-link{background:none;border:0;padding:0;color:#1d4ed8;text-decoration:underline;cursor:pointer;font:inherit;min-height:0;height:auto}
+html[data-theme=dark] .sa-panel .sa-ok{color:#4ade80}
+
+/* KROK 49: informace o vybrané desce */
+.kb-binfo{width:100%;border-collapse:collapse;margin:4px 0 6px;font-size:12px}.kb-binfo th{text-align:left;font-weight:600;color:var(--it-muted,#667085);padding:2px 8px 2px 0;vertical-align:top;white-space:nowrap}.kb-binfo td{padding:2px 0}.kb-binfo .err{color:#c62828;font-weight:600}ul.kb-binfo{padding-left:16px}ul.kb-binfo li{margin:1px 0}
+
+/* KROK 52: sekce přesunuté z panelu drah do levého panelu (Rondela, Kontroly) – stejný vzhled */
+.kb-left{flex:1;min-height:0;display:flex;flex-direction:column;font-size:var(--it-fs)}
+.kb-left .section-title{font-weight:700;font-size:var(--it-fs);display:flex;align-items:center;justify-content:space-between;margin:2px 0 4px}
+.kb-left .section-title .lp-info{width:20px;height:20px;min-height:0;padding:0;font-size:11px}
+.kb-left .itrack-accordion>summary{display:flex;align-items:center;gap:7px;cursor:pointer;list-style:none;padding:7px 0;font-weight:700}
+.kb-left .itrack-accordion>summary::before{content:"";flex:none;margin-left:2px;padding:3px;border:solid #475467;border-width:0 1.6px 1.6px 0;transform:rotate(-45deg);transition:transform .12s}
+.kb-left .itrack-accordion[open]>summary::before{transform:rotate(45deg)}
+.kb-left .itrack-accordion>summary::-webkit-details-marker{display:none}
+.kb-left .kb-cnt{margin-left:auto;display:inline-flex;gap:3px}
+.kb-left .cnt{display:inline-block;min-width:16px;padding:0 5px;border-radius:8px;font-size:10px;color:#fff;line-height:16px;font-weight:700;font-style:normal;text-align:center}
+.kb-left .cnt.e{background:#d92d20}
+.kb-left .cnt.w{background:#1570ef}
+.kb-left .cnt.on{background:#0f9d8f}
+/* výběry „popisek – rolovací menu“ a řádek díl + ＋ jako u desek vlevo */
+.kb-left .board-filters{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 6px;align-items:center;margin:5px 0}
+.kb-left .board-filters label{font-size:var(--it-fs-s);color:var(--it-muted)}
+.kb-left .board-filters select,.kb-left select{height:26px;min-height:26px;font-size:var(--it-fs-s);padding:2px 4px}
+.kb-left .inline{display:flex;gap:4px;align-items:center}
+.kb-left .inline>select{flex:1;min-width:0}
+.kb-left .inline>button{width:var(--it-ctl);height:var(--it-ctl);padding:0;flex:none;font-size:15px}
+.kb-left .kb-seg{border-radius:var(--it-r)}
+.kb-left .kb-seg button{min-height:26px;height:26px;padding:0 4px;font-size:var(--it-fs-s)}
+.kb-left .kb-full{width:100%}
+/* obsah sekcí modulu – kompaktně jako levý panel */
+.kb-left .lp-sec{padding:2px 1px 9px;background:none;border:0;gap:6px}
+.kb-left .kb-acc .lp-h{min-height:0;justify-content:flex-end;text-transform:none;letter-spacing:0;font-weight:400;font-size:var(--it-fs-s)}
+.kb-left .kb-acc .lp-h>span:first-child{display:none}
+.kb-left .kb-acc .lp-h:not(:has(>:not(span:first-child))){display:none}
+.kb-left button{min-height:26px;font-size:var(--it-fs-s);padding:3px 6px}
+.kb-left input[type=number],.kb-left input[type=text]{height:26px;min-height:26px;font-size:var(--it-fs-s);padding:2px 5px}
+.kb-left .lp-g2,.kb-left .lp-g3,.kb-left .lp-g4{gap:4px}
+.kb-left .lp-g3>button{min-height:26px}
+.kb-left .lp-ico{flex-direction:row!important;gap:4px;min-height:26px!important;font-size:var(--it-fs-s);line-height:1.2;justify-content:center}
+.kb-left .lp-ico b{font-size:13px}
+.kb-left .lp-full{min-height:26px;margin-top:4px!important}
+.kb-left h4{margin:8px 0 0;font-size:var(--it-fs);font-weight:700}
+.kb-left .lp-title{font-size:var(--it-fs-l)}
+.kb-left .lp-subt{font-size:var(--it-fs-s)}
+.kb-left .lp-kv{font-size:var(--it-fs-s);gap:2px 8px}
+.kb-left .lp-stack label,.kb-left .lp-fld label,.kb-left .lp-fld3 label{font-size:var(--it-fs-s)}
+.kb-left .lp-fld{grid-template-columns:minmax(0,1fr) 80px}
+.kb-left .lp-fld3{grid-template-columns:minmax(0,1fr) 32px 32px}
+.kb-left .lp-fld3 button{padding:0}
+.kb-left .lp-chk,.kb-left .lp-check{font-size:var(--it-fs-s)}
+.kb-left .hint{font-size:var(--it-fs-s)}
+.kb-left .lp-empty{font-size:var(--it-fs-s);color:var(--it-muted);margin:2px 0}
+/* tlačítka nápovědy a zrušení výběru na řádku nadpisu skupiny Vybraný díl */
+.kb-left #kbAccSel .lp-h{margin-top:-31px;margin-bottom:4px;position:relative;pointer-events:none}
+.kb-left #kbAccSel .lp-h button{pointer-events:auto;width:22px;height:22px;min-height:0;padding:0}
+html[data-theme=dark] .kb-left .itrack-accordion>summary::before{border-color:#aab4c0}
+html[data-theme=dark] .kb-left .cnt.on{background:#0f9d8f}
+.kb-left .kb-maincnt{background:#f59e0b;color:#fff}.kb-mainwarn .warn{color:#b45309;margin:2px 0}.kb-left-chk{margin-top:4px}
+#warningBanner{display:none!important}
+/* KROK 53: přesunuté sekce (Rondela, Kontroly) mají šipku i text ve stejné poloze jako ostatní sekce; stav dat jen vpravo nahoře */
+.kb-left .itrack-accordion>summary{padding-left:4px}
+aside.side .kb-lstatus,aside.side .itrack-data-statuses{display:none!important}
+/* KROK 54: tlačítko Osy konců v panelu Vybraný díl – zapnutý nástroj */
+#kbAxBtn[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
+html[data-theme=dark] #kbAxBtn[aria-pressed=true]{background:#e6e9ee;color:#111}
+/* KROK 55: mřížka zámků Díl / Sestava */
+.kb-lockgrid{display:grid;grid-template-columns:1fr auto auto;gap:6px 14px;align-items:center;margin:8px 0 4px}
+.kb-lockgrid>span{white-space:nowrap}
+.kb-lockgrid .kb-lg-h{font-size:11px;color:#667085;text-align:center}
+.kb-lockgrid label{display:flex;justify-content:center;margin:0}
+.kb-lockgrid input{width:16px;height:16px;margin:0}
+html[data-theme=dark] .kb-lockgrid .kb-lg-h{color:#aab4c0}
+/* KROK 56: podloží na segmentech sestavy (2D) */
+.seg-bed{fill:#1d1f22;fill-opacity:.22;stroke:none;pointer-events:none}
+html[data-theme=dark] .seg-bed{fill:#000;fill-opacity:.35}
+#dr-exUnderlay{display:none}label:has(>#dr-exUnderlay){display:none!important}
+/* KROK 58: sekce Podloží – popisky vždy viditelné */
+#dr-secBed .hint.keep{display:block}
+#dr-secBed .lp-g2{margin-top:6px}
+/* KROK 59: kusy podloží na základních deskách */
+.bedp{fill:#2e3134;fill-opacity:.55;stroke:#1b1d1f;stroke-width:1.5;vector-effect:non-scaling-stroke;cursor:move}
+.bedp.sheet{fill-opacity:.45}
+.bedp.sel{stroke:#1570ef;stroke-width:3}
+.bedp.coll{stroke:#e24a32;stroke-width:3;stroke-dasharray:8 5}
+.bedp.nocoll{fill-opacity:.38}
+.bedp-lbl{font-size:22px;fill:#fff;text-anchor:middle;dominant-baseline:middle;pointer-events:none;font-weight:600}
+/* KROK 64: podloží uvnitř skrytého nádraží – čárkovaný obrys nad deskou */
+.bedp.kb-ovh{fill-opacity:.2;stroke-opacity:.45;stroke-dasharray:6 4;pointer-events:none}
+.bedp-cut{fill:none;stroke:#16a34a;stroke-width:2.5;vector-effect:non-scaling-stroke;pointer-events:none}
+.bedp-hid{fill:#2e3134;fill-opacity:.14;stroke:#2e3134;stroke-width:2;stroke-dasharray:8 5;vector-effect:non-scaling-stroke;cursor:move}
+.bedp-hid.sel{stroke:#1570ef;stroke-width:3}
+.bedp-hid.coll{stroke:#e24a32;stroke-width:3}
+.bedp-lbl.hid{fill:#2e3134}
+.bedp-nc{fill:#fff;pointer-events:none}.bedp-nc.hid{fill:#2e3134}
+.kb-axbtn .kb-ic,#dr-joinAll .kb-ic{margin-right:2px}
+#dr-secBed button.is-on{background:#1570ef;color:#fff;border-color:#1570ef}
+/* KROK 69: body pro navázání podloží */
+.bedport{stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke;cursor:pointer}
+.bedport.ok{fill:#16a34a}
+.bedport.bad{fill:#dc2626;cursor:not-allowed}
+.bedport.pref{stroke:#111;stroke-width:3}
+.bedp-ghost{fill:#16a34a;fill-opacity:.25;stroke:#16a34a;stroke-width:2;stroke-dasharray:6 4;vector-effect:non-scaling-stroke;pointer-events:none}
+
+/* KROK 71: plovoucí panely ve výkresu (Měření Z, 2D měření) – stejný vzhled jako dialog výběru plochy */
+.kb-fcard{filter:drop-shadow(0 6px 14px rgba(16,24,40,.20))}
+.kb-fcard-bg{fill:var(--it-panel,#fff);stroke:var(--it-line,#d5dae1)}
+.kb-fcard text{font-family:var(--it-font)}
+.kb-fcard-h{fill:var(--it-text);font-weight:700}
+.kb-fcard-t{fill:var(--it-muted)}
+.kb-fcard-b{fill:var(--it-text);font-weight:700}
+button.kb-fcard-x{display:block;box-sizing:border-box;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;border:1px solid var(--it-ctl-line)!important;background:var(--it-panel,#fff)!important;color:var(--it-text)!important;line-height:1!important;cursor:pointer;font-family:var(--it-font)}
+button.kb-fcard-x:hover{background:var(--it-hover)!important}
+
+/* KROK 72: levý panel – stejná velikost písma a výška prvků jako v pravém panelu (11 px, 26 px) */
+aside.panel.side select{height:26px;min-height:26px;font-size:var(--it-fs-s);padding:2px 4px}
+aside.panel.side input[type=number]:not(.kb-lz),aside.panel.side input[type=text]{font-size:var(--it-fs-s)}
+aside.panel.side #budgetAmount{height:26px;min-height:26px;padding:2px 5px}
+aside.panel.side #supportBoardBtn,aside.panel.side #joinBoardBtn,aside.panel.side #kbNoteBtn,aside.panel.side .lp-full{min-height:26px;height:auto;font-size:var(--it-fs-s);padding:3px 6px}
+#dr-panel #dr-bedAdd.is-on,.kb-left #dr-bedAdd.is-on{background:var(--it-press);color:#fff;border-color:var(--it-press)}
+
+/* KROK 73: plovoucí panel „Vybraný díl“ (vzhled jako dialogy: bílý, šedý rámeček, zaoblení, stín) */
+.kb-selwin{position:fixed;z-index:60;width:300px;background:var(--it-panel,#fff);border:1px solid var(--it-line);border-radius:10px;box-shadow:0 12px 32px rgba(16,24,40,.22);font-size:var(--it-fs-s);color:var(--it-text);display:flex;flex-direction:column}
+.kb-selwin[hidden]{display:none!important}
+.kb-sw-head{display:flex;align-items:center;gap:6px;padding:6px 8px 6px 10px;border-bottom:1px solid var(--it-line);cursor:move;user-select:none}
+.kb-sw-grip{color:var(--it-muted)}
+.kb-sw-title{font-size:13px;font-weight:700}
+.kb-sw-sp{flex:1}
+.kb-sw-head button{width:26px!important;height:26px!important;min-height:0!important;padding:0!important;font-size:15px!important;line-height:1;cursor:pointer}
+.kb-sw-body{overflow:auto;max-height:calc(100vh - 90px);min-height:60px;padding:8px 10px;resize:vertical;box-sizing:border-box}
+.kb-sw-empty{margin:6px 0}
+.kb-sw-g{border-top:1px solid var(--it-line);margin:6px -10px 0;padding:0 10px}
+.kb-sw-gh{display:flex!important;align-items:center;justify-content:flex-start!important;text-align:left!important;gap:6px;width:calc(100% + 20px)!important;margin:0 -10px!important;padding:6px 10px!important;border:0!important;background:none!important;font-weight:700!important;font-size:12px!important;color:var(--it-text)!important;text-align:left;cursor:pointer;min-height:0!important;height:auto!important}
+.kb-sw-gh:hover{background:var(--it-hover)!important}
+.kb-sw-chev{display:inline-block;width:12px;transition:transform .12s}
+.kb-sw-g.c .kb-sw-chev{transform:rotate(-90deg)}
+.kb-sw-g.c .kb-sw-gb{display:none}
+.kb-sw-gb{padding-bottom:6px}
+#kbSelWinBtn[aria-pressed=true]{background:var(--it-press);color:#fff;border-color:var(--it-press)}
+.kb-sw-body .kb-sw-content{background:none;padding:0;margin:0;border:0}
+/* KROK 79: nástroj „Spojit volné konce“ */
+#kb-joinwin .kb-sw-body{font-size:var(--it-fs-s)}
+/* KROK 104: okno Spojit volné konce nepřeroste obrazovku – tělo se posouvá, tlačítka Zrušit / Použít zůstanou dole vidět */
+#kb-joinwin .kb-sw-body{max-height:calc(100vh - 170px);overflow-y:auto}
+#kb-joinwin .kbj-btns{position:sticky;bottom:-10px;background:var(--it-panel,#fff);padding:6px 0 4px;margin-bottom:-4px}
+#kb-joinwin input[type=number],#kb-joinwin select{height:26px;font-size:var(--it-fs-s)}
+.kbj-list{display:flex;flex-direction:column;gap:5px}
+.kbj-var{display:flex!important;align-items:flex-start;gap:7px;padding:6px 8px;border:1px solid var(--it-line);border-radius:7px;cursor:pointer;line-height:1.35}
+.kbj-var:hover{background:var(--it-hover)}
+.kbj-var.on{border-color:var(--it-press);box-shadow:0 0 0 1px var(--it-press) inset}
+.kbj-var input{margin-top:2px;flex:none}
+.kbj-var small{color:var(--it-muted);font-size:11px}
+.kbj-bad{color:#b42318;font-weight:700}
+
+/* KROK 80: kus podloží v kolizi = jen upozornění (modře) */
+.bedp.coll{stroke:#1570ef!important;stroke-width:3;stroke-dasharray:8 5}
+.bedp-hid.coll{stroke:#1570ef!important;stroke-width:3}
+/* KROK 85: Nastavit sklon – zvýraznění po změně „Platí pro“ */
+#dr-gradeSet.kb-need,#kb-selwin [data-mid="dr-gradeSet"].kb-need{box-shadow:0 0 0 2px #2b7cff;font-weight:600}
+/* KROK 86: ⇄ směr měření sklonu */
+#dr-gradeRef,#kb-selwin [data-mid="dr-gradeRef"]{padding:0 6px;min-height:0;height:20px;line-height:18px;font-size:12px;margin-left:4px;vertical-align:middle}
+/* KROK 102: úchyty v režimu Upravit sloupky */
+.dr .kb-pe{fill:rgba(37,99,235,.18);stroke:#2563eb;stroke-width:2px;vector-effect:non-scaling-stroke;cursor:grab}
+.dr .kb-pe.man{fill:rgba(234,88,12,.25);stroke:#ea580c}
+.dr .kb-pe.fix{fill:rgba(100,116,139,.18);stroke:#64748b;cursor:not-allowed}
+.dr .kb-pe.bad{stroke:#dc2626;stroke-width:3px}
+.dr .kb-pe.on{stroke-width:4px}
+.dr .kb-pe.ghost{fill:rgba(234,88,12,.35);stroke:#ea580c;stroke-dasharray:4 3;pointer-events:none}
+.dr .post.man{stroke:#ea580c;stroke-width:2.2} /* KROK 102: ručně upravený sloupek */
+/* KROK 103: podnadpis uvnitř skupiny (Sloupky → Zakončení sloupků) */
+.kb-subh{margin:12px 0 4px;padding-top:8px;border-top:1px solid var(--it-line,#e5e7eb);font-weight:600;font-size:12px;color:var(--it-muted,#64748b)}

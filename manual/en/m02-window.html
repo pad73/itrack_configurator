@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Program window · I-Track</title><link rel="stylesheet" href="../manual.css"></head><body>
+<header class="top"><button id="mbtn">☰ Menu</button><a class="logo" href="index.html">I-Track<small>INTELLIGENT TRACK</small></a><div class="ttl">I-Track Configurator – Manual</div><div class="langs"><span>EN</span><a href="../de/m02-window.html">DE</a><a href="../cs/m02-window.html">CS</a></div></header>
+<div class="wrap"><nav class="side"><a href="index.html" class="">Contents</a><h4>Part 1 – Welcome</h4><a href="p1-dear-user.html" class="">Dear user</a><h4>Part 2 – Manual</h4><a href="m01-demo.html" class="">The demo layout</a><a href="m02-window.html" class="cur">Program window</a><a href="m03-quick-start.html" class="">Quick start</a><a href="m04-baseboards.html" class="">Baseboards and base frames</a><a href="m05-layers.html" class="">Layers</a><a href="m06-tracks.html" class="">Track segments and assemblies</a><a href="m07-selected.html" class="">Selected part</a><a href="m08-struts.html" class="">Struts</a><a href="m09-slopes.html" class="">Gradients, ramps and kinks</a><a href="m10-rondela.html" class="">Rondela</a><a href="m11-connect.html" class="">Connecting tracks</a><a href="m12-bed.html" class="">Track bed</a><a href="m13-moving.html" class="">Moving, snapping and groups</a><a href="m14-3d.html" class="">3D view and measuring</a><a href="m15-checks.html" class="">Checks and Expert mode</a><a href="m16-bill.html" class="">Parts bill, notes and printing</a><a href="m17-files.html" class="">Project files, undo and shortcuts</a><h4>Part 3 – Technical information</h4><a href="t01-scales.html" class="">Scales and strut sets</a><a href="t02-gradients.html" class="">Gradients</a><a href="t03-vertical.html" class="">Gradient changes and vertical curves</a><a href="t04-clearance.html" class="">Clearance and heights</a><a href="t05-geometry.html" class="">Track geometry: S-curves, spacing, radii</a><a href="t06-struts.html" class="">Struts, tolerances and joints</a><a href="t07-checks.html" class="">Rules in the program (summary)</a><a href="t08-sources.html" class="">Sources</a><h4>&nbsp;</h4><a href="print.html" class="">🖨 Print the whole manual</a></nav><main><div class="part">Part 2 – Manual</div><h1>Program window</h1>
+<figure><a href="../img/en/window.png" target="_blank"><img src="../img/en/window.png" alt="Program window with the demo layout"></a><figcaption>Program window with the demo layout</figcaption></figure>
+<div class="tw"><table class="t num"><tr><th>#</th><th>Area</th><th>Content</th></tr>
+<tr><td>1</td><td>Header</td><td><b>Parts bill</b>, <b>Print</b>, <b>Manual</b>, dark / light appearance, language (CZ, EN, DE, FR). ⏱ Performance shows how long the drawing takes.</td></tr>
+<tr><td>2</td><td>Left panel – Base structure</td><td>Layers, Baseboards, Rondela, Base frames, Summary, Notes, Checks.</td></tr>
+<tr><td>3</td><td>Top bar, row 1</td><td>Project and view: undo, project name, scale, files, zoom, measuring, 3D.</td></tr>
+<tr><td>4</td><td>Top bar, row 2</td><td>Tools for the selection: snapping, grid, groups, layer, height Z, Place on top of…</td></tr>
+<tr><td>5</td><td>Drawing (plan)</td><td>The layout seen from above. Higher objects cover lower ones.</td></tr>
+<tr><td>6</td><td>Right panel – Elevated tracks</td><td>Tracks (adding parts), Track bed, Selected part, Expert mode.</td></tr>
+<tr><td>7</td><td>Checks</td><td>Errors, warnings and information; the number shows how many.</td></tr>
+<tr><td>8</td><td>Legend</td><td>Colours of the track parts in the drawing.</td></tr></table></div>
+<h2>Panels</h2>
+<p>Sections open and close by clicking their title. The pin button keeps a panel open; an unpinned panel hides at the edge and slides out when the mouse comes near.</p>
+<h2>Top bar</h2>
+<div class="tw"><table class="t icons">
+<tr><td><img class="ic" src="../img/en/ic/undo.png" alt=""><img class="ic" src="../img/en/ic/redo.png" alt=""></td><td>Undo / Redo (Ctrl+Z / Ctrl+Y) – for Baseboards and tracks together.</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/new.png" alt=""></td><td>New project. Next to it: project name and <b>Scale</b> (shared by Baseboards and tracks; All = parts of all scales).</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/load.png" alt=""><img class="ic" src="../img/en/ic/save.png" alt=""></td><td>Load / Save the project (.itrack file).</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/impasm.png" alt=""><img class="ic" src="../img/en/ic/expasm.png" alt=""></td><td>Import / Export an assembly (one track assembly as a file, e.g. to reuse it in another project).</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/fit.png" alt=""><img class="ic" src="../img/en/ic/area.png" alt=""></td><td>Whole layout / Work area – zoom to fit.</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/mz.png" alt=""></td><td>Measure Z – top surfaces and clearance between two parts (see <a href="m14-3d.html">3D view and measuring</a>).</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/zq.png" alt=""></td><td>Z? – top surface heights of all objects at a point on an edge.</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/mxy.png" alt=""></td><td>2D approximate measurement of distances in the plan.</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/selwin.png" alt=""></td><td>Floating panel “Selected part” – open or close.</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/3d.png" alt=""></td><td>Switch between the plan (2D) and the 3D view.</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/snap.png" alt=""><img class="ic" src="../img/en/ic/grid.png" alt=""></td><td>Snap to corners and edges; use the movement grid (step in cm next to it).</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/group.png" alt=""><img class="ic" src="../img/en/ic/ungroup.png" alt=""></td><td>Group / Ungroup the selected objects.</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/manip.png" alt=""><img class="ic" src="../img/en/ic/selall.png" alt=""><img class="ic" src="../img/en/ic/selnone.png" alt=""></td><td>Manipulate the entire selection; Select all; Clear selection.</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/color.png" alt=""></td><td>Colour of the selected parts (not for tracks – they use the colour of their layer).</td></tr>
+<tr><td><img class="ic" src="../img/en/ic/placeon.png" alt=""></td><td>Layer and height Z of the selection, and <b>Place on top of…</b> (Alt+Z).</td></tr>
+</table></div>
+<div class="note tip">For a selected track part the Z field shows the top surface of the track and is read only. Change track heights in the right panel (Selected part → Slope).</div>
+<div class="pn"><a class="pv" href="m01-demo.html"><small>← Previous</small>The demo layout</a><a class="nx" href="m03-quick-start.html"><small>Next →</small>Quick start</a></div></main></div>
+<script src="../manual.js"></script></body></html>

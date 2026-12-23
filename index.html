@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I-Track Configurator v1.1 · krok 105</title>
+<link rel="stylesheet" href="css/itrack-base.css?v=105">
+<link rel="icon" type="image/x-icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAzOdfnGyPa/xsj2v8bI9r/GyPa/bW351X///8A////AP///wD///8A1db3MR4m2vwbI9r/GyPa/xsj2v8bI9r/NTvW5R0l2v8dJdr/HSXa/xwk2v+ytOZX////AP///wD///8A////ANXX9zEgKNr8HSXa/x0l2v8dJdr/HSXa/zU71uUdJdr/HSXa/x0l2v8cJNr/srTmV////wD///8A////AP///wDV1/cxICja/B0l2v8dJdr/HSXa/yAo2vw1O9blHSXa/x0l2v8dJdr/HCTa/7K05lf///8A////AP///wD///8A1df3MSAo2vwdJdr/HSXa/x0l2v8nL9vzNTvW5R0l2v8dJdr/HSXa/xwk2v+ytOZX////AP///wD///8A////ANXX9zEgKNr8HSXa/x0l2v8dJdr/KDDb8zU71uUdJdr/HSXa/x0l2v8cJNr/jpLigcvN8zrLzfM6y83zOsvN8zqnquxkHiba/B0l2v8dJdr/HSXa/ygw2/M1O9blHSXa/x0l2v8dJdr/HSXa/x0l2v8dJdr/HSXa/x0l2v8dJdr/HSXa/x0l2v8dJdr/HSXa/x0l2v8oMNvzNTvW5R0l2v8dJdr/HSXa/x0l2v8dJdr/HSXa/x0l2v8dJdr/HSXa/x0l2v8dJdr/HSXa/x0l2v8dJdr/KDDb8zU71uUdJdr/HSXa/x0l2v8dJdr/HSXa/x0l2v8dJdr/HSXa/x0l2v8dJdr/HSXa/x0l2v8dJdr/HSXa/ygw2/M1O9blHSXa/x0l2v8dJdr/HSXa/yAo2vogKNr6ICja+iAo2vogKNr6ICja+h0l2v8dJdr/HSXa/x0l2v8oMNvzNTvW5R0l2v8dJdr/HSXa/xwk2v+Xm+R31tj4LtbY+C7W2Pgu1tj4LrCz71oeJtr8HSXa/x0l2v8dJdr/KDDb8zU71uUdJdr/HSXa/x0l2v8cJNr/srTmV////wD///8A////AP///wDV1/cxICja/B0l2v8dJdr/HSXa/ygw2/M1O9blHSXa/x0l2v8dJdr/HCTa/7K05lf///8A////AP///wD///8A1df3MSAo2vwdJdr/HSXa/x0l2v8oMNvzNTvW5R0l2v8dJdr/HSXa/xwk2v+ytOZX////AP///wD///8A////ANXX9zEgKNr8HSXa/x0l2v8dJdr/KDDb8zU71uUdJdr/HSXa/x0l2v8cJNr/srTmV////wD///8A////AP///wDV1/cxICja/B0l2v8dJdr/HSXa/ygw2/M0OtfnGyPa/xsj2v8bI9r/GyPa/bW351X///8A////AP///wD///8A1db3MR4m2vwbI9r/GyPa/xsj2v8mLtvzB+AAAAfgAAAH4AAAB+AAAAfgAAAD4AAAAAAAAAAAAAAAAAAAAAAAAAfgAAAH4AAAB+AAAAfgAAAH4AAAB+AAAA==">
+<script>try{if(localStorage.getItem("itrack_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}</script>
+<link rel="stylesheet" href="css/itrack-app.css?v=105">
+</head>
+<body>
+<header class="itrack-app-header">
+  <div class="itrack-brand" aria-label="I-Track Intelligent Track"><strong>I-Track</strong><small>INTELLIGENT TRACK</small></div><span id="headerSubtitle" class="kb-sub">Konfigurátor základní konstrukce modelového kolejiště I-Track.</span><span class="kb-sp"></span><button id="exportParts" class="kb-manual kb-bill" type="button">Výkaz dílů</button><a id="kbManual" class="kb-manual" href="manual/en/index.html" data-manual="index.html" target="_blank" rel="noopener" title="Návod k programu (otevře se v nové záložce)">📖 Návod</a><button id="kbTheme" class="kb-theme" type="button" title="Tmavý vzhled" aria-label="Tmavý vzhled"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+  
+  <span class="lang-wrap" title="Jazyk">
+    <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+    <select id="langSelect" aria-label="Jazyk"><option value="cs">CZ</option><option value="en">EN</option><option value="de">DE</option><option value="fr">FR</option></select>
+  </span>
+  
+</header>
+
+<div class="wrap">
+  <aside class="panel side">
+    <div class="section database-section"><div id="catalogStatus" role="status">Načítání katalogu…</div><button data-i18n="importDb" id="importCatalog" hidden style="width:100%;font-weight:700;border-color:#111;color:#111;background:#fff">Načíst databázi I-Track</button></div>
+
+    <div class="section kb-layers-section">
+      <div class="section-title" data-i18n="layersLabel">Vrstvy</div><div id="layerControls"></div>
+    </div>
+    <div class="section add-part-section">
+      <div class="section-title" id="lblAddPart" hidden>Přidat díl</div>
+      
+      <details class="itrack-accordion" open>
+        <summary><span data-i18n="boardsLabel">Základní desky</span></summary>
+        <div class="itrack-accordion-content">
+          <div class="inline"><select id="productSelect"></select><button id="addProduct">＋</button></div>
+          <div class="board-filters"><label id="boardTypeLabel" for="boardTypeFilter">Typ základní desky</label><select id="boardTypeFilter"></select><label id="boardLengthLabel" for="boardLengthFilter">Délka</label><select id="boardLengthFilter"></select></div>
+          <button id="supportBoardBtn" style="width:100%;margin:6px 0 0">Podepřít základní desku</button>
+          <button id="joinBoardBtn" style="width:100%;margin:6px 0 0">Připojit základní desku</button>
+        </div>
+      </details>
+      <details class="itrack-accordion">
+        <summary><span data-i18n="basesLabel">Rámy</span></summary>
+        <div class="itrack-accordion-content"><div class="inline"><select id="baseSelect"></select><button id="addBase">＋</button></div></div>
+      </details>
+    <div class="section" id="rondelaActionsSection" hidden style="display:none">
+      <details class="itrack-accordion">
+      <summary><span id="rondelaSectionTitle">Rondela</span></summary>
+      <div class="itrack-accordion-content"><div class="inline rondela-actions">
+        <button id="importRondelaBtn" class="iconbtn rondela-action-btn" type="button" title="Import hotové Rondely" aria-label="Import hotové Rondely">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg><span class="rondela-btn-label">Import</span>
+        </button>
+        <button id="openRondelaBtn" class="iconbtn rondela-action-btn" type="button" title="Otevře program pro návrh Rondely" aria-label="Otevře program pro návrh Rondely">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M13 1.8h6l.8 3.2 2.5 1.1 2.9-1.7 4.3 4.3-1.7 2.9 1.1 2.5 3.2.8v6l-3.2.8-1.1 2.5 1.7 2.9-4.3 4.3-2.9-1.7-2.5 1.1-.8 3.2h-6l-.8-3.2-2.5-1.1-2.9 1.7-4.3-4.3 1.7-2.9-1.1-2.5-3.2-.8v-6l3.2-.8 1.1-2.5-1.7-2.9 4.3-4.3 2.9 1.7L12.2 5z" transform="translate(1.5 0) scale(.9)"/><circle cx="16" cy="16" r="10.6"/><path d="M10.5 12h11M10.5 16h11M10.5 20h11"/><circle cx="17.5" cy="12" r="1.5" fill="white"/><circle cx="13.5" cy="16" r="1.5" fill="white"/><circle cx="19" cy="20" r="1.5" fill="white"/></svg><span class="rondela-btn-label">Konfigurovat</span>
+        </button>
+      </div></div></details>
+    </div>
+
+      <input id="catalogFile" type="file" accept=".csv,.txt" hidden>
+      <div id="catalogMismatch" class="small" role="alert" style="color:#b42318;margin:6px 0"></div>
+    </div>
+
+
+<div class="section"><div class="section-title" data-i18n="selectedObject">Vybraný objekt</div>
+    <label><span data-i18n="layerLabel">Vrstva</span> <select id="objectLayer"></select></label>
+    <label><span data-i18n="baseZLabel">Výška spodní plochy Z [cm]</span> <input id="objectZ" type="number" step="0.1" value="0"></label>
+    <div id="objectInfo" class="small"></div>
+
+    
+    <div id="groupInfo" class="small" style="margin-top:6px">Více objektů vyberte pomocí Shift + kliknutí.</div>
+    </div><div class="section"><div class="section-title" id="lblSelectionMove">Výběr a pohyb</div>
+
+      <label class="compact-check">
+        <input type="checkbox" id="edgeSnap" checked>
+        <span id="lblSnap">Přichytávat k rohům a hranám</span>
+      </label>
+
+      <label class="compact-check">
+        <input type="checkbox" id="gridSnap">
+        <span id="lblGridUse">Použít krok rastru</span>
+      </label>
+
+      <div class="grid-row">
+        <span class="small" id="lblGridStep">Krok [cm]</span>
+        <input id="gridStep" type="number" min="0.1" step="0.1" value="10">
+      </div>
+
+<div class="inline" style="margin-top:8px"><button data-i18n="group" id="groupObjects">Seskupit</button><button data-i18n="ungroup" id="ungroupObjects">Rozdělit skupinu</button></div>
+      <label class="compact-check">
+        <input type="checkbox" id="multiMode">
+        <span><b id="lblManipSelection">Manipulovat s celým výběrem</b></span>
+      </label>
+
+      <div class="mini-actions" id="multiActions">
+        <button id="selectAllBtn" class="iconbtn">
+  <svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="m8 12 3 3 5-6"/></svg>
+  <span id="lblSelectAll">Vybrat vše</span>
+</button>
+        <button id="clearSelectionBtn" class="iconbtn">
+  <svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="m8 8 8 8M16 8l-8 8"/></svg>
+  <span id="lblClearSelection">Zrušit výběr</span>
+</button>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <div class="section-title" id="lblColorSelection">Barva výběru</div>
+      <div class="color-row">
+        <span class="small" id="lblSelectedColor">Barva vybraných dílů</span>
+        <input id="boardColor" type="color" value="#f3d56b">
+      </div>
+      <button id="resetColor" class="iconbtn" style="width:100%;margin-top:6px">
+  <svg class="icon" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66L20 8"/><path d="M20 4v4h-4"/></svg>
+  <span id="lblDefaultColor">Výchozí barva</span>
+</button>
+    </div>
+
+    <div class="section">
+      <div class="section-title" id="lblSummary">Souhrn</div>
+      <div class="summary">
+        <span id="lblDimensions">Rozměr</span>: <strong id="overall">0 × 0 cm</strong><br>
+        <span id="lblPrice">Cena</span>: <strong id="totalPriceCzk">0 Kč</strong><strong id="totalPriceEur" hidden>0 €</strong><br>
+        <span id="lblPartCount">Počet dílů</span>: <span id="count">0</span>
+      </div>
+      <label class="small" data-i18n="budgetLabel" for="budgetAmount">Vlastní rozpočet</label>
+      <div class="inline" style="margin-top:4px"><input id="budgetAmount" type="number" min="0" step="0.01" placeholder="Bez limitu"><span id="budgetCurrencyLabel">Kč</span></div>
+      <div id="budgetStatus" class="small" role="status" style="margin-top:4px"></div>
+      <button id="loadPriceSummary" hidden type="button">Načíst ceník</button><div id="priceStatus" class="small" role="status" hidden></div><input type="file" id="priceFile" accept=".csv,.txt" hidden>
+    </div>
+
+
+  </aside>
+
+  <main class="main">
+    <section class="panel">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <button class="toolbtn" id="undoBtn" title="Zpět" aria-label="Zpět">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M9 7 4 12l5 5"/><path d="M4 12h9a6 6 0 0 1 6 6"/></svg>
+          </button>
+          <button class="toolbtn" id="redoBtn" title="Dopředu" aria-label="Dopředu">
+            <svg class="icon" viewBox="0 0 24 24"><path d="m15 7 5 5-5 5"/><path d="M20 12h-9a6 6 0 0 0-6 6"/></svg>
+          </button>
+          <span class="tb-sep"></span><button class="toolbtn" id="newProjectBtn" title="Nový projekt" aria-label="Nový projekt"><svg class="icon" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M12 11v6M9 14h6"/></svg></button>
+          <label class="project-name-control"><span class="it-sr" data-i18n="projectNameLabel">Název projektu</span><input id="projectNameInput" type="text" maxlength="120" aria-label="Název projektu"><label class="kb-scale" title="Měřítko – společné pro základní desky i dráhy (Vše = díly všech měřítek)"><span>Měřítko</span><span id="catalogScaleLabel" hidden>Sortiment dílů</span><select id="catalogScaleFilter"><option value="">Vše</option><option value="H0">H0</option><option value="TT">TT</option><option value="N">N</option><option value="Märklin">Märklin</option></select></label></label>
+          <button class="toolbtn" id="loadProjectBtn" title="Načíst projekt" aria-label="Načíst projekt">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M3 7h7l2 2h9l-3 10H4z"/><path d="M3 7v12"/></svg><span class="btn-label" id="lblLoadProject">Načíst</span>
+          </button>
+          <button class="toolbtn" id="saveProjectBtn" title="Uložit projekt" aria-label="Uložit projekt">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M5 4h12l2 2v14H5z"/><path d="M8 4v6h8V4"/><path d="M8 15h8v5H8z"/></svg><span class="btn-label" id="lblSaveProject">Uložit</span>
+          </button>
+          <span class="tb-sep"></span><button class="toolbtn" id="importAssemblyBtn"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg><span class="btn-label">Import</span></button>
+<button class="toolbtn" id="exportAssemblyBtn"><svg class="icon" viewBox="0 0 24 24"><path d="M12 16V4m-4 4 4-4 4 4M4 16v5h16v-5"/></svg><span class="btn-label">Export</span></button>
+<input id="projectFileInput" class="hidden-file" type="file" accept=".itrack,.json,application/json">
+          <span class="tb-sep"></span><button class="toolbtn" id="fitBtn" title="Zobrazit celou sestavu" aria-label="Zobrazit celou sestavu">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg><span class="btn-label" id="lblFitAll">Celá sestava</span>
+          </button>
+          <button class="toolbtn" id="fitAreaBtn" title="Zobrazit pracovní plochu" aria-label="Zobrazit pracovní plochu">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12"/><path d="M8 6v12M16 6v12"/></svg><span class="btn-label" id="lblFitArea">Pracovní plocha</span>
+          </button>
+          <button class="toolbtn" id="measureZBtn" style="width:auto;flex-shrink:0" aria-pressed="false">Měření Z</button><button class="toolbtn" id="measureXYBtn" aria-pressed="false" title="2D orientační měření" aria-label="2D orientační měření"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16v10H4zM8 7v5m4-5v4m4-4v5"/></svg></button>
+        </div>
+        <div class="toolbar-right view-buttons"><span class="zoomreadout" id="selectionReadout">Vybráno: 0</span><span class="zoomreadout" id="zoomReadout">Zoom 100 %</span><button id="toggle3D" class="toolbtn" title="Zobrazit 3D" aria-label="Zobrazit 3D" aria-pressed="false">3D</button><input id="show3D" type="checkbox" checked hidden></div>
+      </div>
+
+      <div class="workspace-wrap" id="dr-stage">
+    
+    <canvas id="dr-view3d" aria-label="3D náhled testovací scény"></canvas>
+    <div class="dr mode-banner" id="dr-banner" hidden></div>
+    <div class="legend dr dr-legend"><span><i style="background:#e7c985"></i>rovný / oblouk</span><span><i style="background:#b9d7e8"></i>nájezd</span><span><i style="background:#c7ddb0"></i>výjezd</span><span><i style="background:#d7b4dd"></i>XA/XU</span><span><i style="background:#aac4db"></i>napojovací</span><span><i style="background:#0f9d8f"></i>sloupek s koncovkou Z</span><span><i style="background:#f4a99a"></i>zkrácený díl</span></div>
+    <div class="dr it-palette" id="dr-palette" hidden>
+      <span class="dr it-palette-grip" id="dr-palGrip" title="Přesunout paletku" aria-label="Přesunout paletku">⠿</span>
+      <button id="dr-palSame" type="button" title="Přidat stejný díl – připojí se na zvolený volný konec (Ctrl+D)" aria-label="Přidat stejný díl"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="8" width="9" height="8" rx="1"/><path d="M14 12h7.5M17.75 8.25v7.5"/></svg></button>
+      <button id="dr-palDup" type="button" title="Duplikovat sestavu – kopii umístíte klepnutím (Ctrl+Shift+D)" aria-label="Duplikovat sestavu">⧉</button>
+      <button id="dr-tbDelete" type="button" title="Smazat (Delete)" aria-label="Smazat">×</button>
+      <button id="dr-tbRotL" type="button" title="Otočit sestavu o −15°" aria-label="Otočit o −15°">↺</button>
+      <button id="dr-tbRotR" type="button" title="Otočit sestavu o +15° (R)" aria-label="Otočit o +15°">↻</button>
+      <button id="dr-tbAngle" type="button" title="Zadat přesný úhel sestavy" aria-label="Přesný úhel">∠</button>
+      <button id="dr-tbMirV" type="button" title="Zrcadlit sestavu podle vodorovné osy (nahoře ↔ dole)" aria-label="Zrcadlit ↕"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18" stroke-dasharray="2 2"/><path d="M7 9V3l10 6zM7 15v6l10-6z"/></svg></button>
+      <button id="dr-tbMirH" type="button" title="Zrcadlit sestavu podle svislé osy (vlevo ↔ vpravo)" aria-label="Zrcadlit ↔"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18" stroke-dasharray="2 2"/><path d="M9 7H3l6 10zM15 7h6l-6 10z"/></svg></button>
+      <button id="dr-tbMove" type="button" title="Přesné hodnoty – posun a otočení výběru" aria-label="Přesné hodnoty"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M2.5 5.5 4 4l1.5 1.5M18.5 18.5 20 20l-1.5 1.5M4 20 14 10M10.5 20a6.5 6.5 0 0 0-1.9-4.6"/></svg></button>
+      <button id="dr-tbFlip" type="button" title="Převrátit oblouk – změní směr zatáčení (F)" aria-label="Převrátit oblouk">⇋</button>
+      <button id="dr-tbSide" type="button" title="Zarovnání na levou / pravou hranu sousedního dílu" aria-label="Zarovnání">⇹</button>
+      <button id="dr-tbAttach" type="button" title="Připojit k… – vybraný díl připojit k jinému volnému konci" aria-label="Připojit k"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4L12 18.4"/></svg></button>
+      <button id="dr-tbDetach" type="button" title="Rozpojit od předchozího dílu" aria-label="Rozpojit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 15.5 6.6 17.4a3.3 3.3 0 0 1-4.7-4.7L3.8 10.8M15.5 8.5l1.9-1.9a3.3 3.3 0 0 0-4.7-4.7L10.8 3.8M8 3v3M3 8h3M16 21v-3M21 16h-3"/></svg></button>
+      <button id="dr-tbSplit" type="button" title="Rozdělit sestavu za tímto dílem" aria-label="Rozdělit sestavu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></button>
+      <button id="dr-tbBoard" type="button" title="Napojit k základní desce – volný konec napojit k hraně základní desky" aria-label="Napojit k základní desce"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h11M10 8.5 13.5 12 10 15.5M16 4h6v16h-6z"/></svg></button>
+    </div>
+    <div class="dr rond-card" id="dr-rondCard" role="status" aria-live="polite" hidden></div>
+    <div class="dr busy" id="dr-busy" role="status" aria-live="polite" hidden><span class="spin" aria-hidden="true"></span><span id="dr-busyText">Počítám…</span></div>
+    <div class="dr drtoast" id="dr-toast"></div>
+        <div id="orbitView"><canvas id="orbitCanvas" aria-label="Otočný 3D pohled sestavy"></canvas><div id="orbitTools"><button id="orbitIso">Šikmý pohled</button><button id="orbitTop">Shora</button><button id="orbitSide">Z boku</button><button id="orbitFit">Zobrazit vše</button></div><div id="orbitHelp"></div></div>
+        <div id="warningBanner" class="warning-banner" role="status" aria-live="polite"></div>
+        <div id="toast" class="toast"></div>
+        <div id="drawPanel" class="draw-panel">
+          <div class="draw-help" id="drawHelp">Klikněte na počáteční bod půdorysu.</div>
+          <div class="draw-actions">
+            <label style="display:flex;align-items:center;gap:6px;white-space:nowrap"><input id="drawOrthogonal" type="checkbox" checked><span id="drawOrthogonalLabel"></span></label>
+            <button id="drawUndoBtn">↶ Poslední bod</button>
+            <button id="drawCloseBtn" disabled>Uzavřít půdorys</button>
+            <button id="drawCancelBtn">Zrušit</button>
+          </div>
+        </div>
+
+        <svg id="workspace" viewBox="-3000 -2200 6000 4400">
+          <defs>
+            <pattern id="grid50pattern" width="50" height="50" patternUnits="userSpaceOnUse">
+              <path d="M50 0H0V50" fill="none" stroke="#f1f3f5" stroke-width="1"/>
+            </pattern>
+            <pattern id="grid100" width="100" height="100" patternUnits="userSpaceOnUse">
+              <rect width="100" height="100" fill="url(#grid50pattern)"/>
+              <path d="M100 0H0V100" fill="none" stroke="#e2e6ea" stroke-width="2"/>
+            </pattern>
+            <pattern id="grid500" width="500" height="500" patternUnits="userSpaceOnUse">
+              <rect width="500" height="500" fill="url(#grid100)"/>
+              <path d="M500 0H0V500" fill="none" stroke="#c4cbd3" stroke-width="3"/>
+            </pattern>
+          </defs>
+
+          <rect id="gridRect" x="-1000000" y="-1000000" width="2000000" height="2000000" fill="url(#grid500)"/>
+
+          <g id="roomLayer" pointer-events="none"></g>
+          <g id="areaLayer">
+            <rect id="userArea" x="0" y="0" width="3000" height="2000"
+                  fill="#9fd3ff" fill-opacity="0.18"
+                  stroke="#2b78b8" stroke-width="8"
+                  stroke-dasharray="28 16"
+                  vector-effect="non-scaling-stroke"
+                  pointer-events="none"/>
+            <rect id="areaHit" x="0" y="0" width="3000" height="2000"
+                  fill="none" stroke="transparent" stroke-width="8"
+                  vector-effect="non-scaling-stroke"
+                  pointer-events="stroke" style="cursor:pointer"/>
+
+            <polygon id="userAreaPoly"
+                  points=""
+                  fill="#9fd3ff" fill-opacity="0.18"
+                  stroke="#2b78b8" stroke-width="8"
+                  stroke-dasharray="28 16"
+                  vector-effect="non-scaling-stroke"
+                  pointer-events="none"
+                  style="display:none"/>
+            <polygon id="areaHitPoly"
+                  points=""
+                  fill="none" stroke="transparent" stroke-width="8"
+                  vector-effect="non-scaling-stroke"
+                  pointer-events="stroke" style="cursor:pointer;display:none"/>
+
+            <g id="areaDimensions"></g>
+            <text id="userAreaLabel" x="30" y="70"
+                  fill="#1f5f91" font-size="48" font-weight="bold"
+                  pointer-events="none">Pracovní plocha 300 × 200 cm</text>
+          </g>
+
+          <g id="planLayer"></g><g id="planCaption" pointer-events="none"></g>
+          <g id="draftLayer"></g>
+          <g id="bbox"></g>
+          <g id="boards"></g><g id="dr-layer" class="dr"></g><g id="zMeasureOverlay" pointer-events="none"></g><g id="xyMeasureOverlay" pointer-events="none"></g><g id="smallPartControls"></g><g id="selectionOverlay" pointer-events="none"></g><g id="planControls"></g>
+        </svg>
+        <img id="workspaceLogo" alt="I-Track Intelligent Track" draggable="false" src="img/itrack-logo.svg?v=105">
+        <input id="scrollX" class="viewport-scroll horizontal" type="range" aria-label="Vodorovný posun pracovní plochy" step="1">
+        <input id="scrollY" class="viewport-scroll vertical" type="range" aria-label="Svislý posun pracovní plochy" step="1">
+      </div>
+    </section>
+
+  </main>
+  <aside id="axonStrip" class="panel" aria-label="3D náhled"><strong id="lbl3D">3D náhled</strong><span id="lblThickness" hidden></span>
+  <div class="dr lp" id="dr-panel">
+ <div class="dr kb-dstatus">
+    
+    <select id="dr-scale" hidden aria-hidden="true"></select>
+    <div class="lp-seg" id="dr-scaleSeg" role="group" aria-label="Měřítko"></div>
+    <div class="lp-data"><span id="dr-dataSum" class="lp-badge"><i class="lp-dot"></i>Načítám data…</span><button id="dr-dataChange" type="button" class="lp-link">Změnit</button></div>
+    <details class="lp-more"><summary>Podrobnosti o datech</summary><div class="itrack-data-statuses">
+      <p id="dr-stParts" class="it-status" role="button" tabindex="0">Databáze dílů: nenačtena</p>
+      <p id="dr-stRondela" class="it-status" role="button" tabindex="0">Parametry Rondel: nenačteny</p>
+      <p id="dr-stPrice" class="it-status" role="button" tabindex="0">Ceník: nenačten</p>
+    </div></details>
+  </div>
+ <div class="dr-body">
+  <div class="section add-part-section kb-add">
+   <details class="itrack-accordion" open><summary><span>Dráhy</span><a class="lp-info kb-sum-btn" href="manual/en/m06-tracks.html" data-manual="c1-placing.html" target="_blank" rel="noopener" title="Návod – přidávání dílů drah" aria-label="Návod – přidávání dílů drah">i</a></summary><div class="itrack-accordion-content">
+    <div class="board-filters">
+     <label>Provedení</label><div><select id="dr-segTracks" hidden aria-hidden="true"><option value="1">1kolejné</option><option value="2">2kolejné</option></select><div class="lp-seg lp-seg2 kb-seg" id="dr-tracksSeg" role="group" aria-label="Provedení"></div></div>
+     <label for="dr-segKind">Druh dílu</label><select id="dr-segKind"><option value="segment_rov">Rovné</option><option value="segment_obl">Oblouky</option><option value="segment_naj">Nájezd</option><option value="segment_vyj">Výjezd</option><option value="segment_spoj">Spojky</option><option value="segment_napoj">Napojovací</option></select>
+    </div>
+    <div class="inline"><select id="dr-segPart" aria-label="Díl"></select><button id="dr-segAdd" type="button" title="Přidat díl – pak klikněte na zelený volný konec nebo do výkresu (Esc zruší)">＋</button></div>
+    <div id="dr-kindChips" hidden></div>
+   </div></details>
+   <details class="itrack-accordion"><summary><span>Rondela</span></summary><div class="itrack-accordion-content">
+    <button id="dr-ronAdd" type="button" class="kb-full" title="Hotová Rondela – kompletní výrobek (díly i sloupky)">◎ Vložit Rondelu…</button>
+   </div></details>
+  </div>
+  <details class="itrack-accordion kb-acc" id="dr-kbAccSel"><summary><span>Vybraný díl</span><span class="kb-sum-btns"><button type="button" class="lp-info kb-sum-btn" data-hints="secSel" aria-label="Nápověda k vybranému" title="Zobrazit nápovědu k vybranému dílu">i</button><button type="button" class="lp-info kb-sum-btn" id="dr-selClear" aria-label="Zrušit výběr" title="Zrušit výběr">×</button></span></summary><div class="itrack-accordion-content lp-sec lp-sel" id="dr-secSel">
+    <div class="info" id="dr-secInfo"><p class="lp-empty">Nic. Klikněte na díl nebo základní desku ve výkresu.</p></div>
+    <div id="dr-boxEdit" hidden>
+      <div class="lp-g3">
+        <div class="lp-stack"><label for="dr-boxW">Šířka [cm]</label><input id="dr-boxW" type="number" step="1" value="120"></div>
+        <div class="lp-stack"><label for="dr-boxD">Hloubka [cm]</label><input id="dr-boxD" type="number" step="1" value="60"></div>
+        <div class="lp-stack"><label for="dr-boxTop">Výška Z [cm]</label><input id="dr-boxTop" type="number" step="0.1" value="0"></div>
+      </div>
+      <button id="dr-boxApply" type="button" class="lp-full" disabled>Použít rozměry</button>
+    </div>
+  </div></details>
+  <details class="itrack-accordion kb-acc" id="dr-kbAccChk"><summary><span>Kontroly</span><span id="dr-tabCnt" class="kb-cnt"></span></summary><div class="itrack-accordion-content lp-sec" id="dr-secChecks">
+    <div class="lp-h"><span>Kontroly</span><button type="button" class="lp-link" id="dr-checksToggle" aria-expanded="false">Rozbalit</button></div>
+    <div id="dr-checksSum" class="lp-sum"></div>
+    <div id="dr-checks" hidden></div>
+  </div></details>
+  <details class="itrack-accordion kb-acc" id="dr-kbAccEx"><summary><span>Režim Expert</span><span id="dr-kbExOn" class="kb-cnt"></span></summary><div class="itrack-accordion-content lp-sec" id="dr-secExpert">
+    <div class="lp-h"><span>Režim Expert</span><span class="lp-hr"><label class="lp-switch" title="Přesný výpočet průjezdné výšky podle kolejiva a vlastní limit zlomu"><input type="checkbox" id="dr-expertOn"> zapnout</label><button type="button" id="dr-expertFold" class="lp-fold" aria-expanded="true" title="Sbalit / rozbalit nastavení" hidden>▾</button></span></div>
+    <p id="dr-expertSum" class="lp-subt" hidden></p>
+    <div id="dr-expertBody" hidden>
+      <div class="lp-fld"><label for="dr-exKink">Největší konvexní (vypouklý) zlom sklonu [%]</label><input id="dr-exKink" type="number" min="0.5" max="2" step="0.1"><span class="lp-subt" style="align-self:center">0,5–2 %</span></div>
+      <div class="lp-fld"><label for="dr-exKinkCc">Největší konkávní (vydutý) zlom sklonu [%]</label><input id="dr-exKinkCc" type="number" min="0.5" max="5" step="0.1"><span class="lp-subt" style="align-self:center">0,5–5 %</span></div>
+      <label class="lp-check"><input type="checkbox" id="dr-exUnderlay"> Tlumicí podložka I-Track (N 3 mm, ostatní 5 mm)</label>
+      <div class="lp-stack"><label>Kolejivo</label><div class="lp-seg lp-seg2" id="dr-exTrackSeg"><button type="button" data-v="bed">s podložím</button><button type="button" data-v="nobed">bez podloží</button></div></div>
+      <div class="lp-stack"><label>Výška kolejiva nad podkladem (pražec + kolejnice, u kolejiva s podložím celkem) [mm]</label>
+        <div class="lp-g4" id="dr-exTrackH"></div></div>
+      <div class="lp-stack"><label>Max. vzdálenost sloupků [cm]</label>
+        <div class="lp-g4" id="dr-exSpan"></div>
+        <p class="lp-subt">10 cm až výchozí hodnota (polovina nejdelšího rovného segmentu). <button type="button" class="lp-link" id="dr-exSpanReset">Výchozí</button></p></div>
+      <label class="lp-check"><input type="checkbox" id="dr-catenary"> Trolejové vedení (profil NEM 102 HL5)</label>
+      <p class="lp-subt">Průjezdný profil NEM 102 nad temenem kolejnice (bez troleje / s trolejí): H0 57 / 65, TT 41 / 48, N 31 / 37 mm.</p>
+      <div class="lp-g2"><button type="button" id="dr-exReset">Obnovit výchozí</button><button type="button" id="dr-exSaveDef" title="Zapamatovat tato nastavení v prohlížeči pro nové scény">Použít jako výchozí</button></div>
+    </div>
+  </div></details>
+ </div>
+ <div class="dr-foot"><button id="dr-billOpen" class="it-primary" type="button">Výkaz drah</button></div>
+ <div hidden aria-hidden="true"><section class="lp-sec" id="dr-secBoxes">
+    <div class="lp-h"><span>Základní desky (základní desky)</span><span class="lp-hr"><button type="button" id="dr-boxLock" class="lp-lock" aria-pressed="false" aria-label="Zamknout základní desky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></button><span class="lp-count" id="dr-boxCount">0</span></span></div>
+    <div class="lp-list" id="dr-boxList"></div>
+    <button id="dr-boxAdd" type="button" class="lp-full">+ Přidat základní desku</button>
+    <p class="hint">Sloupky stojí jen na základních deskách. Tažením základní desku posunete, klikem ji vyberete.</p>
+  </section>
+    <button id="dr-tbUndo" title="Zpět (Ctrl+Z)"><svg class="icon" viewBox="0 0 24 24"><path d="M9 7 4 12l5 5"/><path d="M4 12h9a6 6 0 0 1 6 6"/></svg></button>
+    <span class="spacer"></span>
+    <button id="dr-tbNew" title="Nová prázdná scéna">Nová</button>
+    <button id="dr-tbSave" title="Uložit testovací projekt do souboru (JSON)"><svg class="icon" viewBox="0 0 24 24"><path d="M5 4h12l2 2v14H5z"/><path d="M8 4v6h8V4"/></svg>Uložit</button>
+    <button id="dr-tbLoad" title="Načíst testovací projekt ze souboru (JSON)"><svg class="icon" viewBox="0 0 24 24"><path d="M3 7h7l2 2h9l-3 10H4z"/></svg>Načíst</button>
+    <button id="dr-tbZoomOut" title="Oddálit (−)" style="font-weight:700">−</button>
+    <span id="dr-zoomPct" class="zoom-pct" title="Měřítko zobrazení">100 %</span>
+    <button id="dr-tbZoomIn" title="Přiblížit (+)" style="font-weight:700">+</button>
+    <button id="dr-tbFit" title="Zobrazit celou scénu"><svg class="icon" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg></button>
+    <button id="dr-tb3D" aria-pressed="false" title="Přepnout 2D / 3D" style="font-weight:700">3D</button><input type="file" id="dr-dataFiles" accept=".csv,.txt" multiple hidden><input type="file" id="dr-sceneFile" accept=".json,application/json" hidden></div>
+</div><div class="kb-axon" hidden><div class="axon-view"><canvas id="preview" aria-label="Axonometrický pohled 1"></canvas></div>
+  <div class="axon-view"><canvas id="preview1" aria-label="Axonometrický pohled 2"></canvas></div>
+  <div class="axon-view"><canvas id="preview2" aria-label="Axonometrický pohled 3"></canvas></div>
+  <div class="axon-view"><canvas id="preview3" aria-label="Axonometrický pohled 4"></canvas></div></div></aside>
+</div>
+
+<div id="areaModal" class="modal-backdrop">
+  <div class="modal">
+    <h3 id="lblAreaTitle">Uživatelská pracovní plocha</h3>
+    <div class="small" id="areaTypeInfo" style="margin-bottom:10px"></div>
+
+    <div class="modal-grid">
+      <label><span id="lblAreaWidth">Šířka [cm]</span>
+        <input id="modalAreaW" type="number" min="10" step="1" value="300">
+      </label>
+      <label><span id="lblAreaDepth">Hloubka [cm]</span>
+        <input id="modalAreaH" type="number" min="10" step="1" value="200">
+      </label>
+    </div>
+
+    <label class="active-row">
+      <input id="modalAreaActive" type="checkbox" checked>
+      <span id="lblAreaActive"><b>Aktivní plocha</b> – kontrolovat přesah dílů</span>
+    </label>
+
+    <div class="small" id="areaHelp">
+      Změny rozměru se ve výkresu zobrazují okamžitě. Aktivní plocha kontroluje přesah dílů. Po deaktivaci zůstane její obrys ve výkresu pouze velmi světlý a kontrola přesahu se vypne.
+    </div>
+
+    <button id="removeRoomFromModal" style="width:100%;margin-top:10px;color:#c62828" hidden></button>
+    <button id="roomFromModal" style="width:100%;margin-top:10px"></button>
+    <button id="areaDrawFromModal" style="width:100%;margin-top:10px">✎ Nakreslit vlastní půdorys</button>
+
+    <div class="modal-actions">
+      <button id="areaCancel"><span id="lblCancel">Zrušit</span></button>
+      <button id="areaConfirm" class="it-primary"><span id="lblConfirm">Potvrdit</span></button>
+    </div>
+  </div>
+</div>
+
+<div id="segmentModal" class="modal-backdrop">
+  <div class="modal">
+    <h3 id="lblSegmentTitle">Nová stěna</h3>
+    <div class="segment-direction" id="segmentDirection">Směr: 0°</div>
+    <label style="font-size:12px;color:var(--muted)">
+      <span id="lblSegmentLength">Délka stěny [cm]</span>
+      <input id="segmentLength" type="number" min="0.1" step="0.1" value="100" style="margin-top:4px">
+    </label>
+    <div class="small" id="segmentHelp" style="margin-top:8px">
+      Směr určuje místo, na které jste klikli. Vodorovné, svislé a 45° směry se při blízkém kliknutí automaticky srovnají.
+    </div>
+    <div class="modal-actions">
+      <button id="segmentCancel"><span id="lblSegmentCancel">Zrušit směr</span></button>
+      <button id="segmentConfirm" class="it-primary"><span id="lblSegmentConfirm">Přidat stěnu</span></button>
+    </div>
+  </div>
+</div>
+
+<dialog id="newProjectDialog" aria-labelledby="newProjectQuestion">
+  <h3 id="newProjectQuestion" data-i18n="saveBeforeNew">Chcete aktuální projekt uložit?</h3>
+  <p data-i18n="newProjectDetail">Nový projekt vymaže sestavu a půdorys. Načtená databáze dílů zůstane k dispozici.</p>
+  <div class="modal-actions">
+    <button id="newProjectCancel" data-i18n="newCancel">Zrušit</button>
+    <button id="newProjectNo" data-i18n="newNo">Ne</button>
+    <button id="newProjectYes" class="it-primary" data-i18n="newYes">Ano</button>
+  </div>
+</dialog>
+<dialog id="partsDialog"><div class="parts-header"><h2 id="partsTitle"></h2></div><label id="rtiChoiceRow" style="display:flex;align-items:center;gap:8px;margin:10px 16px 5px;font-size:13px;cursor:pointer"><input type="checkbox" id="rtiModeCheckbox" style="width:auto;margin:0"><span id="rtiChoiceText">Hotové sestavené základní desky (RTI)</span></label><div id="partsNote" class="parts-note"></div><details id="partsCollisions" class="parts-note" hidden><summary></summary><ul></ul></details><div id="partsSupports" class="parts-note" hidden></div><div class="parts-scroll"><table class="parts-table"><thead id="partsHead"></thead><tbody id="partsBody"></tbody></table></div><div class="parts-footer"><strong id="partsTotal"></strong><button id="partsHighlight">Zvýraznit nepodepřené</button><button id="loadPriceBill">Načíst ceník</button><button id="partsExport">Export CSV</button><button id="partsClose">Zavřít</button></div></dialog>
+<script src="js/ui-dock.js?v=105"></script>
+<script src="js/ui-side.js?v=105"></script>
+<script src="js/boards-dxf.js?v=105"></script>
+<script src="js/main.js?v=105"></script>
+<script src="js/ui-nav.js?v=105"></script>
+<script src="js/ui-windows.js?v=105"></script>
+<dialog class="dr dr-dlg" id="dr-msgDialog">
+  <div class="it-dialog-head"><strong id="dr-msgTitle">Napojení k základní desce</strong><button class="it-close" id="dr-msgClose" aria-label="Zavřít">×</button></div>
+  <div class="content" id="dr-msgBody"></div>
+  <div class="it-dialog-foot" id="dr-msgFoot"><button id="dr-msgOk" class="it-primary">OK</button></div>
+</dialog><dialog id="dr-ronDlg" class="dr dr-dlg ron-dlg">
+  <div class="it-dialog-head"><strong id="dr-ronTitle">Vložit Rondelu</strong><button class="it-close" id="dr-ronClose" aria-label="Zavřít">×</button></div>
+  <div class="content">
+    <div class="ron-grid">
+      <div class="lp-stack"><label for="dr-ronScale">Měřítko</label><select id="dr-ronScale"></select></div>
+      <div class="lp-stack"><label for="dr-ronTracks">Provedení</label><select id="dr-ronTracks"></select></div>
+      <div class="lp-stack"><label for="dr-ronR">Poloměr</label><select id="dr-ronR"></select></div>
+      <div class="lp-stack"><label for="dr-ronBase">Základní kruh</label><select id="dr-ronBase"></select></div>
+      <div class="lp-stack"><label for="dr-ronExt">Nástavbové kruhy (0–15)</label><div class="ron-num"><button type="button" id="dr-ronExtMinus" aria-label="Ubrat">−</button><input id="dr-ronExt" type="number" min="0" max="15" step="1" value="0"><button type="button" id="dr-ronExtPlus" aria-label="Přidat">+</button></div></div>
+      <div class="lp-stack"><label for="dr-ronHand">Směr</label><select id="dr-ronHand"><option value="1">↻ ve směru hodinových ručiček</option><option value="-1">↺ proti směru hodinových ručiček</option></select></div>
+    </div>
+    <div id="dr-ronPrev" class="ron-prev"></div>
+    <p class="hint keep ron-kit">Hotová Rondela je <b>kompaktní výrobek (kit)</b> – kompletní balení všech dílů i sloupků. Výšky a stoupání kruhu jsou dané výrobkem, volný je jen výjezd. K základní desce se napojuje jen jednoduše (napojovací segment, náklon výjezdu); jinak upravte výšku základní desky nebo polohu Rondely.</p>
+    <div id="dr-ronJoke" class="ron-joke" hidden role="dialog" aria-labelledby="ronJokeText"><svg class="joke-smile" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="35" fill="#ffd85a" stroke="#272727" stroke-width="2.5"/><path d="M23 31q5-7 10 0M47 31q5-7 10 0" fill="none" stroke="#272727" stroke-width="3.5" stroke-linecap="round"/><path d="M22 44q18 24 36 0Z" fill="#fff" stroke="#272727" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="20" cy="40" rx="5" ry="3" fill="#f29c75"/><ellipse cx="60" cy="40" rx="5" ry="3" fill="#f29c75"/></svg><p id="dr-ronJokeText">Zkoušíš mě? Tolik pater určitě nepotřebuješ</p><button type="button" id="dr-ronJokeOk">Rozumím</button></div>
+  </div>
+  <div class="it-dialog-foot"><button id="dr-ronCancel" type="button">Zavřít</button><button id="dr-ronOk" type="button" class="it-primary">Vložit do scény</button></div>
+</dialog><dialog class="dr dr-dlg" id="dr-billDialog">
+  <div class="it-dialog-head"><strong>Výkaz dílů (test)</strong><button class="it-close" id="dr-billClose" aria-label="Zavřít">×</button></div>
+  <div class="content"><table class="it-table"><thead><tr><th>Kat. č.</th><th>Název</th><th class="num">Použito ks</th><th class="num">Ks v balení</th><th class="num">Balení</th><th class="num">Zbývá ks</th><th class="num">Cena balení</th><th class="num">Celkem</th></tr></thead><tbody id="dr-billRows"></tbody></table><p class="hint" id="dr-billNote"></p></div>
+  <div class="it-dialog-foot"><strong id="dr-billTotal" style="flex:1"></strong><button id="dr-billCsv">Export CSV</button><button id="dr-billOk" class="it-primary">OK</button></div>
+</dialog>
+<script src="js/lang.js?v=105"></script>
+<script src="js/trackcore.js?v=105"></script>
+<script src="js/tracks.js?v=105"></script>
+<script>
+/* KROK 39: kontrola, že všechny soubory programu jsou ze stejné verze (nahrávat vždy všechny najednou) */
+(function(){var V=105,J=["js/ui-dock.js", "js/ui-side.js", "js/boards-dxf.js", "js/main.js", "js/ui-nav.js", "js/ui-windows.js", "js/lang.js", "js/trackcore.js", "js/tracks.js"],P=window.ITRACK_PARTS||{},bad=J.filter(function(f){return P[f]!==V;});
+var css=(getComputedStyle(document.documentElement).getPropertyValue('--itrack-build')||'').trim();if(css!==String(V))bad.push('css/itrack-base.css');
+if(!bad.length)return;var L=(document.documentElement.lang||'cs').slice(0,2),T={cs:'Soubory programu nejsou ze stejné verze (krok 105). Nahrajte na server znovu všechny soubory: ',en:'Program files are not from the same version (step 105). Upload all files to the server again: ',de:'Die Programmdateien stammen nicht aus derselben Version (Schritt 105). Laden Sie alle Dateien erneut auf den Server: ',fr:'Les fichiers du programme ne sont pas de la même version (étape 105). Téléversez à nouveau tous les fichiers sur le serveur : '};
+var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b42318;color:#fff;font:600 14px/1.4 system-ui,sans-serif;padding:10px 14px';d.textContent=(T[L]||T.cs)+bad.join(', ');document.body.appendChild(d);})();
+</script>
+</body>
+</html>

@@ -1,0 +1,605 @@
+﻿typ;sortiment;katalogove_cislo;nazev_CZ;cena_CZK;cena_EUR
+rondela;H0;hct9672dr3;Rondela 1-základní kruh R=358/419.6, 2-kolejná;2372;98,82
+rondela;H0;hct9673dr3;Rondela 1-základní kruh R=419.6/481.2, 2-kolejná;2620;109,1
+rondela;H0;hct9674dr3;Rondela 1-základní kruh R=481.2/542.8, 2-kolejná;2640;110,01
+rondela;H0;hct9675dr3;Rondela 1-základní kruh R=542.8/604.4, 2-kolejná;2790;116,24
+rondela;H0;hct9677dr3;Rondela 1-základní kruh R=826.4/888, 2-kolejná;3535;147,27
+rondela;H0;hct9672dr5;Rondela 1.5-základní kruh R=358/419.6, 2-kolejná;3030;126,25
+rondela;H0;hct9673dr5;Rondela 1.5-základní kruh R=419.6/481.2, 2-kolejná;3489;145,35
+rondela;H0;hct9674dr5;Rondela 1.5-základní kruh R=481.2/542.8, 2-kolejná;3774;157,24
+rondela;H0;hct9675dr5;Rondela 1.5-základní kruh R=542.8/604.4, 2-kolejná;3931;163,8
+rondela;H0;hct9677dr5;Rondela 1.5-základní kruh R=826.4/888, 2-kolejná;4790;199,6
+rondela;H0;hct9672dr3a;Rondela 1-nástavbový kruh R=358/419.6, 2-kolejná;2023;84,25
+rondela;H0;hct9673dr3a;Rondela 1-nástavbový kruh R=419.6/481.2, 2-kolejná;2319;96,7
+rondela;H0;hct9674dr3a;Rondela 1-nástavbový kruh R=481.2/542.8, 2-kolejná;2421;100,93
+rondela;H0;hct9675dr3a;Rondela 1-nástavbový kruh R=542.8/604.4, 2-kolejná;2548;106,14
+rondela;H0;hct9677dr3a;Rondela 1-nástavbový kruh R=826.4/888, 2-kolejná;3193;133
+rondela;H0;hct9672r3;Rondela 1-základní kruh R=358, 1-kolejná;2113;88,03
+rondela;H0;hct9673r3;Rondela 1-základní kruh R=419.6, 1-kolejná;2264;94,38
+rondela;H0;hct9674r3;Rondela 1-základní kruh R=481.2, 1-kolejná;2276;94,78
+rondela;H0;hct9675r3;Rondela 1-základní kruh R=542.8, 1-kolejná;2420;100,83
+rondela;H0;hct9672r5;Rondela 1.5-základní kruh R=358, 1-kolejná;2701;112,53
+rondela;H0;hct9673r5;Rondela 1.5-základní kruh R=419.6, 1-kolejná;2826;117,77
+rondela;H0;hct9674r5;Rondela 1.5-základní kruh R=481.2, 1-kolejná;3054;127,25
+rondela;H0;hct9675r5;Rondela 1.5-základní kruh R=542.8, 1-kolejná;3117;129,87
+rondela;H0;hct9672r3a;Rondela 1-nástavbový kruh R=358, 1-kolejná;1780;74,16
+rondela;H0;hct9673r3a;Rondela 1-nástavbový kruh R=419.6, 1-kolejná;1895;78,95
+rondela;H0;hct9674r3a;Rondela 1-nástavbový kruh R=481.2, 1-kolejná;2000;83,34
+rondela;H0;hct9675r3a;Rondela 1-nástavbový kruh R=542.8, 1-kolejná;2023;84,25
+rondela;Märklin;mc24130r3;Rondela 1-základní kruh R=360, 1-kolejná;2578;107,49
+rondela;Märklin;mc24230r3;Rondela 1-základní kruh R=437.5, 1-kolejná;2577;107,39
+rondela;Märklin;mc24330r3;Rondela 1-základní kruh R=515, 1-kolejná;2800;116,61
+rondela;Märklin;mc24430r3;Rondela 1-základní kruh R=579.3, 1-kolejná;2953;123,02
+rondela;Märklin;mc24530r3;Rondela 1-základní kruh R=643.6, 1-kolejná;3488;145,35
+rondela;Märklin;mc24130r5;Rondela 1.5-základní kruh R=360, 1-kolejná;3459;144,14
+rondela;Märklin;mc24230r5;Rondela 1.5-základní kruh R=437.5, 1-kolejná;3491;145,5
+rondela;Märklin;mc24330r5;Rondela 1.5-základní kruh R=515, 1-kolejná;3589;149,54
+rondela;Märklin;mc24430r5;Rondela 1.5-základní kruh R=579.3, 1-kolejná;3655;152,21
+rondela;Märklin;mc24530r5;Rondela 1.5-základní kruh R=643.6, 1-kolejná;3655;152,21
+rondela;Märklin;mc24130r3a;Rondela 1-nástavbový kruh R=360, 1-kolejná;2280;94,93
+rondela;Märklin;mc24230r3a;Rondela 1-nástavbový kruh R=437.5, 1-kolejná;2673;111,37
+rondela;Märklin;mc24330r3a;Rondela 1-nástavbový kruh R=515, 1-kolejná;2547;106,13
+rondela;Märklin;mc24430r3a;Rondela 1-nástavbový kruh R=579.3, 1-kolejná;2559;106,63
+rondela;Märklin;mc24530r3a;Rondela 1-nástavbový kruh R=643.6, 1-kolejná;3094;128,87
+rondela;Märklin;mc24130dr3;Rondela 1-základní kruh R=360/437.5, 2-kolejná;2578;107,49
+rondela;Märklin;mc24230dr3;Rondela 1-základní kruh R=437.5/515, 2-kolejná;2799;116,61
+rondela;Märklin;mc24330dr3;Rondela 1-základní kruh R=515/579.3, 2-kolejná;2988;124,48
+rondela;Märklin;mc24130dr5;Rondela 1.5-základní kruh R=360/437.5, 2-kolejná;3459;144,14
+rondela;Märklin;mc24230dr5;Rondela 1.5-základní kruh R=437.5/515, 2-kolejná;3837;159,87
+rondela;Märklin;mc24330dr5;Rondela 1.5-základní kruh R=515/579.3, 2-kolejná;4151;172,98
+rondela;Märklin;mc24130dr3a;Rondela 1-nástavbový kruh R=360/437.5, 2-kolejná;2202;91,71
+rondela;Märklin;mc24230dr3a;Rondela 1-nástavbový kruh R=437.5/515, 2-kolejná;2673;111,37
+rondela;Märklin;mc24330dr3a;Rondela 1-nástavbový kruh R=515/579.3, 2-kolejná;2799;116,61
+rondela;TT;hct9732dr3;Rondela 1-základní kruh R=267/310, 2-kolejná;1804;75,12
+rondela;TT;hct9734dr3;Rondela 1-základní kruh R=310/353, 2-kolejná;1780;74,16
+rondela;TT;hct9737dr3;Rondela 1-základní kruh R=353/396, 2-kolejná;1901;79,23
+rondela;TT;hct9732dr5;Rondela 1.5-základní kruh R=267/310, 2-kolejná;2255;93,98
+rondela;TT;hct9734dr5;Rondela 1.5-základní kruh R=310/353, 2-kolejná;2242;93,42
+rondela;TT;hct9737dr5;Rondela 1.5-základní kruh R=353/396, 2-kolejná;2394;99,74
+rondela;TT;hct9732dr3a;Rondela 1-nástavbový kruh R=267/310, 2-kolejná;1346;56,06
+rondela;TT;hct9734dr3a;Rondela 1-nástavbový kruh R=310/353, 2-kolejná;1373;57,22
+rondela;TT;hct9737dr3a;Rondela 1-nástavbový kruh R=353/396, 2-kolejná;1493;62,2
+rondela;TT;hct9733r3;Rondela 1-základní kruh R=310, 1-kolejná;1441;60,1
+rondela;TT;hct9736r3;Rondela 1-základní kruh R=353, 1-kolejná;1537;64,03
+rondela;TT;hct9738r3;Rondela 1-základní kruh R=396, 1-kolejná;1653;68,91
+rondela;TT;hct9733r5;Rondela 1.5-základní kruh R=310, 1-kolejná;1713;71,34
+rondela;TT;hct9736r5;Rondela 1.5-základní kruh R=353, 1-kolejná;1855;77,29
+rondela;TT;hct9738r5;Rondela 1.5-základní kruh R=396, 1-kolejná;2004;83,49
+rondela;TT;hct9733r3a;Rondela 1-nástavbový kruh R=310, 1-kolejná;984;40,99
+rondela;TT;hct9736r3a;Rondela 1-nástavbový kruh R=353, 1-kolejná;1078;44,92
+rondela;TT;hct9738r3a;Rondela 1-nástavbový kruh R=396, 1-kolejná;1197;49,86
+rondela;N;hct9980dr3;Rondela 1-základní kruh R=194.6/228.2, 2-kolejná;1160;48,35
+rondela;N;hct9982dr3;Rondela 1-základní kruh R=261.8/295.4, 2-kolejná;1306;54,35
+rondela;N;hct9980dr5;Rondela 1.5-základní kruh R=194.6/228.2, 2-kolejná;1461;60,85
+rondela;N;hct9982dr5;Rondela 1.5-základní kruh R=261.8/295.4, 2-kolejná;1489;62,01
+rondela;N;hct9980dr3a;Rondela 1-nástavbový kruh R=194.6/228.2, 2-kolejná;916;38,17
+rondela;N;hct9982dr3a;Rondela 1-nástavbový kruh R=261.8/295.4, 2-kolejná;934;38,92
+deska;;hct9820x;Základní deska 6;701;29,24
+deska;;hct9820x-rti;Základní deska 6;1509;62,87
+deska;;hct9820z;Základní deska 6;912;38,01
+deska;;hct9820z-rti;Základní deska 6;1572;65,54
+deska;;hct9819d;Základní deska 6;0;0
+deska;;hct9819d-rti;Základní deska 6;0;0
+deska;;hct9819f;Základní deska 6;1550;64,58
+deska;;hct9819f-rti;Základní deska 6;0;0
+deska;;hct9819a;Základní deska 6;1415;58,99
+deska;;hct9819a-rti;Základní deska 6;0;0
+deska;;hct9819e;Základní deska 6;2079;86,67
+deska;;hct9819e-rti;Základní deska 6;0;0
+deska;;hct9820n;Základní deska 6;1499;62,47
+deska;;hct9820n-rti;Základní deska 6;2412;100,53
+deska;;hct9820u;Základní deska 6;2014;83,94
+deska;;hct9820u-rti;Základní deska 6;2892;120,6
+deska;;hct9820l;Základní deska 6;1088;45,32
+deska;;hct9820l-rti;Základní deska 6;1746;72,8
+deska;;hct9820q;Základní deska 6;1264;52,64
+deska;;hct9820q-rti;Základní deska 6;1981;82,53
+deska;;hct9820i;Základní deska 6;1510;62,92
+deska;;hct9820i-rti;Základní deska 6;0;0
+deska;;hct9820t;Základní deska 6;2198;91,56
+deska;;hct9820t-rti;Základní deska 6;3114;129,72
+deska;;hct9820j;Základní deska 6;1012;42,15
+deska;;hct9820j-rti;Základní deska 6;2012;83,84
+deska;;hct9820f;Základní deska 6;1194;49,71
+deska;;hct9820f-rti;Základní deska 6;2045;85,15
+deska;;hct9820e;Základní deska 6;1532;63,83
+deska;;hct9820e-rti;Základní deska 6;2412;100,53
+deska;;hct9820w;Základní deska 6;1615;67,26
+deska;;hct9820w-rti;Základní deska 6;2421;100,93
+deska;;hct9820d;Základní deska 6;1744;72,65
+deska;;hct9820d-rti;Základní deska 6;2516;104,82
+deska;;hct9820s;Základní deska 6;2244;93,47
+deska;;hct9820s-rti;Základní deska 6;3145;131,03
+deska;;hct9820r;Základní deska 6;2945;122,71
+deska;;hct9820r-rti;Základní deska 6;3774;157,25
+deska;;hct9820y;Základní deska 6;3050;127,1
+deska;;hct9820y-rti;Základní deska 6;3998;166,53
+deska;;hct9811h;Základní deska 6;1128;47,04
+deska;;hct9811h-rti;Základní deska 6;1762;73,41
+deska;;hct9811g;Základní deska 6;1323;55,11
+deska;;hct9811g-rti;Základní deska 6;2196;91,51
+deska;;hct9811a;Základní deska 6;1494;62,32
+deska;;hct9811a-rti;Základní deska 6;2516;104,82
+deska;;hct9811v;Základní deska 6;1789;74,57
+deska;;hct9811v-rti;Základní deska 6;2673;111,37
+deska;;hct9811b;Základní deska 6;1927;80,31
+deska;;hct9811b-rti;Základní deska 6;2799;116,61
+deska;;hct9811m;Základní deska 6;3204;133,5
+deska;;hct9811m-rti;Základní deska 6;4151;172,98
+deska;;hct9811p;Základní deska 6;3397;141,52
+deska;;hct9811p-rti;Základní deska 6;4371;182,11
+deska;;hct9811k;Základní deska 6;3479;145
+deska;;hct9811k-rti;Základní deska 6;4403;183,47
+deska;;hct9820h;Základní deska 6;1128;47,04
+deska;;hct9820h-rti;Základní deska 6;1762;73,41
+deska;;hct9820g;Základní deska 6;1323;55,11
+deska;;hct9820g-rti;Základní deska 6;2196;91,51
+deska;;hct9820a;Základní deska 6;1494;62,32
+deska;;hct9820a-rti;Základní deska 6;2516;104,82
+deska;;hct9820v;Základní deska 6;1789;74,57
+deska;;hct9820v-rti;Základní deska 6;2673;111,37
+deska;;hct9820b;Základní deska 6;1927;80,31
+deska;;hct9820b-rti;Základní deska 6;2799;116,61
+deska;;hct9820m;Základní deska 6;3204;133,5
+deska;;hct9820m-rti;Základní deska 6;4151;172,98
+deska;;hct9820p;Základní deska 6;3397;141,52
+deska;;hct9820p-rti;Základní deska 6;4371;182,11
+deska;;hct9820k;Základní deska 6;3479;145
+deska;;hct9820k-rti;Základní deska 6;4403;183,47
+deska;;hct9821tc;Základní deska 6 trojúhelníková;527;21,98
+deska;;hct9821tc-rti;Základní deska 6 trojúhelníková;1164;48,5
+deska;;hct9821tb;Základní deska 6 trojúhelníková;560;23,29
+deska;;hct9821tb-rti;Základní deska 6 trojúhelníková;1352;56,32
+deska;;hct9821ta;Základní deska 6 trojúhelníková;614;25,61
+deska;;hct9821ta-rti;Základní deska 6 trojúhelníková;1447;60,3
+deska;;hct9821td;Základní deska 6 trojúhelníková;708;29,54
+deska;;hct9821td-rti;Základní deska 6 trojúhelníková;1463;60,9
+deska;;hct9801x;Základní deska 16;1154;48,15
+deska;;hct9801x-rti;Základní deska 16;1572;65,54
+deska;;hct9801z;Základní deska 16;1322;55,06
+deska;;hct9801z-rti;Základní deska 16;1730;72,05
+deska;;hct9801u;Základní deska 16;2874;119,69
+deska;;hct9801u-rti;Základní deska 16;3770;157,1
+deska;;hct9801j;Základní deska 16;1810;75,32
+deska;;hct9801j-rti;Základní deska 16;2516;104,82
+deska;;hct9801q;Základní deska 16;1939;80,77
+deska;;hct9801q-rti;Základní deska 16;2548;106,13
+deska;;hct9801d;Základní deska 16;2152;89,59
+deska;;hct9801d-rti;Základní deska 16;2983;124,28
+deska;;hct9801r;Základní deska 16;3202;133,4
+deska;;hct9801r-rti;Základní deska 16;4088;170,31
+deska;;hct9801f;Základní deska 16;1706;71,09
+deska;;hct9801f-rti;Základní deska 16;2516;104,82
+deska;;hct9801p;Základní deska 16;2351;97,96
+deska;;hct9801p-rti;Základní deska 16;3141;130,88
+deska;;hct9801w;Základní deska 16;2580;107,54
+deska;;hct9801w-rti;Základní deska 16;3382;140,86
+deska;;hct9801m;Základní deska 16;2649;110,36
+deska;;hct9801m-rti;Základní deska 16;3742;155,94
+deska;;hct9801e;Základní deska 16;3162;131,79
+deska;;hct9801e-rti;Základní deska 16;4060;169,2
+deska;;hct9801c;Základní deska 16;3121;130,02
+deska;;hct9801c-rti;Základní deska 16;4006;166,93
+deska;;hct9801y;Základní deska 16;3841;159,97
+deska;;hct9801y-rti;Základní deska 16;4723;196,78
+deska;;hct9802g;Základní deska 16;1791;74,62
+deska;;hct9802g-rti;Základní deska 16;2610;108,75
+deska;;hct9802b;Základní deska 16;1872;78,05
+deska;;hct9802b-rti;Základní deska 16;2610;108,75
+deska;;hct9802v;Základní deska 16;2916;121,45
+deska;;hct9802v-rti;Základní deska 16;0;0
+deska;;hct9802k;Základní deska 16;3300;137,54
+deska;;hct9802k-rti;Základní deska 16;4038;168,24
+deska;;hct9802h;Základní deska 16;3421;142,53
+deska;;hct9802h-rti;Základní deska 16;4340;180,79
+deska;;hct9802a;Základní deska 16;3617;150,7
+deska;;hct9802a-rti;Základní deska 16;4318;179,89
+deska;;hct9802t;Základní deska 16;4203;175,15
+deska;;hct9802t-rti;Základní deska 16;4902;204,29
+deska;;hct9801g;Základní deska 16;1791;74,62
+deska;;hct9801g-rti;Základní deska 16;2610;108,75
+deska;;hct9801b;Základní deska 16;1872;78,05
+deska;;hct9801b-rti;Základní deska 16;2610;108,75
+deska;;hct9801v;Základní deska 16;2916;121,45
+deska;;hct9801v-rti;Základní deska 16;3711;154,58
+deska;;hct9801k;Základní deska 16;3300;137,54
+deska;;hct9801k-rti;Základní deska 16;4038;168,24
+deska;;hct9801h;Základní deska 16;3421;142,53
+deska;;hct9801h-rti;Základní deska 16;4340;180,79
+deska;;hct9801a;Základní deska 16;3617;150,7
+deska;;hct9801a-rti;Základní deska 16;4318;179,89
+deska;;hct9801t;Základní deska 16;4203;175,15
+deska;;hct9801t-rti;Základní deska 16;4902;204,29
+deska;;hct9840n;Základní deska se skrytým nádražím;3340;139,1
+deska;;hct9840n-rti;Základní deska se skrytým nádražím;4028;167,84
+deska;;hct9840s;Základní deska se skrytým nádražím;3096;128,92
+deska;;hct9840s-rti;Základní deska se skrytým nádražím;3797;158,26
+deska;;hct9840m;Základní deska se skrytým nádražím;2764;115,15
+deska;;hct9840m-rti;Základní deska se skrytým nádražím;3477;144,9
+deska;;hct9840g;Základní deska se skrytým nádražím;2752;114,6
+deska;;hct9840g-rti;Základní deska se skrytým nádražím;3464;144,34
+deska;;hct9840l;Základní deska se skrytým nádražím;3119;129,87
+deska;;hct9840l-rti;Základní deska se skrytým nádražím;3997;166,53
+deska;;hct9840k;Základní deska se skrytým nádražím;2965;123,47
+deska;;hct9840k-rti;Základní deska se skrytým nádražím;3658;152,41
+deska;;hct9840j;Základní deska se skrytým nádražím;2694;112,23
+deska;;hct9840j-rti;Základní deska se skrytým nádražím;3401;141,72
+deska;;hct9840h;Základní deska se skrytým nádražím;2650;110,36
+deska;;hct9840h-rti;Základní deska se skrytým nádražím;3370;140,41
+deska;;hct9840r;Základní deska se skrytým nádražím;2994;124,73
+deska;;hct9840r-rti;Základní deska se skrytým nádražím;3697;154,07
+deska;;hct9840t;Základní deska se skrytým nádražím;2867;119,49
+deska;;hct9840t-rti;Základní deska se skrytým nádražím;3577;149,08
+deska;;hct9840p;Základní deska se skrytým nádražím;2631;109,66
+deska;;hct9840p-rti;Základní deska se skrytým nádražím;3350;139,55
+deska;;hct9840f;Základní deska se skrytým nádražím;2183;90,95
+deska;;hct9840f-rti;Základní deska se skrytým nádražím;2923;121,81
+deska;H0;hct9820wd1;Základní deska 6 (ø340mm), pro točnu Fleischmann 6152;1947;81,17
+deska;H0;hct9820wd1-rti;Základní deska 6 (ø340mm), pro točnu Fleischmann 6152;2725;113,64
+deska;H0;hct9820wd6;Základní deska 6 (ø292mm), pro točnu Märklin 74862;1947;81,17
+deska;H0;hct9820wd6-rti;Základní deska 6 (ø292mm), pro točnu Märklin 74862;2725;113,64
+deska;H0;hct9820wd3;Základní deska 6 (ø280mm), pro točnu ROCO 42615;1947;81,17
+deska;H0;hct9820wd3-rti;Základní deska 6 (ø280mm), pro točnu ROCO 42615;2725;113,64
+deska;H0;hct9820wd2;Základní deska 6 (ø210mm), pro točnu ROCO 6154;1947;81,17
+deska;H0;hct9820wd2-rti;Základní deska 6 (ø210mm), pro točnu ROCO 6154;2725;113,64
+deska;H0;hct9820wd5;Základní deska 6 (ø288mm), pro točnu TRIX 66861;1947;81,17
+deska;H0;hct9820wd5-rti;Základní deska 6 (ø288mm), pro točnu TRIX 66861;2725;113,64
+deska;N;hct9820wd9;Základní deska 6 (ø205mm), pro točnu Fleischmann 9152;1947;81,17
+deska;N;hct9820wd9-rti;Základní deska 6 (ø205mm), pro točnu Fleischmann 9152;2725;113,64
+deska;TT;hct9820wd8;Základní deska 6 (ø203mm), pro točnu ROCO 35900;1947;81,17
+deska;TT;hct9820wd8-rti;Základní deska 6 (ø203mm), pro točnu ROCO 35900;2725;113,64
+ram;;hct9851z;rám v.66;2409;100,35
+ram;;hct9851x;rám v.66;2719;113,3
+ram;;hct9858a;rám v.66;0;0
+ram;;hct9852z;rám v.66;3320;138,34
+ram;;hct9851s;rám v.66;3145;131,03
+ram;;hct9851u;rám v.66;3271;136,28
+ram;;hct9851j;rám v.66;2663;110,99
+ram;;hct9851q;rám v.66;2927;121,93
+ram;;hct9851d;rám v.66;3161;131,72
+ram;;hct9851r;rám v.66;3446;143,59
+ram;;hct9851y;rám v.66;3654;152,23
+ram;;hct9851e;rám v.66;3446;143,59
+ram;;hct9851p;rám v.66;3031;126,33
+ram;;hct9851c;rám v.66;3535;147,3
+ram;;hct9851n;rám v.66;2683;111,76
+ram;;hct9851f;rám v.66;2775;115,62
+ram;;hct9851w;rám v.66;3188;132,8
+ram;;hct9851m;rám v.66;3260;135,81
+ram;;hct9852l;rám v.66;2934;122,25
+ram;;hct9852g;rám v.66;3028;126,18
+ram;;hct9852b;rám v.66;3279;136,66
+ram;;hct9852v;rám v.66;3441;143,36
+ram;;hct9852y;rám v.66;3732;155,47
+ram;;hct9852t;rám v.66;3804;158,49
+ram;;hct9852k;rám v.66;3518;146,6
+ram;;hct9852h;rám v.66;3676;153,15
+ram;;hct9852a;rám v.66;3808;158,71
+ram;;hct9851t;rám v.66;3913;163,02
+ram;;hct9851b;rám v.66;3279;136,66
+ram;;hct9851l;rám v.66;2939;122,48
+ram;;hct9851g;rám v.66;3033;126,34
+ram;;hct9851v;rám v.66;3441;143,36
+ram;;hct9851k;rám v.66;3518;146,6
+ram;;hct9851h;rám v.66;3676;153,15
+ram;;hct9851a;rám v.66;3808;158,71
+ram;;hct9853z;rám v.76;2497;104,03
+ram;;hct9853x;rám v.76;2807;116,97
+ram;;hct9853s;rám v.76;3145;131,03
+ram;;hct9853u;rám v.76;3315;138,13
+ram;;hct9853j;rám v.76;2766;115,26
+ram;;hct9853q;rám v.76;3021;125,87
+ram;;hct9853d;rám v.76;3254;135,57
+ram;;hct9853r;rám v.76;3532;147,15
+ram;;hct9853n;rám v.76;2771;115,41
+ram;;hct9853f;rám v.76;2863;119,29
+ram;;hct9853p;rám v.76;3124;130,18
+ram;;hct9853w;rám v.76;3188;132,8
+ram;;hct9853m;rám v.76;3310;137,9
+ram;;hct9853e;rám v.76;3501;145,89
+ram;;hct9853c;rám v.76;3642;151,74
+ram;;hct9853y;rám v.76;3748;156,16
+ram;;hct9857l;rám v.76;2934;122,25
+ram;;hct9857g;rám v.76;3028;126,18
+ram;;hct9857b;rám v.76;3279;136,66
+ram;;hct9857v;rám v.76;3441;143,36
+ram;;hct9857y;rám v.76;3824;159,32
+ram;;hct9857t;rám v.76;3804;158,49
+ram;;hct9857k;rám v.76;3518;146,6
+ram;;hct9857h;rám v.76;3676;153,15
+ram;;hct9857a;rám v.76;3883;161,78
+ram;;hct9853l;rám v.76;3028;126,19
+ram;;hct9853g;rám v.76;3129;130,34
+ram;;hct9853b;rám v.76;3376;140,68
+ram;;hct9853v;rám v.76;3541;147,53
+ram;;hct9853t;rám v.76;4004;166,83
+ram;;hct9853k;rám v.76;3616;150,66
+ram;;hct9853h;rám v.76;3807;158,64
+ram;;hct9853a;rám v.76;3883;161,78
+sloupek_desky;;hct9560-2sa;Sloupek SA v. 8 cm;342;14,27
+sloupek_desky;;hct9560-4sa;Sloupek SA v. 10 cm;371;15,48
+sloupek_desky;;hct9560-5sa;Sloupek SA v. 12 cm;390;16,23
+sloupek_desky;;hct9560-1sa;Sloupek SA v. 14 cm;406;16,89
+sloupek_desky;;hct9560-3sa;Sloupek SA v. 19 cm;561;23,34
+sloupek_desky;;hct9560-6sa;Sloupek SA v. 20cm;564;23,49
+sloupek_desky;;hct9560-7sa;Sloupek SA v. 9 cm;369;15,3
+sloupek_desky;;hct9560-8sa;Sloupek SA v. 11 cm;378;15,75
+sloupek_desky;;hct9560-9sa;Sloupek SA v. 13 cm;398;16,58
+sloupek_desky;;hct9560-10sa;Sloupek SA v. 15 cm;462;19,25
+sloupek_desky;;hct9560-11sa;Sloupek SA v. 16 cm;493;20,54
+sloupek_desky;;hct9560-12sa;Sloupek SA v. 17 cm;523;21,79
+sloupek_desky;;hct9560-13sa;Sloupek SA v. 18 cm;554;23,08
+segment_napoj;H0;hct9652da;Napojovací segment 2-kolejný;165;6,81
+segment_napoj;H0;hct9652a;Napojovací segment 1-kolejný;152;6,35
+segment_napoj;TT;hct9705da;Napojovací segment 2-kolejný;200;8,36
+segment_napoj;TT;hct9705a;Napojovací segment 1-kolejný;153;6,36
+segment_napoj;N;hct9974d;Napojovací segment 2-kolejný;124;5,19
+segment_napoj;N;hct9974;Napojovací segment 1-kolejný;112;4,74
+segment_napoj;Märklin;mc24190dv;Napojovací segment 2-kolejný;167;6,86
+segment_napoj;Märklin;mc24190v;Napojovací segment 1-kolejný;142;5,95
+segment_rov;H0;hct9657;Rovný segment 1-kolejný;394;16,42
+segment_rov;H0;hct9655;Rovný segment 1-kolejný;522;21,73
+segment_rov;H0;hct9653;Rovný segment 1-kolejný;568;23,67
+segment_rov;H0;hct9651;Rovný segment 1-kolejný;504;20,96
+segment_rov;H0;hct9651A;Rovný segment 1-kolejný;504;20,96
+segment_rov;H0;hct9650;Rovný segment 1-kolejný;315;13,1
+segment_spoj;H0;hct9652xa;Spojovací / redukční segment 1-kolejný;110;4,54
+segment_spoj;H0;hct9652xu;Spojovací / redukční segment 1-kolejný;110;4,54
+segment_rov;Märklin;mc24064;Rovný segment 1-kolejný;315;13,1
+segment_rov;Märklin;mc24071;Rovný segment 1-kolejný;331;13,79
+segment_rov;Märklin;mc24077;Rovný segment 1-kolejný;346;14,41
+segment_rov;Märklin;mc24094;Rovný segment 1-kolejný;381;15,88
+segment_rov;Märklin;mc24172;Rovný segment 1-kolejný;594;24,74
+segment_rov;Märklin;mc24188;Rovný segment 1-kolejný;614;25,59
+segment_rov;Märklin;mc24229;Rovný segment 1-kolejný;598;24,9
+segment_rov;Märklin;mc24236;Rovný segment 1-kolejný;557;23,2
+segment_rov;Märklin;mc24360;Rovný segment 1-kolejný;413;17,19
+segment_rov;TT;hct9714;Rovný segment 1-kolejný;394;16,42
+segment_rov;TT;hct9712;Rovný segment 1-kolejný;531;22,12
+segment_rov;TT;hct9710;Rovný segment 1-kolejný;565;23,51
+segment_rov;TT;hct9715;Rovný segment 1-kolejný;158;6,55
+segment_rov;TT;hct9716;Rovný segment 1-kolejný;167;6,95
+segment_rov;TT;hct9717;Rovný segment 1-kolejný;280;11,67
+segment_rov;TT;hct9718;Rovný segment 1-kolejný;378;15,74
+segment_spoj;TT;hct9705xa;Spojovací / redukční segment 1-kolejný;110;4,54
+segment_spoj;TT;hct9705xu;Spojovací / redukční segment 1-kolejný;110;4,54
+segment_rov;N;hct9988;Rovný segment 1-kolejný;277;11,56
+segment_rov;N;hct9986;Rovný segment 1-kolejný;325;13,56
+segment_rov;N;hct9984;Rovný segment 1-kolejný;438;18,27
+segment_spoj;N;hct9974xa;Spojovací / redukční segment 1-kolejný;107;4,49
+segment_spoj;N;hct9974xu;Spojovací / redukční segment 1-kolejný;107;4,49
+segment_rov;H0;hct9657d;Rovný segment 2-kolejný;531;22,12
+segment_rov;H0;hct9655d;Rovný segment 2-kolejný;728;30,37
+segment_rov;H0;hct9653d;Rovný segment 2-kolejný;805;33,53
+segment_rov;H0;hct9651d;Rovný segment 2-kolejný;578;24,04
+segment_rov;H0;hct9651ad;Rovný segment 2-kolejný;578;24,04
+segment_rov;H0;hct9650d;Rovný segment 2-kolejný;441;18,35
+segment_spoj;H0;hct9652dxa;Spojovací / redukční segment 2-kolejný;122;5,09
+segment_spoj;H0;hct9652dxu;Spojovací / redukční segment 2-kolejný;122;5,09
+segment_rov;Märklin;mc24064d;Rovný segment 2-kolejný;346;14,41
+segment_rov;Märklin;mc24071d;Rovný segment 2-kolejný;378;15,72
+segment_rov;Märklin;mc24077d;Rovný segment 2-kolejný;408;17,04
+segment_rov;Märklin;mc24094d;Rovný segment 2-kolejný;494;20,58
+segment_rov;Märklin;mc24172d;Rovný segment 2-kolejný;720;29,98
+segment_rov;Märklin;mc24188d;Rovný segment 2-kolejný;751;31,29
+segment_rov;Märklin;mc24229d;Rovný segment 2-kolejný;818;34,07
+segment_rov;Märklin;mc24236d;Rovný segment 2-kolejný;818;34,07
+segment_rov;Märklin;mc24360d;Rovný segment 2-kolejný;589;24,51
+segment_rov;TT;hct9714d;Rovný segment 2-kolejný;538;22,43
+segment_rov;TT;hct9712d;Rovný segment 2-kolejný;723;30,14
+segment_rov;TT;hct9710d;Rovný segment 2-kolejný;812;33,83
+segment_rov;TT;hct9715d;Rovný segment 2-kolejný;205;8,52
+segment_rov;TT;hct9716d;Rovný segment 2-kolejný;211;8,78
+segment_rov;TT;hct9717d;Rovný segment 2-kolejný;362;15,07
+segment_rov;TT;hct9718d;Rovný segment 2-kolejný;456;19
+segment_spoj;TT;hct9705dxa;Spojovací / redukční segment 2-kolejný;122;5,09
+segment_spoj;TT;hct9705dxu;Spojovací / redukční segment 2-kolejný;122;5,09
+segment_rov;N;hct9988d;Rovný segment 2-kolejný;277;11,56
+segment_rov;N;hct9986d;Rovný segment 2-kolejný;490;20,43
+segment_rov;N;hct9984d;Rovný segment 2-kolejný;459;19,12
+segment_spoj;N;hct9974dxa;Spojovací / redukční segment 2-kolejný;112;4,74
+segment_spoj;N;hct9974dxu;Spojovací / redukční segment 2-kolejný;112;4,74
+segment_obl;H0;hct9662d;Obloukový segment 2-kolejný R=358/419.6, 30°;629;26,22
+segment_obl;H0;hct9672d;Obloukový segment 2-kolejný R=358/419.6, 60°;451;18,81
+segment_obl;H0;hct9663d;Obloukový segment 2-kolejný R=419.6/481.2, 30°;645;26,77
+segment_obl;H0;hct9673d;Obloukový segment 2-kolejný R=419.6/481.2, 60°;587;24,45
+segment_obl;H0;hct9664d;Obloukový segment 2-kolejný R=481.2/542.8, 30°;725;30,2
+segment_obl;H0;hct9674d;Obloukový segment 2-kolejný R=481.2/542.8, 60°;589;24,5
+segment_obl;H0;hct9665d;Obloukový segment 2-kolejný R=542.8/604.4, 30°;725;30,2
+segment_obl;H0;hct9675d;Obloukový segment 2-kolejný R=542.8/604.4, 60°;627;26,17
+segment_obl;H0;hct9677d;Obloukový segment 2-kolejný R=826.4/888, 30°;527;21,98
+segment_obl;H0;hct9667d;Obloukový segment 2-kolejný R=826.4/888, 15°;725;30,2
+segment_obl;H0;hct9670d;Obloukový segment 2-kolejný R=1900.4/1962.0, 5°;461;19,21
+segment_obl;H0;hct9662;Obloukový segment 1-kolejný R=358, 30°;461;19,19
+segment_obl;H0;hct9672;Obloukový segment 1-kolejný R=358, 60°;359;14,95
+segment_obl;H0;hct9663;Obloukový segment 1-kolejný R=419.6, 30°;523;21,81
+segment_obl;H0;hct9673;Obloukový segment 1-kolejný R=419.6, 60°;407;16,96
+segment_obl;H0;hct9664;Obloukový segment 1-kolejný R=481.2, 30°;542;22,58
+segment_obl;H0;hct9674;Obloukový segment 1-kolejný R=481.2, 60°;445;18,58
+segment_obl;H0;hct9665;Obloukový segment 1-kolejný R=542.8, 30°;552;22,97
+segment_obl;H0;hct9675;Obloukový segment 1-kolejný R=542.8, 60°;490;20,43
+segment_obl;H0;hct9666;Obloukový segment 1-kolejný R=604.4, 30°;568;23,67
+segment_obl;H0;hct9676;Obloukový segment 1-kolejný R=604.4, 60°;522;21,73
+segment_obl;H0;hct9667;Obloukový segment 1-kolejný R=826.4, 15°;461;19,19
+segment_obl;H0;hct9668;Obloukový segment 1-kolejný R=888.0, 15°;661;27,52
+segment_obl;H0;hct9669;Obloukový segment 1-kolejný R=1900.4, 5°;661;27,52
+segment_obl;H0;hct9670;Obloukový segment 1-kolejný R=1962.0, 5°;461;19,19
+segment_obl;Märklin;mc24115;Obloukový segment 1-kolejný R=360, 15°;309;12,87
+segment_obl;Märklin;mc24130;Obloukový segment 1-kolejný R=360, 30°;448;18,65
+segment_obl;Märklin;mc24215;Obloukový segment 1-kolejný R=437.5, 15°;448;18,65
+segment_obl;Märklin;mc24224;Obloukový segment 1-kolejný R=437.5, 24.3°;504;20,96
+segment_obl;Märklin;mc24230;Obloukový segment 1-kolejný R=437.5, 30°;507;21,12
+segment_obl;Märklin;mc24315;Obloukový segment 1-kolejný R=515, 15°;346;14,41
+segment_obl;Märklin;mc24330;Obloukový segment 1-kolejný R=515, 30°;504;20,96
+segment_obl;Märklin;mc24430;Obloukový segment 1-kolejný R=579.3, 30°;531;22,12
+segment_obl;Märklin;mc24530;Obloukový segment 1-kolejný R=643.6, 30°;583;24,28
+segment_obl;Märklin;mc24912;Obloukový segment 1-kolejný R=1114.6, 12.1°;579;24,12
+segment_obl;Märklin;mc24130d;Obloukový segment 2-kolejný R=360/437.5, 30°;620;25,86
+segment_obl;Märklin;mc24130-6d;Obloukový segment 2-kolejný R=360/437.5, 60°;616;25,71
+segment_obl;Märklin;mc24230d;Obloukový segment 2-kolejný R=437.5/515, 30°;661;27,52
+segment_obl;Märklin;mc24230-6d;Obloukový segment 2-kolejný R=437.5/515, 60°;664;27,67
+segment_obl;Märklin;mc24330d;Obloukový segment 2-kolejný R=515/579.3, 30°;661;27,52
+segment_obl;Märklin;mc24430d;Obloukový segment 2-kolejný R=579.3/643.6, 30°;740;30,83
+segment_obl;TT;hct9726d;Obloukový segment 2-kolejný R=267/310, 30°;607;25,26
+segment_obl;TT;hct9732d;Obloukový segment 2-kolejný R=267/310, 60°;410;17,09
+segment_obl;TT;hct9734d;Obloukový segment 2-kolejný R=310/353, 30°;638;26,59
+segment_obl;TT;hct9735d;Obloukový segment 2-kolejný R=310/353, 60°;416;17,34
+segment_obl;TT;hct9738d;Obloukový segment 2-kolejný R=353/396, 30°;709;29,54
+segment_obl;TT;hct9739d;Obloukový segment 2-kolejný R=353/396, 60°;515;21,46
+segment_obl;TT;hct9723;Obloukový segment 1-kolejný R=310, 30°;440;18,35
+segment_obl;TT;hct9733;Obloukový segment 1-kolejný R=310, 60°;246;10,25
+segment_obl;TT;hct9736;Obloukový segment 1-kolejný R=353, 30°;432;18,04
+segment_obl;TT;hct9737;Obloukový segment 1-kolejný R=353, 60°;288;12,02
+segment_obl;TT;hct9738;Obloukový segment 1-kolejný R=396, 30°;483;20,12
+segment_obl;TT;hct9739;Obloukový segment 1-kolejný R=396, 60°;431;17,96
+segment_obl;N;hct9975;Obloukový segment 1-kolejný R=194.6, 30°;492;20,5
+segment_obl;N;hct9977;Obloukový segment 1-kolejný R=228.2, 30°;492;20,5
+segment_obl;N;hct9978;Obloukový segment 1-kolejný R=261.8, 30°;509;21,2
+segment_obl;N;hct9979;Obloukový segment 1-kolejný R=295.4, 30°;509;21,2
+segment_obl;N;hct9980;Obloukový segment 1-kolejný R=194.6, 60°;283;11,79
+segment_obl;N;hct9981;Obloukový segment 1-kolejný R=295.4, 60°;237;9,87
+segment_obl;N;hct9982;Obloukový segment 1-kolejný R=228.2, 60°;237;9,87
+segment_obl;N;hct9983;Obloukový segment 1-kolejný R=261.8, 60°;237;9,87
+segment_obl;N;hct9975d;Obloukový segment 2-kolejný R=194.6/228.2, 30°;518;21,58
+segment_obl;N;hct9980d;Obloukový segment 2-kolejný R=194.6/228.2, 60°;218;9,1
+segment_obl;N;hct9977d;Obloukový segment 2-kolejný R=261.8/295.4, 30°;518;21,58
+segment_obl;N;hct9982d;Obloukový segment 2-kolejný R=261.8/295.4, 60°;227;9,48
+segment_naj;H0;hct9654;Nájezdový segment 1-kolejný;197;8,23
+segment_vyj;H0;hct9652;Výjezdový segment 1-kolejný;197;8,21
+segment_naj;H0;hct9654d;Nájezdový segment 2-kolejný;277;11,56
+segment_vyj;H0;hct9652d;Výjezdový segment 2-kolejný;244;10,21
+segment_naj;Märklin;mc24188s;Nájezdový segment 1-kolejný;159;6,61
+segment_vyj;Märklin;mc24188a;Výjezdový segment 1-kolejný;152;6,32
+segment_naj;Märklin;mc24188ds;Nájezdový segment 2-kolejný;179;7,46
+segment_vyj;Märklin;mc24188da;Výjezdový segment 2-kolejný;210;8,79
+segment_naj;TT;hct9700;Nájezdový segment 1-kolejný;137;5,7
+segment_vyj;TT;hct9705;Výjezdový segment 1-kolejný;222;9,25
+segment_naj;TT;hct9700d;Nájezdový segment 2-kolejný;138;5,77
+segment_vyj;TT;hct9705d;Výjezdový segment 2-kolejný;222;9,25
+segment_naj;N;hct9972;Nájezdový segment 1-kolejný;179;7,45
+segment_vyj;N;hct9973;Výjezdový segment 1-kolejný;176;7,36
+segment_naj;N;hct9972d;Nájezdový segment 2-kolejný;181;7,56
+segment_vyj;N;hct9973d;Výjezdový segment 2-kolejný;176;7,34
+sloupek_zakl;H0, Märklin;hct9690-01;Sloupek základní S1 27,2 mm;560;23,35
+sloupek_zakl;H0, Märklin;hct9690-02;Sloupek základní S2 36,3 mm;560;23,35
+sloupek_zakl;H0, Märklin;hct9690-03;Sloupek základní S3 45,5 mm;560;23,35
+sloupek_zakl;H0, Märklin;hct9690-04;Sloupek základní S4 54,7 mm;560;23,35
+sloupek_zakl;H0, Märklin;hct9690-05;Sloupek základní S5 63,8 mm;560;23,35
+sloupek_zakl;H0, Märklin;hct9690-06;Sloupek základní S6 73 mm;560;23,35
+sloupek_zakl;H0, Märklin;hct9690-07;Sloupek základní S7 82,2 mm;560;23,35
+sloupek_zakl;H0, Märklin;hct9690-08;Sloupek základní S8 91,3 mm;560;23,35
+sloupek_zakl;H0, Märklin;hct9690-09;Sloupek základní S9 100,5 mm;560;23,35
+sloupek_zakl;H0, Märklin;hct9690-10;Sloupek základní S10 109,7 mm;535;22,27
+sloupek_zakl;H0, Märklin;hct9690-11;Sloupek základní S11 118,8 mm;560;23,35
+sloupek_zakl;H0, Märklin;hct9690-12;Sloupek základní S12 128 mm;560;23,35
+sloupek_sada;H0, Märklin;hct9691a;Sada sloupků S1–S12 (sada 12 párů);916;38,16
+sloupek_nast;H0, Märklin;hct9691b;Sloupek nástavbový SR Δh 110 mm, sada;376;15,64
+sloupek_vyj;H0, Märklin;hct9690-15;Sloupek výjezdový SE360A 136,6 mm;603;25,12
+sloupek_vyj;H0, Märklin;hct9690-16;Sloupek výjezdový SE360B 140 mm;633;26,38
+sloupek_vyj;H0, Märklin;hct9690-30;Sloupek výjezdový SE540A 191,6 mm;724;30,15
+sloupek_vyj;H0, Märklin;hct9690-31;Sloupek výjezdový SE540B 195 mm;784;32,67
+sloupek_zakl;TT;hct9741-01;Sloupek základní S1 15,9 mm;396;16,54
+sloupek_zakl;TT;hct9741-02;Sloupek základní S2 21,8 mm;396;16,54
+sloupek_zakl;TT;hct9741-03;Sloupek základní S3 27,8 mm;396;16,54
+sloupek_zakl;TT;hct9741-04;Sloupek základní S4 33,7 mm;396;16,54
+sloupek_zakl;TT;hct9741-05;Sloupek základní S5 39,6 mm;396;16,54
+sloupek_zakl;TT;hct9741-06;Sloupek základní S6 45,5 mm;396;16,54
+sloupek_zakl;TT;hct9741-07;Sloupek základní S7 51,4 mm;381;15,83
+sloupek_zakl;TT;hct9741-08;Sloupek základní S8 57,3 mm;396;16,54
+sloupek_zakl;TT;hct9741-09;Sloupek základní S9 63,2 mm;396;16,54
+sloupek_zakl;TT;hct9741-10;Sloupek základní S10 69,2 mm;396;16,54
+sloupek_zakl;TT;hct9741-11;Sloupek základní S11 75,1 mm;396;16,54
+sloupek_zakl;TT;hct9741-12;Sloupek základní S12 81 mm;396;16,54
+sloupek_sada;TT;hct9740;Sada sloupků S1–S12 (sada 12 párů);520;21,66
+sloupek_nast;TT;hct9740a;Sloupek nástavbový SR Δh 71 mm;181;7,56
+sloupek_vyj;TT;hct9741-16;Sloupek výjezdový SE360 88,5 mm;428;17,83
+sloupek_vyj;TT;hct9741-31;Sloupek výjezdový SE540 124 mm;506;21,08
+sloupek_zakl;N;hct9970-01;Sloupek základní S1 12,4 mm;352;14,65
+sloupek_zakl;N;hct9970-02;Sloupek základní S2 16,8 mm;352;14,65
+sloupek_zakl;N;hct9970-03;Sloupek základní S3 21,1 mm;352;14,65
+sloupek_zakl;N;hct9970-04;Sloupek základní S4 25,5 mm;352;14,65
+sloupek_zakl;N;hct9970-05;Sloupek základní S5 29,9 mm;352;14,65
+sloupek_zakl;N;hct9970-06;Sloupek základní S6 34,2 mm;352;14,65
+sloupek_zakl;N;hct9970-07;Sloupek základní S7 38,6 mm;352;14,65
+sloupek_zakl;N;hct9970-08;Sloupek základní S8 43 mm;352;14,65
+sloupek_zakl;N;hct9970-09;Sloupek základní S9 47,4 mm;352;14,65
+sloupek_zakl;N;hct9970-10;Sloupek základní S10 51,8 mm;352;14,65
+sloupek_zakl;N;hct9970-11;Sloupek základní S11 56,1 mm;352;14,65
+sloupek_zakl;N;hct9970-12;Sloupek základní S12 60,5 mm;352;14,65
+sloupek_sada;N;hct9970-a;Sada sloupků S1–S12 (sada 12 párů);638;26,59
+sloupek_nast;N;hct9971m;Sloupek nástavbový SR Δh 52,5 mm;172;7,17
+sloupek_vyj;N;hct9970-16;Sloupek výjezdový SE360 65,8 mm;0;0
+sloupek_vyj;N;hct9970-31;Sloupek výjezdový SE540 92 mm;0;0
+sloupek_univ;;hct9691u;Univerzální sloupek 4 x 6 x 60 cm;320;13,34
+sloupek_univ;;hct9691w;Univerzální sloupek 2,7 x 4 x 60 cm;170;7,09
+koncovka_z;H0, Märklin, TT;hct9695z;Koncový díl Z pro sloupek;98;4,03
+koncovka_z;N;hct9971z;Koncový díl Z pro sloupek;98;4,05
+podlozka_sloupku;H0, Märklin, TT;hct9690u;Podložka sloupku 1 mm;0;0
+podlozka_sloupku;N;hct9941u;Podložka sloupku 1 mm;0;0
+sroub_dlouhy;H0, Märklin, TT;hct9691d;Šroub dlouhý pro podložku;0;0
+sroub_dlouhy;N;hct9971d;Šroub dlouhý pro podložku;0;0
+segment_rov;H0;hct9655y;Rovný segment 1-kolejný s odbočkou 15°;263;10,89
+segment_rov;H0;hct9655dy;Rovný segment 2-kolejný s odbočkou 15°;309;12,84
+segment_obl;H0;hct9672dy;Obloukový segment 2-kolejný R=358/419.6, 60° s odbočkou;335;14,02
+segment_obl;H0;hct9672y;Obloukový segment 1-kolejný R=358, 60° s odbočkou;292;12,15
+segment_obl;H0;hct9673y;Obloukový segment 1-kolejný R=419,6, 60° s odbočkou;292;12,15
+segment_obl;H0;hct9674dy;Obloukový segment 2-kolejný R=481.2/542.8, 60° s odbočkou;335;14,02
+segment_obl;H0;hct9675y;Obloukový segment 1-kolejný R=542.8, 60° s odbočkou;292;12,15
+bed_deska;N;hct9633;Kolejové podloží-tlumící deska 60 x 40 x 0,3 (černá);254;10,59
+bed_deska;H0, Märklin, TT;hct9635;Kolejové podloží-tlumící deska 60 x 40 x 0,5 (černá);226;9,43
+bed_rov;H0;hct9655b;Rovné podloží 1-kolejné;328;13,61
+bed_rov;H0;hct9655db;Rovné podloží 2-kolejné;487;20,22
+bed_rov;H0;hct9655by;Rovné podloží 1-kolejné s odbočkou 15°;101;4,13
+bed_rov;H0;hct9655dby;Rovné podloží 2-kolejné s odbočkou 15°;147;6,1
+bed_rov;Märklin;mc24360b;Rovné podloží 1-kolejné;485;20,19
+bed_rov;Märklin;mc24360db;Rovné podloží 2-kolejné;692;28,83
+bed_rov;TT;hct9712b;Rovné podloží 1-kolejné;261;10,84
+bed_rov;TT;hct9712db;Rovné podloží 2-kolejné;366;15,28
+bed_rov;N;hct9986b;Rovné podloží 1-kolejné;211;8,82
+bed_rov;N;hct9986db;Rovné podloží 2-kolejné;292;12,15
+bed_obl;H0;hct9662b;Obloukové podloží 1-kolejné R=358, 30°;233;9,68
+bed_obl;H0;hct9663b;Obloukové podloží 1-kolejné R=419.6, 30°;242;10,08
+bed_obl;H0;hct9664b;Obloukové podloží 1-kolejné R=481.2, 30°;254;10,59
+bed_obl;H0;hct9665b;Obloukové podloží 1-kolejné R=542.8, 30°;269;11,24
+bed_obl;H0;hct9666b;Obloukové podloží 1-kolejné R=604.4, 30°;285;11,9
+bed_obl;H0;hct9667b;Obloukové podloží 1-kolejné R=826.4, 15°;276;11,5
+bed_obl;H0;hct9668b;Obloukové podloží 1-kolejné R=888, 15°;292;12,15
+bed_obl;H0;hct9670b;Obloukové podloží 1-kolejné R=1962, 5°;285;11,85
+bed_obl;H0;hct9672by;Obloukové podloží 1-kolejné R=358, 60° s odbočkou;153;6,4
+bed_obl;H0;hct9673by;Obloukové podloží 1-kolejné R=419.6, 60° s odbočkou;168;7,01
+bed_obl;H0;hct9675by;Obloukové podloží 1-kolejné R=542.8, 60° s odbočkou;217;9,02
+bed_obl;H0;hct9662db;Obloukové podloží 2-kolejné R=358/419.6, 30°;311;12,96
+bed_obl;H0;hct9663db;Obloukové podloží 2-kolejné R=419.6/481.2, 30°;349;14,57
+bed_obl;H0;hct9664db;Obloukové podloží 2-kolejné R=481.2/542.8, 30°;381;15,83
+bed_obl;H0;hct9665db;Obloukové podloží 2-kolejné R=542.8/604.4, 30°;381;15,83
+bed_obl;H0;hct9677db;Obloukové podloží 2-kolejné R=826.4/888, 30°;646;26,92
+bed_obl;H0;hct9670db;Obloukové podloží 2-kolejné R=1900.4/1962, 5°;370;15,43
+bed_obl;H0;hct9672dby;Obloukové podloží 2-kolejné R=358/419.6, 60° s odbočkou;193;8,07
+bed_obl;H0;hct9674dby;Obloukové podloží 2-kolejné R=481.2/542.8, 60° s odbočkou;285;11,85
+bed_obl;Märklin;mc24115b;Obloukové podloží 1-kolejné R=360, 15°;309;12,87
+bed_obl;Märklin;mc24215b;Obloukové podloží 1-kolejné R=360, 30°;582;24,24
+bed_obl;Märklin;mc24230b;Obloukové podloží 1-kolejné R=437.5, 15°;692;28,83
+bed_obl;Märklin;mc24315b;Obloukové podloží 1-kolejné R=437.5, 24.3°;503;20,96
+bed_obl;Märklin;mc24330b;Obloukové podloží 1-kolejné R=437.5, 30°;739;30,79
+bed_obl;Märklin;mc24430b;Obloukové podloží 1-kolejné R=515, 15°;770;32,11
+bed_obl;Märklin;mc24530b;Obloukové podloží 1-kolejné R=515, 30°;818;34,07
+bed_obl;Märklin;mc24912b;Obloukové podloží 1-kolejné R=579.3, 30°;814;33,94
+bed_obl;Märklin;mc24130b;Obloukové podloží 1-kolejné R=643.6, 30°;620;25,81
+bed_obl;Märklin;mc24224b;Obloukové podloží 1-kolejné R=1114.6, 12.1°;623;25,94
+bed_obl;Märklin;mc24130db;Obloukové podloží 2-kolejné R=360/437.5, 30°;619;25,82
+bed_obl;Märklin;mc24230db;Obloukové podloží 2-kolejné R=437.5/515, 30°;661;27,52
+bed_obl;Märklin;mc24330db;Obloukové podloží 2-kolejné R=515/579.3, 30°;661;27,52
+bed_obl;Märklin;mc24430db;Obloukové podloží 2-kolejné R=579.3/643.6, 30°;740;30,83
+bed_obl;TT;hct9723b;Obloukové podloží 1-kolejné R=267, 30°;215;8,92
+bed_obl;TT;hct9722b;Obloukové podloží 1-kolejné R=310, 30°;176;13,21
+bed_obl;TT;hct9736b;Obloukové podloží 1-kolejné R=353, 30°;215;8,92
+bed_obl;TT;hct9738b;Obloukové podloží 1-kolejné R=396, 30°;253;10,44
+bed_obl;TT;hct9726db;Obloukové podloží 2-kolejné R=267/310, 30°;239;9,96
+bed_obl;TT;hct9734db;Obloukové podloží 2-kolejné R=310/353, 30°;257;10,74
+bed_obl;TT;hct9738db;Obloukové podloží 2-kolejné R=353/396, 30°;316;13,06
+bed_obl;N;hct9975b;Obloukové podloží 1-kolejné R=194.6, 30°;160;6,71
+bed_obl;N;hct9977b;Obloukové podloží 1-kolejné R=228.2, 30°;162;6,76
+bed_obl;N;hct9978b;Obloukové podloží 1-kolejné R=261.8, 30°;171;7,06
+bed_obl;N;hct9979b;Obloukové podloží 1-kolejné R=295.4, 30°;174;7,31
+bed_obl;N;hct9975db;Obloukové podloží 2-kolejné R=194.6/228.2, 30°;183;7,66
+bed_obl;N;hct9977db;Obloukové podloží 2-kolejné R=261.8/295.4, 30°;183;7,66

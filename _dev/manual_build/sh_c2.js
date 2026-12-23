@@ -1,0 +1,100 @@
+// Part C (2): edge connection, assemblies, floor, Rondela, floating panel
+const LG=process.argv[2]||'en',TXD={cs:{'Slope':'Sklon','Align to level':'Dorovnat na hladinu','Calculate':'Dopočítat','Set':'Nastavit','Assembly name':'Název sestavy','Delete':'Smazat sestavu','Connect ends':'Spojení konců','Lock position':'Zamknout polohu'},de:{'Slope':'Neigung','Align to level':'Auf Stufe ausrichten','Calculate':'Berechnen','Set':'Setzen','Assembly name':'Name der Baugruppe','Delete':'Baugruppe löschen','Connect ends':'Enden verbinden','Lock position':'Position sperren'}},tx=s=>(TXD[LG]||{})[s]||s;
+module.exports=({setPB,p,W,load,scr,sel,shot,plan,box,elShot,region})=>{const S={};
+const surf=async name=>{await W(400);const d=await box('dialog[open]');if(!d)return false;if(name)await shot(name,{x:d.x-2,y:d.y-2,width:d.width+4,height:d.height+4});
+  await p.evaluate(()=>{const bs=[...document.querySelectorAll('dialog[open] button')];bs[bs.length-1].click();});await W(800);return true;};
+const away=async()=>{await p.mouse.move(5,985);await W(400);};
+const desel=async()=>{await p.evaluate(()=>document.getElementById('clearSelectionBtn').click());await W(300);};
+const H0=async()=>{await p.selectOption('#catalogScaleFilter','H0').catch(()=>{});await W(500);};
+const openD=i=>p.evaluate(i=>{const d=document.querySelectorAll('details')[i];d.open=true;d.scrollIntoView({block:'start'});},i);
+const boards=()=>p.evaluate(()=>{return ITrackMain.boards.map(b=>[b.id,b.type,b.x,b.y,b.w,b.h,b.z,b.t,b.layer])});
+const dlgTxt=()=>p.evaluate(()=>{const d=document.querySelector('dialog[open]');return d?d.innerText.slice(0,1500):null});
+S.c_edge0=async()=>{const EV=[1200,500,2900];setPB([-150,-200,2550,1200]);await load('edge',EV);await plan('c_e_probe0');
+  await openD(1);await p.selectOption('#productSelect','hct9820n');await p.click('#addProduct');await W(400);
+  let [x,y]=scr(1700,500);await p.mouse.move(x,y,{steps:4});await W(300);await p.mouse.click(x,y);console.log('surf',await surf(null));await away();
+  console.log(JSON.stringify(await boards()));
+  [x,y]=scr(1700,750);await p.mouse.click(x,y);await W(600);console.log('selz',await p.evaluate(()=>[document.getElementById('objectZ').disabled,ITrackMain.selectedCount]));await shot('c_e_dbg',{x:0,y:0,width:1600,height:1000});await p.fill('#objectZ','86');await p.press('#objectZ','Enter');await W(800);
+  await p.click('#supportBoardBtn');await W(500);[x,y]=scr(1700,750);await p.mouse.click(x,y);await W(900);
+  await p.evaluate(()=>document.querySelector('.support-dialog button.it-primary').click());await W(1500);await desel();await away();
+  console.log(JSON.stringify(await boards()));await plan('c_e_probe1');};
+
+const mkB=async(z)=>{await openD(1);await p.selectOption('#productSelect','hct9820n');await p.click('#addProduct');await W(400);
+  let [x,y]=scr(1700,500);await p.mouse.move(x,y,{steps:4});await W(300);await p.mouse.click(x,y);await surf(null);await away();
+  [x,y]=scr(1700,750);await p.mouse.click(x,y);await W(600);await p.fill('#objectZ',String(z));await p.press('#objectZ','Enter');await W(800);
+  await p.click('#supportBoardBtn');await W(500);[x,y]=scr(1700,750);await p.mouse.click(x,y);await W(900);
+  await p.evaluate(()=>document.querySelector('.support-dialog button.it-primary').click());await W(1500);await desel();await away();};
+const EV=[1200,500,2900],EB=[-150,-100,2550,1100];
+const dshot=async name=>{const d=await box('#dr-msgDialog');if(!d||!d.width){console.log('no dialog',name);return null}await shot(name,{x:d.x-2,y:d.y-2,width:d.width+4,height:d.height+4});const t=await dlgTxt();console.log(name,'::',t);return t;};
+const toBoard=async(segId,ex,ey,name)=>{await sel([segId]);await p.click('#dr-tbBoard');await W(700);if(name){await away();await plan(name);await shot(name+'_banner',{x:285,y:140,width:1010,height:120});}
+  const [x,y]=scr(ex,ey);await p.mouse.move(x,y,{steps:4});await W(400);await p.mouse.click(x,y);await W(2500);};
+S.c_edge=async()=>{setPB(EB);
+  await load('edge',EV);await H0();await mkB(80);await plan('c_e0');
+  await toBoard(1,1301.3,500,'c_e1');const t=await dshot('c_e_dlg');
+  if(t){await p.evaluate(()=>{const b=document.querySelector('#dr-msgFoot button.it-primary')||document.querySelector('#dr-msgFoot button');b.click();});await W(2000);}
+  const r=await dshot('c_e_report');if(r)await p.evaluate(()=>document.getElementById('dr-msgDialog').close());await W(500);
+  await sel([]);await away();await plan('c_e2');console.log('segs',JSON.stringify(await p.evaluate(()=>ITrackBridge.getScene().segs.map(g=>[g.id,g.code,g.x|0,g.y|0]))));
+  {const [zx,zy]=scr(1180,500);await p.mouse.move(zx,zy);for(let k=0;k<5;k++){await p.mouse.wheel(0,-120);await W(150);}await W(800);await away();await shot('c_e2_zoom',{x:Math.max(290,zx-380),y:zy-170,width:760,height:340});}
+  await p.click('#toggle3D');await W(3500);await p.mouse.move(790,560);for(let k=0;k<3;k++){await p.mouse.wheel(0,-120);await W(150);}await W(900);await away();await shot('c_e_3d',{x:340,y:250,width:900,height:620});
+  await load('edge',EV);await H0();await mkB(86);await toBoard(1,1301.3,500,null);await dshot('c_e_dlg86');
+};
+S.c_edge_err=async()=>{setPB(EB);
+  await load('edge',EV,sc=>{Object.assign(sc.drahy.segs[0],{h:-65,code:'hct9653',x:1103,y:908});});await H0();await mkB(80);await plan('c_e_angle0');await toBoard(1,1301.3,600,null);await dshot('c_e_angle');
+  await load('edge',EV,sc=>{sc.drahy.segs[0].x=371;});await H0();await mkB(80);await toBoard(1,1301.3,700,null);await dshot('c_e_close');await shot('c_e_close_full',{x:0,y:0,width:1600,height:1000});
+};
+S.c_probe=async()=>{await load('asm',[1200,500,2700]);await H0();await sel([2]);
+  const sw=async()=>{const open=await p.evaluate(()=>{const w=document.querySelector('.kb-selwin');return !!(w&&w.getBoundingClientRect().width)});if(!open){await p.click('#kbSelWinBtn');await W(800);}};await sw();
+  console.log(await p.evaluate(()=>{const w=document.querySelector('.kb-selwin');w.querySelectorAll('details').forEach(d=>d.open=true);return [...w.querySelectorAll('summary,button,label,h3,h4,.kb-sw-h')].map(e=>e.tagName+':'+e.textContent.trim().slice(0,70)).join('\n')}));};
+const swCrop=async(name,fromTxt,toTxt)=>{const r=await p.evaluate(([a,b])=>{const w=document.querySelector('.kb-selwin');const els=[...w.querySelectorAll('button,label,div,span')].filter(e=>e.getBoundingClientRect().width);
+  const A=els.find(e=>e.textContent.trim().replace(/^▾/,'')===a)||els.find(e=>e.textContent.includes(a));const B=[...els].reverse().find(e=>e.textContent.trim()===b)||[...els].reverse().find(e=>e.textContent.includes(b));
+  if(!A||!B)return null;A.scrollIntoView({block:'start'});const wr=w.getBoundingClientRect(),ar=A.getBoundingClientRect(),br=B.getBoundingClientRect();return [wr.x,ar.y-4,wr.width,br.bottom-ar.y+10];},[fromTxt,toTxt]);
+  if(!r){console.log('swCrop miss',name);return}await W(200);const r2=await p.evaluate(([a,b])=>{const w=document.querySelector('.kb-selwin');const els=[...w.querySelectorAll('button,label,div,span')].filter(e=>e.getBoundingClientRect().width);
+  const A=els.find(e=>e.textContent.trim().replace(/^▾/,'')===a)||els.find(e=>e.textContent.includes(a));const B=[...els].reverse().find(e=>e.textContent.trim()===b)||[...els].reverse().find(e=>e.textContent.includes(b));const wr=w.getBoundingClientRect(),ar=A.getBoundingClientRect(),br=B.getBoundingClientRect();return [wr.x,ar.y-4,wr.width,br.bottom-ar.y+10];},[fromTxt,toTxt]);
+  await shot(name,{x:r2[0],y:Math.max(0,r2[1]),width:r2[2],height:Math.min(990-r2[1],r2[3])});};
+const selwin=async on=>{const open=await p.evaluate(()=>{const w=document.querySelector('.kb-selwin');return !!(w&&w.getBoundingClientRect().width)});if(open!==on){await p.click('#kbSelWinBtn');await W(800);}};
+
+const ban=async name=>{const b=await box('#dr-banner');if(b&&b.width)await shot(name,{x:b.x-2,y:b.y-2,width:b.width+4,height:b.height+4});const t=await p.evaluate(()=>[document.getElementById('dr-banner')?.innerText,[...document.querySelectorAll('[class*=toast]')].map(t=>t.textContent).join(' | ')]);console.log(name,'::',JSON.stringify(t));};
+const CV=[1200,500,2700],CB=[-150,-150,2550,1150];
+S.c_conn=async()=>{setPB(CB);await load('conn',CV);await H0();await away();await plan('c_j0');
+  await sel([1]);await selwin(true);await swCrop('c_j_panel',tx('Connect ends'),tx('Lock position'));
+  await p.evaluate(()=>[...document.querySelectorAll('.kb-selwin button')].find(b=>/End axes|Endachsen|Osy konců/.test(b.textContent)).click());await W(800);await selwin(false);await sel([]);await away();await plan('c_j_ax1');await ban('c_j_ax1_banner');
+  let [x,y]=scr(1500,430);await p.mouse.move(x,y,{steps:3});await W(300);await p.mouse.click(x,y);await W(800);await ban('c_j_axB');
+  [x,y]=scr(1020,300);await p.mouse.move(x,y,{steps:3});await W(300);await p.mouse.click(x,y);await W(1200);await away();await plan('c_j_ax2');await ban('c_j_ax2_banner');
+  p.once('dialog',d=>{console.log('confirm::',d.message());d.accept();});await p.keyboard.press('Enter');await W(1500);const t=await dshot('c_j_fill');
+  if(t){await p.evaluate(()=>{const b=document.querySelector('#dr-msgFoot button.it-primary')||document.querySelector('dialog[open] button.it-primary');b&&b.click();});await W(1500);}
+  await p.keyboard.press('Escape');await W(500);await sel([]);await away();await plan('c_j_ax3');await ban('c_j_ax3_banner');
+  console.log('segs',JSON.stringify(await p.evaluate(()=>ITrackBridge.getScene().segs.map(g=>[g.id,g.code,g.sname]))));};
+S.c_join=async()=>{setPB(CB);await load('conn2',CV);await H0();await away();await plan('c_jf0');
+  await sel([1,2]);await p.evaluate(()=>{const b=document.getElementById('dr-joinAll');b?b.click():console.log('nojoin');});await W(1200);
+  const jw=async n=>{const d=await box('#kb-joinwin');console.log(n,JSON.stringify(d));if(d)await shot(n,{x:d.x-2,y:d.y-2,width:d.width+4,height:Math.min(1000-d.y,d.height+4)});};
+  await jw('c_jf_dlg');await p.evaluate(()=>document.getElementById('kbj-run').click());await W(6000);await jw('c_jf_var');
+  console.log('var',await p.evaluate(()=>document.getElementById('kb-joinwin')?.innerText.slice(0,1500)));
+  await p.evaluate(()=>{const w=document.getElementById('kb-joinwin');w.style.left='1300px';});await hidePal(false);await W(300);await away();await plan('c_jf_prev');await hidePal(true);
+  await p.evaluate(()=>{const b=[...document.querySelectorAll('#kb-joinwin button')].find(b=>/^Apply$|Übernehmen|Použít/.test(b.textContent.trim()));b&&b.click();});await W(2000);
+  await sel([]);await away();await plan('c_jf1');console.log('segs',JSON.stringify(await p.evaluate(()=>ITrackBridge.getScene().segs.map(g=>[g.id,g.code]))));};
+const part=async(tracks,kind,code)=>{await p.evaluate(t=>{const s=document.getElementById('dr-segTracks');s.value=String(t);s.dispatchEvent(new Event('change',{bubbles:true}));},tracks);await W(300);await p.selectOption('#dr-segKind',kind);await W(200);await p.selectOption('#dr-segPart',code);await W(300);};
+const hidePal=v=>p.evaluate(v=>{const e=document.getElementById('dr-palette');if(e)e.style.visibility=v?'':'hidden';},v);
+S.c_ron=async()=>{setPB(CB);await load('trackboards',CV);await H0();
+  await openD(2);await p.evaluate(()=>document.querySelectorAll('details')[2].setAttribute('data-s','R'));await elShot('c_r_sec','details[data-s="R"]');
+  console.log('btns',await p.evaluate(()=>[...document.querySelectorAll('details')[2].querySelectorAll('button')].map(b=>b.id+':'+b.textContent.trim()+':'+(b.getBoundingClientRect().width>0)).join(' | ')));
+  await p.evaluate(()=>{const b=[...document.querySelectorAll('details')[2].querySelectorAll('button')].find(b=>b.getBoundingClientRect().width>0);b.click();});await W(1200);
+  await p.evaluate(()=>document.getElementById('dr-ronExtPlus').click());await W(600);await elShot('c_r_dlg','#dr-ronDlg');
+  await p.evaluate(()=>document.getElementById('dr-ronOk').click());await W(800);await ban('c_r_banner');
+  let [x,y]=scr(600,500);await p.mouse.move(x,y,{steps:5});await W(600);await plan('c_r_place');await p.mouse.click(x,y);await W(2500);await surf(null);await sel([]);await away();await plan('c_r1');
+  const fr=await p.evaluate(()=>ITrackBridge._dbg().result.conn.free.map(q=>[q.seg,q.port,Math.round(q.x),Math.round(q.y),Math.round(q.z)]));console.log('free',JSON.stringify(fr));
+  console.log('checks',await p.evaluate(()=>[...document.querySelectorAll('ul.checks li')].map(l=>l.textContent.slice(0,120)).join(' || ')));
+  await p.click('#toggle3D');await W(3500);await p.mouse.move(790,560);for(let k=0;k<3;k++){await p.mouse.wheel(0,-120);await W(150);}await W(900);await away();await shot('c_r_3d',{x:340,y:250,width:900,height:620});await p.click('#toggle3D');await W(1500);
+  if(fr.length){const f=fr.find(q=>q[1]==='e')||fr[0];await sel([f[0]]);await W(400);await selwin(true);await swCrop('c_r_selwin',tx('Assembly name'),tx('Delete'));await selwin(false);
+    await part(1,'segment_rov','hct9657');await p.click('#dr-segAdd');await W(500);await p.keyboard.press('Enter');await W(1200);await sel([]);await away();await plan('c_r2');}
+};
+S.c_floor=async()=>{setPB(CB);await load('asm',CV);await H0();await sel([1]);await selwin(true);
+  await p.evaluate(()=>{const b=[...document.querySelectorAll('.kb-selwin button')].find(b=>/floor above|Etage|patro nad/i.test(b.textContent));b.click();});await W(2000);
+  await selwin(false);await sel([]);await away();await plan('c_f1');
+  const ids=await p.evaluate(()=>ITrackBridge.getScene().segs.map(g=>[g.id,g.code,g.layer,g.sname,g.floor||g.flr||'']));console.log('segs',JSON.stringify(ids));
+  const fid=ids.find(g=>/–/.test(g[3]));if(fid){await sel([fid[0]]);await selwin(true);await swCrop('c_f_selwin',tx('Assembly name'),tx('Delete'));await selwin(false);await sel([]);}
+  await p.click('#toggle3D');await W(3500);await p.mouse.move(790,560);for(let k=0;k<4;k++){await p.mouse.wheel(0,-120);await W(150);}await W(900);await away();await shot('c_f_3d',{x:340,y:250,width:900,height:620});await p.click('#orbitIso').catch(()=>{});await W(1200);await p.mouse.move(600,420);for(let k=0;k<3;k++){await p.mouse.wheel(0,-120);await W(150);}await W(900);await away();await shot('c_f_side',{x:300,y:190,width:990,height:520});};
+S.c_selwin=async()=>{setPB(CB);await load('asm',CV);await H0();await sel([2]);await selwin(true);
+  const sw=async n=>{const d=await box('.kb-selwin');console.log(n,JSON.stringify(d));await shot(n,{x:d.x-2,y:Math.max(0,d.y-2),width:d.width+4,height:Math.min(1000-Math.max(0,d.y-2),d.height+4)});};
+  await sw('c_sw0');
+  await p.evaluate(()=>{[...document.querySelectorAll('.kb-selwin button')].filter(b=>/^▾/.test(b.textContent.trim())).forEach(b=>b.click());});await W(800);await sw('c_sw1');
+  await shot('c_sw_full',{x:0,y:0,width:1600,height:1000});};
+return S;};

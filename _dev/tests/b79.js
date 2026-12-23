@@ -1,0 +1,21 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1600,height:1100}});const errs=[];p.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').split('\n')[1]));
+const ok=(n,c,x)=>console.log((c?'PASS ':'FAIL ')+n+(x!==undefined?' → '+JSON.stringify(x):''));
+await p.goto('http://localhost:'+(process.env.ITRACK_PORT||8772)+'/index.html');await p.waitForTimeout(3500);await p.setInputFiles('#projectFileInput',(process.env.ITRACK_T||__dirname+'/..')+'/scenes/'+(process.argv[2]||'sc02.itrack'));await p.waitForTimeout(4000);
+const roots=()=>p.evaluate(()=>{const d=ITrackBridge._dbg();const o={};for(const s of d.scene.segs)if(!s.att&&!s.link){const g=d.result.pose.get(s.id);o[s.id]=[+g.ps.x.toFixed(3),+g.ps.y.toFixed(3),+g.h.toFixed(3)];}return o;});
+const segPos=()=>p.evaluate(()=>{const d=ITrackBridge._dbg();const o={};for(const [id,g] of d.result.pose)o[id]=[+g.ps.x.toFixed(2),+g.ps.y.toFixed(2)];return o;});
+const before=await segPos();const n0=await p.evaluate(()=>ITrackBridge._dbg().scene.segs.length);
+await p.evaluate(()=>ITrackBridge.setSelIds(ITrackBridge._dbg().scene.segs.map(s=>s.id)));await p.waitForTimeout(300);await p.evaluate(()=>{document.getElementById('dr-kbAccSel').open=true});await p.waitForTimeout(400);ok('button present',await p.evaluate(()=>!!document.getElementById('dr-joinAll')));await p.click('#dr-joinAll');await p.waitForTimeout(300);ok('panel open',await p.evaluate(()=>!!document.getElementById('kb-joinwin')));
+const t0=Date.now();await p.click('#kbj-run');await p.waitForTimeout(500);await p.waitForFunction(()=>document.querySelector('#kb-joinwin .kbj-list,#kb-joinwin .hint'),null,{timeout:60000});console.log('search ms',Date.now()-t0);
+const list=await p.evaluate(()=>[...document.querySelectorAll('#kb-joinwin .kbj-var')].map(l=>l.innerText.replace(/\s+/g,' ')));console.log(list.join('\n'));
+ok('variants listed',list.length>0,list.length);
+const w=await p.$('#kb-joinwin');const bb=await w.boundingBox();await p.screenshot({path:'/tmp/k79a.png',clip:{x:bb.x-5,y:bb.y-5,width:bb.width+10,height:Math.min(bb.height+10,900)}});
+await p.evaluate(()=>ITrackMain.fitAll());await p.waitForTimeout(400);await p.screenshot({path:'/tmp/k79b.png'});
+if(list.length>1){await p.click('#kb-joinwin input[name=kbj-v][value="1"]');await p.waitForTimeout(800);}
+await p.click('#kb-joinwin input[name=kbj-v][value="0"]');await p.waitForTimeout(800);
+await p.click('#kbj-ok');await p.waitForTimeout(1200);
+const after=await segPos();const moved=Object.keys(before).filter(id=>after[id]&&Math.hypot(after[id][0]-before[id][0],after[id][1]-before[id][1])>0.01);
+ok('existing parts not moved in XY',moved.length===0,moved.slice(0,8).map(id=>[id,before[id],after[id]]));
+const n1=await p.evaluate(()=>ITrackBridge._dbg().scene.segs.length);ok('new parts added',n1>n0,[n0,n1]);
+const st=await p.evaluate(()=>{const R=ITrackBridge._dbg().result;return {free:R.conn.free.map(q=>q.seg+':'+q.port),freeF:R.conn.freeF.map(q=>q.seg),checks:[...document.querySelectorAll('#dr-checks li.err')].map(l=>l.textContent).filter(t=>!/DXF|P316/.test(t)).slice(0,10)};});console.log(JSON.stringify(st));
+await p.keyboard.press('Control+z');await p.waitForTimeout(800);const n2=await p.evaluate(()=>ITrackBridge._dbg().scene.segs.length);ok('undo removes them',n2===n0,[n0,n2]);
+ok('no errors',!errs.length,errs);await b.close();})();

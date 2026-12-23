@@ -1,0 +1,2 @@
+document.getElementById('mbtn')?.addEventListener('click',()=>document.body.classList.toggle('mopen'));
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;const a=e.key==='ArrowLeft'?document.querySelector('.pn .pv'):e.key==='ArrowRight'?document.querySelector('.pn .nx'):null;if(a)location.href=a.href;});

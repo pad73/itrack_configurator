@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moving, snapping and groups · I-Track</title><link rel="stylesheet" href="../manual.css"></head><body>
+<header class="top"><button id="mbtn">☰ Menu</button><a class="logo" href="index.html">I-Track<small>INTELLIGENT TRACK</small></a><div class="ttl">I-Track Configurator – Manual</div><div class="langs"><span>EN</span><a href="../de/m13-moving.html">DE</a><a href="../cs/m13-moving.html">CS</a></div></header>
+<div class="wrap"><nav class="side"><a href="index.html" class="">Contents</a><h4>Part 1 – Welcome</h4><a href="p1-dear-user.html" class="">Dear user</a><h4>Part 2 – Manual</h4><a href="m01-demo.html" class="">The demo layout</a><a href="m02-window.html" class="">Program window</a><a href="m03-quick-start.html" class="">Quick start</a><a href="m04-baseboards.html" class="">Baseboards and base frames</a><a href="m05-layers.html" class="">Layers</a><a href="m06-tracks.html" class="">Track segments and assemblies</a><a href="m07-selected.html" class="">Selected part</a><a href="m08-struts.html" class="">Struts</a><a href="m09-slopes.html" class="">Gradients, ramps and kinks</a><a href="m10-rondela.html" class="">Rondela</a><a href="m11-connect.html" class="">Connecting tracks</a><a href="m12-bed.html" class="">Track bed</a><a href="m13-moving.html" class="cur">Moving, snapping and groups</a><a href="m14-3d.html" class="">3D view and measuring</a><a href="m15-checks.html" class="">Checks and Expert mode</a><a href="m16-bill.html" class="">Parts bill, notes and printing</a><a href="m17-files.html" class="">Project files, undo and shortcuts</a><h4>Part 3 – Technical information</h4><a href="t01-scales.html" class="">Scales and strut sets</a><a href="t02-gradients.html" class="">Gradients</a><a href="t03-vertical.html" class="">Gradient changes and vertical curves</a><a href="t04-clearance.html" class="">Clearance and heights</a><a href="t05-geometry.html" class="">Track geometry: S-curves, spacing, radii</a><a href="t06-struts.html" class="">Struts, tolerances and joints</a><a href="t07-checks.html" class="">Rules in the program (summary)</a><a href="t08-sources.html" class="">Sources</a><h4>&nbsp;</h4><a href="print.html" class="">🖨 Print the whole manual</a></nav><main><div class="part">Part 2 – Manual</div><h1>Moving, snapping and groups</h1>
+<h2>Selecting</h2>
+<ul><li>Click = select; Shift+click = add to the selection; drag a rectangle in empty space = marquee selection.</li>
+<li>Repeated clicks at one place select the objects lying under each other (also track bed pieces).</li>
+<li><img class="ic" src="../img/en/ic/selnone.png" alt=""> Clear selection.</li></ul>
+<h2>Moving and rotating</h2>
+<ul><li>Drag a part to move it. A track assembly moves as a whole; with Alt only its own chain.</li>
+<li>R / Shift+R rotates the assembly by +15° / −15°; <b>Exact values</b> in the palette sets an exact position and angle.</li>
+<li>The movement grid <img class="ic" src="../img/en/ic/grid.png" alt=""> moves in steps (cm field next to it).</li></ul>
+<h2>Snapping of tracks</h2>
+<p>While dragging an assembly its free ends snap to Baseboards in this order: corner → corner, end-edge midpoint → Baseboard corner or edge midpoint, end edge → Baseboard edge, finally the grid. A green circle shows the snap point. Snapping follows <b>Snap to corners and edges</b> <img class="ic" src="../img/en/ic/snap.png" alt="">.</p>
+<p>If you drop a free end next to a free end of another track, the parts join automatically (when the end types and the scale fit). An end also snaps to a turnout branch.</p>
+<h2>Groups</h2>
+<ul><li>Select Baseboards, Shift+click a track and click <b>Group</b>. A track assembly always joins a group as a whole.</li>
+<li>The first click on a group member selects the whole group; a second click on the same part selects only that part.</li>
+<li>Moving, rotating or changing the height of a Baseboard in the group moves its tracks too.</li>
+<li><b>Ungroup</b> only cancels the group.</li></ul>
+<div class="pn"><a class="pv" href="m12-bed.html"><small>← Previous</small>Track bed</a><a class="nx" href="m14-3d.html"><small>Next →</small>3D view and measuring</a></div></main></div>
+<script src="../manual.js"></script></body></html>

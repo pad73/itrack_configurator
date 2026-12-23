@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Segmenty drah a sestavy · I-Track</title><link rel="stylesheet" href="../manual.css"></head><body>
+<header class="top"><button id="mbtn">☰ Menu</button><a class="logo" href="index.html">I-Track<small>INTELLIGENT TRACK</small></a><div class="ttl">I-Track Konfigurátor – návod</div><div class="langs"><a href="../en/m06-tracks.html">EN</a><a href="../de/m06-tracks.html">DE</a><span>CS</span></div></header>
+<div class="wrap"><nav class="side"><a href="index.html" class="">Obsah</a><h4>Část 1 – Úvod</h4><a href="p1-dear-user.html" class="">Milý uživateli</a><h4>Část 2 – Návod</h4><a href="m01-demo.html" class="">Ukázkové kolejiště</a><a href="m02-window.html" class="">Okno programu</a><a href="m03-quick-start.html" class="">Rychlý start</a><a href="m04-baseboards.html" class="">Základní desky a rámy</a><a href="m05-layers.html" class="">Vrstvy</a><a href="m06-tracks.html" class="cur">Segmenty drah a sestavy</a><a href="m07-selected.html" class="">Vybraný díl</a><a href="m08-struts.html" class="">Sloupky</a><a href="m09-slopes.html" class="">Stoupání, rampy a zlomy</a><a href="m10-rondela.html" class="">Rondela</a><a href="m11-connect.html" class="">Spojování drah</a><a href="m12-bed.html" class="">Podloží</a><a href="m13-moving.html" class="">Posun, přichytávání a skupiny</a><a href="m14-3d.html" class="">3D pohled a měření</a><a href="m15-checks.html" class="">Kontroly a režim Expert</a><a href="m16-bill.html" class="">Výkaz dílů, poznámky a tisk</a><a href="m17-files.html" class="">Soubory projektu, zpět a zkratky</a><h4>Část 3 – Technické informace</h4><a href="t01-scales.html" class="">Měřítka a sady sloupků</a><a href="t02-gradients.html" class="">Stoupání</a><a href="t03-vertical.html" class="">Změny sklonu a zakružovací oblouky</a><a href="t04-clearance.html" class="">Průjezdná výška a výšky</a><a href="t05-geometry.html" class="">Geometrie trati: S-oblouky, osové vzdálenosti, poloměry</a><a href="t06-struts.html" class="">Sloupky, tolerance a spoje</a><a href="t07-checks.html" class="">Pravidla v programu (přehled)</a><a href="t08-sources.html" class="">Zdroje</a><h4>&nbsp;</h4><a href="print.html" class="">🖨 Vytisknout celý návod</a></nav><main><div class="part">Část 2 – Návod</div><h1>Segmenty drah a sestavy</h1>
+<figure><a href="../img/cs/right_tracks.png" target="_blank"><img src="../img/cs/right_tracks.png" alt="Sekce Dráhy v pravém panelu" style="width:min(100%,260px)"></a><figcaption>Sekce Dráhy v pravém panelu</figcaption></figure>
+<h2>Přidání dílu – nejdřív CO, potom KAM</h2>
+<ol><li>Zvolte <b>Provedení</b> (1kolejné / 2kolejné), <b>Druh dílu</b> a díl.</li>
+<li>Klikněte na <b>＋</b>. Volné konce se zobrazí jako zelené body.</li>
+<li>Kliknutím na zelený konec díl připojíte (Enter = předvolený konec). Kliknutí do volného místa díl vloží samostatně, nad základní deskou na její horní plochu. Esc zruší.</li></ol>
+<p>Po vložení zůstane panel připravený, takže můžete hned připojovat další díly.</p>
+<h2>Druhy dílů</h2>
+<div class="tw"><table class="t"><tr><th>Druh</th><th>Použití</th></tr>
+<tr><td>Rovný segment</td><td>Rovná dráha, délky 92 / 46 / 23 / 11,5 / 5,75 cm (H0). Některé mají odbočku (označené „s odbočkou 15°“).</td></tr>
+<tr><td>Obloukový segment</td><td>Oblouky R 358 … 888 mm, 5° … 60°; dvoukolejné oblouky mají v názvu oba poloměry.</td></tr>
+<tr><td>Nájezdový segment</td><td>Klín ležící na základní desce, kterým začíná stoupání (nebo končí klesání).</td></tr>
+<tr><td>Výjezdový segment</td><td>Vrací stoupání do roviny; stojí na výjezdových sloupcích.</td></tr>
+<tr><td>Spojovací / redukční segment, Napojovací segment</td><td>Napojení dráhy na hranu základní desky nebo přechod mezi jednou a dvěma kolejemi.</td></tr></table></div>
+<p>Konce každého dílu mají typ (U nebo A); spojit lze jen odpovídající konce. Díly různých měřítek se nespojí.</p>
+<h2>Sestava a pevný bod</h2>
+<p>Spojené díly tvoří <b>sestavu</b> s vlastním názvem (např. „Hlavní trať“). První díl je <b>pevný bod</b>: drží svou výšku a sklon se měří směrem od něj. Tažením kteréhokoli dílu se posune celá sestava (Alt = jen jeho vlastní řetěz).</p>
+<figure><a href="../img/cs/palette.png" target="_blank"><img src="../img/cs/palette.png" alt="Paleta vybraného dílu" style="width:min(100%,380px)"></a><figcaption>Paleta vybraného dílu</figcaption></figure>
+<h2>Paleta</h2>
+<p>U vybraného dílu se objeví malá paleta: přidat stejný díl (Ctrl+D), duplikovat sestavu (Ctrl+Shift+D), smazat (Delete), otočit sestavu o −15° / +15° (R), přesný úhel, zrcadlit nahoře ↔ dole nebo vlevo ↔ vpravo, přesné hodnoty (posun a otočení), převrátit oblouk (F), zarovnání k hraně sousedního dílu, <b>Připojit k…</b>, rozpojit od předchozího dílu, rozdělit sestavu za tímto dílem, napojit k základní desce.</p>
+<div class="pn"><a class="pv" href="m05-layers.html"><small>← Předchozí</small>Vrstvy</a><a class="nx" href="m07-selected.html"><small>Další →</small>Vybraný díl</a></div></main></div>
+<script src="../manual.js"></script></body></html>

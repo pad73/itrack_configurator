@@ -1,0 +1,31 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1600,height:1100}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+let F=0;const ok=(n,c,x)=>{if(!c){F++;console.log('FAIL: '+n,x===undefined?'':JSON.stringify(x));}else console.log('ok  '+n);};
+await p.goto('http://localhost:'+(process.env.ITRACK_PORT||8772)+'/index.html');await p.waitForTimeout(3500);
+await p.setInputFiles('#projectFileInput',''+(process.env.ITRACK_T||__dirname+'/..')+'/scenes/sc03.itrack');await p.waitForTimeout(4000);
+await p.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));await p.waitForTimeout(400);
+ok('no join button without selection',await p.evaluate(()=>!document.getElementById('dr-joinAll')));
+const bedSec=await p.evaluate(()=>{const t=document.getElementById('dr-secBed').innerText;return {t:t.slice(0,200),old:['dr-bedAllOn','dr-bedAllOff','dr-bedAsm','dr-bedRes'].filter(i=>document.querySelector('#dr-secBed #'+i))};});
+ok('track bed section: no old controls',bedSec.old.length===0,bedSec.old);ok('track bed section: info line',/generuje automaticky/.test(bedSec.t),bedSec.t);
+await p.evaluate(()=>ITrackBridge.setSelIds([344]));await p.waitForTimeout(600);
+const sp=await p.evaluate(()=>{const e=document.getElementById('dr-secSel');return {h:[...e.querySelectorAll('h4')].map(h=>h.textContent.trim()),j:!!e.querySelector('#dr-joinAll'),bed:!!e.querySelector('#dr-asmBed'),res:!!e.querySelector('#dr-bedRes')};});
+ok('selected part: Spojení konců heading',sp.h.includes('Spojení konců')&&!sp.h.includes('Osy konců'),sp.h);ok('selected part: join button',sp.j);ok('selected part: bed checkbox + reserve',sp.bed&&sp.res,sp);
+ok('bed block before Sestava',sp.h.indexOf('Podloží')>sp.h.indexOf('Spojení konců')&&sp.h.indexOf('Podloží')<sp.h.indexOf('Sestava'),sp.h);
+const ids=await p.evaluate(()=>ITrackBridge._dbg().result.secs.find(s=>s.ids.includes(344)).ids);
+const nb=()=>p.evaluate(ids=>ids.map(id=>ITrackBridge._dbg().scene.segs.find(q=>q.id===id).noBed?1:0).join(''),ids);
+const n0=await nb();await p.click('#dr-asmBed');await p.waitForTimeout(600);const n1=await nb();
+ok('right panel checkbox toggles whole assembly',n1!==n0&&/^(0+|1+)$/.test(n1),[n0,n1]);
+await p.fill('#dr-bedRes','17');await p.press('#dr-bedRes','Enter');await p.waitForTimeout(500);
+ok('right panel reserve sets scene.bedRes',await p.evaluate(()=>ITrackBridge._dbg().scene.bedRes)===17);
+if(await p.evaluate(()=>document.getElementById('kb-selwin')?.hidden!==false))await p.click('#kbSelWinBtn');await p.waitForTimeout(800);
+const W='#kb-selwin ';ok('floating: same headings',JSON.stringify(await p.evaluate(()=>[...document.querySelectorAll('#kb-selwin .kb-sw-g')].map(g=>g.dataset.name)))===JSON.stringify(sp.h));
+await p.click(W+'[data-mid="dr-asmBed"]');await p.waitForTimeout(800);ok('floating checkbox toggles back',await nb()===n0,[await nb(),n0]);
+await p.click(W+'[data-mid="dr-bedRes"]',{clickCount:3});await p.keyboard.type('12');await p.keyboard.press('Enter');await p.waitForTimeout(800);
+ok('floating reserve sets scene.bedRes',await p.evaluate(()=>ITrackBridge._dbg().scene.bedRes)===12,await p.evaluate(()=>ITrackBridge._dbg().scene.bedRes));
+await p.click(W+'[data-mid="dr-joinAll"]');await p.waitForTimeout(800);ok('floating join button opens window',await p.evaluate(()=>!!document.getElementById('kb-joinwin')));
+await p.keyboard.press('Escape');await p.waitForTimeout(300);
+const exp={en:['Connect free ends','Parts database','Connect ends'],de:['Freie Enden verbinden','Teiledatenbank','Enden verbinden'],fr:['Relier les extrémités libres','Base des pièces','Raccorder les extrémités']};
+for(const L of ['en','de','fr','cs']){await p.selectOption('#langSelect',L);await p.waitForTimeout(1500);await p.evaluate(()=>ITrackBridge.setSelIds([344]));await p.waitForTimeout(600);
+ const r=await p.evaluate(()=>({j:document.getElementById('dr-joinAll')?.textContent||'',st:document.getElementById('dr-stParts').textContent,pr:document.getElementById('dr-stPrice').textContent,h:[...document.querySelectorAll('#dr-secSel h4')].map(h=>h.textContent.trim()),fw:[...document.querySelectorAll('#kb-selwin .kb-sw-g')].map(g=>g.dataset.name),bi:document.getElementById('dr-secBed').innerText.slice(0,160)}));
+ if(L==='cs'){ok('cs back',/Spojit volné konce/.test(r.j)&&/Databáze dílů/.test(r.st),r);continue;}
+ const e=exp[L];ok(L+': join button',r.j.includes(e[0]),r.j);ok(L+': data details',r.st.startsWith(e[1])&&!/položek/.test(r.pr),[r.st,r.pr]);ok(L+': heading',r.h.includes(e[2])&&r.fw.includes(e[2]),[r.h,r.fw]);ok(L+': bed info translated',!/generuje|Souhrn/.test(r.bi),r.bi);ok(L+': slope hint translated',await p.evaluate(()=>!/^Od Z/m.test(document.getElementById('dr-secSel').innerText)));}
+ok('no page errors',errs.length===0,errs);console.log('total failures',F);await b.close();})();
